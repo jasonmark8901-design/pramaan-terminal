@@ -1,0 +1,13 @@
+{
+  "tier2_watchlist": [
+    { "symbol": "TRENT", "bse_code": "500251", "sector_type": "IND_AS_116", "exclude_years": [] },
+    { "symbol": "HDFCBANK", "bse_code": "500180", "sector_type": "BANK_NBFC", "exclude_years": ["2024"] },
+    { "symbol": "PERSISTENT", "bse_code": "533179", "sector_type": "STANDARD", "exclude_years": [] },
+    { "symbol": "TITAN", "bse_code": "500114", "sector_type": "IND_AS_116", "exclude_years": [] },
+    { "symbol": "ITC", "bse_code": "500875", "sector_type": "STANDARD", "exclude_years": ["2025"] }
+  ],
+  "bse_keywords": [
+    "Order", "USFDA", "Capacity", "Expansion", "Resignation",
+    "Auditor", "CFO", "Preferential", "Warrant", "Credit Rating"
+  ]
+}
