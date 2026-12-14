@@ -3,14 +3,14 @@ import os
 import re
 import time
 from datetime import datetime, timedelta, timezone
-from typing import Dict, List, Optional, Any
+from typing import Any, Dict, List
 
-import numpy as np
-import pandas as pd
 import requests
 import yfinance as yf
 from bs4 import BeautifulSoup
 from pydantic import BaseModel, Field
+
+from doc_ai import run_document_intelligence
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -22,7 +22,6 @@ HEADERS = {
 IST = timezone(timedelta(hours=5, minutes=30))
 
 
-# --- 1. Strict Pydantic Schema (Prevents Dirty JSON from Crashing UI/Typst) ---
 class ForensicFlags(BaseModel):
     sector_router: str = "STANDARD"
     ind_as_116_warning: bool = False
@@ -42,11 +41,11 @@ class CompanyPayload(BaseModel):
     price_data: Dict[str, Any] = Field(default_factory=dict)
     screener_tables: Dict[str, Any] = Field(default_factory=dict)
     document_links: Dict[str, List[Dict[str, str]]] = Field(default_factory=dict)
+    document_intel: Dict[str, Any] = Field(default_factory=dict)
     bse_announcements: List[Dict[str, str]] = Field(default_factory=list)
     forensics: ForensicFlags = Field(default_factory=ForensicFlags)
 
 
-# --- 2. yfinance: Strictly OHLCV Prices Only (Never Indian Fundamentals) ---
 def fetch_price_metrics(symbol: str) -> Dict[str, Any]:
     try:
         tk = yf.Ticker(f"{symbol}.NS")
@@ -74,8 +73,17 @@ def fetch_price_metrics(symbol: str) -> Dict[str, Any]:
         return {"status": f"Error: {str(e)}"}
 
 
-# --- 3. BSE Public API: Corporate Announcements & Keyword Scanner ---
-def fetch_bse_announcements(bse_code: str, keywords: List[str], days: int = 30) -> List[Dict[str, str]]:
+def create_bse_session() -> requests.Session:
+    s = requests.Session()
+    s.headers.update(HEADERS)
+    try:
+        s.get("https://www.bseindia.com/corporates/ann.html", timeout=10)
+    except Exception:
+        pass
+    return s
+
+
+def fetch_bse_announcements(session: requests.Session, bse_code: str, keywords: List[str], days: int = 30) -> List[Dict[str, str]]:
     end_dt = datetime.now(IST)
     start_dt = end_dt - timedelta(days=days)
     url = (
@@ -85,7 +93,7 @@ def fetch_bse_announcements(bse_code: str, keywords: List[str], days: int = 30) 
     )
     results = []
     try:
-        r = requests.get(url, headers=HEADERS, timeout=15)
+        r = session.get(url, timeout=15)
         if r.status_code != 200:
             return results
         data = r.json().get("Table", [])
@@ -106,7 +114,6 @@ def fetch_bse_announcements(bse_code: str, keywords: List[str], days: int = 30) 
     return results
 
 
-# --- 4. Screener.in Parser (Consolidated Fallback + Document Link Discovery) ---
 def parse_screener_table(section) -> List[Dict[str, Any]]:
     if not section:
         return []
@@ -116,10 +123,17 @@ def parse_screener_table(section) -> List[Dict[str, Any]]:
     headers = [th.get_text(strip=True) for th in table.find_all("th")]
     rows = []
     for tr in table.find_all("tr")[1:]:
-        cols = [td.get_text(strip=True).replace(",", "") for td in tr.find_all("td")]
-        if not cols:
+        tds = tr.find_all("td")
+        if not tds:
             continue
-        row_dict = {"metric": cols[0].replace("+", "").strip()}
+        # Strip Screener's hidden tooltip spans before extracting metric name
+        for span in tds[0].find_all("span"):
+            span.decompose()
+        metric_name = tds[0].get_text(strip=True).replace("+", "").strip()
+        if not metric_name or metric_name.lower() == "raw pdf":
+            continue
+        cols = [td.get_text(strip=True).replace(",", "") for td in tds]
+        row_dict = {"metric": metric_name}
         for i, h in enumerate(headers[1:], start=1):
             if i < len(cols):
                 val = cols[i].replace("%", "").strip()
@@ -141,8 +155,7 @@ def fetch_screener_data(symbol: str):
         r = requests.get(u, headers=HEADERS, timeout=15)
         if r.status_code == 200 and "profit-loss" in r.text:
             s = BeautifulSoup(r.text, "lxml")
-            pl_rows = parse_screener_table(s.find("section", id="profit-loss"))
-            if pl_rows:
+            if parse_screener_table(s.find("section", id="profit-loss")):
                 soup = s
                 break
         time.sleep(1.5)
@@ -159,7 +172,6 @@ def fetch_screener_data(symbol: str):
         "shareholding": parse_screener_table(soup.find("section", id="shareholding")),
     }
 
-    # Auto-discover Annual Reports, Concalls & Credit Rating PDF links
     docs = {"annual_reports": [], "credit_ratings": [], "concalls": []}
     doc_sec = soup.find("section", id="documents")
     if doc_sec:
@@ -168,7 +180,7 @@ def fetch_screener_data(symbol: str):
             txt = a.get_text(" ", strip=True)
             if "annual" in txt.lower() or "financial year" in txt.lower():
                 docs["annual_reports"].append({"title": txt, "url": href})
-            elif "rating" in txt.lower() or "crisil" in href.lower() or "icra" in href.lower():
+            elif "rating" in txt.lower() or "crisil" in href.lower() or "icra" in href.lower() or "care" in href.lower():
                 docs["credit_ratings"].append({"title": txt, "url": href})
             elif "transcript" in txt.lower() or "ppt" in txt.lower():
                 docs["concalls"].append({"title": txt, "url": href})
@@ -176,11 +188,10 @@ def fetch_screener_data(symbol: str):
     return tables, docs
 
 
-# --- 5. Indian Accounting Guardrails & Forensics ---
 def run_indian_forensics(tables: Dict[str, Any], sector_type: str) -> ForensicFlags:
     flags = ForensicFlags(sector_router=sector_type)
     if sector_type == "BANK_NBFC":
-        flags.notes.append("Bank/NBFC detected: Standard EV/EBITDA, ROIC & Beneish M-Score disabled. Route to GNPA/NIM/CAR extractor.")
+        flags.notes.append("Bank/NBFC detected: Standard EV/EBITDA, ROIC & Beneish M-Score disabled. Routed to GNPA/NIM/CAR.")
         return flags
 
     if sector_type == "IND_AS_116":
@@ -190,27 +201,21 @@ def run_indian_forensics(tables: Dict[str, Any], sector_type: str) -> ForensicFl
     pl = {r["metric"]: r for r in tables.get("profit_loss", [])}
     sh = {r["metric"]: r for r in tables.get("shareholding", [])}
 
-    # Other Income > 20% of PBT check (Latest full year)
     oi_row = pl.get("Other Income", {})
     pbt_row = pl.get("Profit before tax", {})
     years = [k for k in pbt_row.keys() if k not in ("metric", "TTM")]
     if years:
         last_yr = years[-1]
-        oi = oi_row.get(last_yr)
-        pbt = pbt_row.get(last_yr)
-        if isinstance(oi, (int, float)) and isinstance(pbt, (int, float)) and pbt > 0:
-            if (oi / pbt) > 0.20:
-                flags.other_income_distortion = True
-                flags.notes.append(f"Other Income Distortion ({last_yr}): Other Income is {round((oi/pbt)*100, 1)}% of PBT.")
+        oi, pbt = oi_row.get(last_yr), pbt_row.get(last_yr)
+        if isinstance(oi, (int, float)) and isinstance(pbt, (int, float)) and pbt > 0 and (oi / pbt) > 0.20:
+            flags.other_income_distortion = True
+            flags.notes.append(f"Other Income Distortion ({last_yr}): Other Income is {round((oi/pbt)*100, 1)}% of PBT.")
 
-        # Effective Tax Rate < 18% check
-        tax_row = pl.get("Tax %", {})
-        tax_val = tax_row.get(last_yr)
+        tax_val = pl.get("Tax %", {}).get(last_yr)
         if isinstance(tax_val, (int, float)) and 0 < tax_val < 18.0:
             flags.tax_anomaly_verify_sez = True
             flags.notes.append(f"Tax Anomaly — Verify SEZ / Deferred Tax ({last_yr}): Effective tax rate is {tax_val}%.")
 
-    # Institutional Handover Check (Promoter flat/up, FII+DII rising, Public falling over last 3Q)
     prom = sh.get("Promoters", {})
     pub = sh.get("Public", {})
     q_cols = [k for k in prom.keys() if k != "metric"]
@@ -225,11 +230,31 @@ def run_indian_forensics(tables: Dict[str, Any], sector_type: str) -> ForensicFl
     return flags
 
 
+def load_existing_cache(repo: str) -> Dict[str, Any]:
+    if not repo:
+        return {"processed_urls": [], "ticker_intel": {}}
+    url = f"https://raw.githubusercontent.com/{repo}/data/processed_docs.json"
+    try:
+        r = requests.get(url, timeout=10)
+        if r.status_code == 200:
+            return r.json()
+    except Exception:
+        pass
+    return {"processed_urls": [], "ticker_intel": {}}
+
+
 def main():
     os.makedirs("output/tickers", exist_ok=True)
+    os.makedirs("output/pdfs", exist_ok=True)
     with open("watchlist.json", "r") as f:
         cfg = json.load(f)
 
+    api_key = os.environ.get("GEMINI_API_KEY", "")
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    doc_cache = load_existing_cache(repo)
+    daily_budget = [10]  # Hard cap: max 10 new PDFs per day to protect Gemini free tier
+
+    bse_session = create_bse_session()
     keywords = cfg.get("bse_keywords", [])
     universe_summary = []
     now_ist = datetime.now(IST).strftime("%Y-%m-%d %H:%M IST")
@@ -242,8 +267,9 @@ def main():
         try:
             prices = fetch_price_metrics(sym)
             tables, docs = fetch_screener_data(sym)
-            anns = fetch_bse_announcements(bse, keywords)
+            anns = fetch_bse_announcements(bse_session, bse, keywords)
             forensics = run_indian_forensics(tables, sec)
+            intel = run_document_intelligence(sym, sec, docs, doc_cache, api_key, daily_budget)
 
             payload = CompanyPayload(
                 symbol=sym,
@@ -254,6 +280,7 @@ def main():
                 price_data=prices,
                 screener_tables=tables,
                 document_links=docs,
+                document_intel=intel,
                 bse_announcements=anns,
                 forensics=forensics,
             )
@@ -272,11 +299,14 @@ def main():
             })
         except Exception as e:
             print(f"Skipping {sym} due to error: {e}")
-        time.sleep(2.5)  # Polite rate-limit spacing for Screener.in
+        time.sleep(2.0)
+
+    with open("output/processed_docs.json", "w") as out:
+        json.dump(doc_cache, out, indent=2)
 
     with open("output/universe.json", "w") as out:
         json.dump({"updated_at_ist": now_ist, "stocks": universe_summary}, out, indent=2)
-    print("Phase 1 pipeline completed successfully.")
+    print("Phase 1B pipeline completed.")
 
 
 if __name__ == "__main__":
