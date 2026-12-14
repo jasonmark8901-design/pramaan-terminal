@@ -42,9 +42,9 @@ def compute_institutional_quant(payload: Dict[str, Any]) -> Dict[str, Any]:
 
     years = [k for k in sales_r.keys() if k not in ("metric", "TTM") and isinstance(sales_r.get(k), (int, float))]
 
-    # 1. 5-Step DuPont ROE Decomposition (Last 5 Years)
+    # 1. 5-Step DuPont ROE Decomposition (Last 6 Years)
     dupont = []
-    for y in years[-5:]:
+    for y in years[-6:]:
         s = float(sales_r.get(y) or 0)
         pbt = float(pbt_r.get(y) or 0)
         pat = float(pat_r.get(y) or 0)
@@ -89,7 +89,7 @@ def compute_institutional_quant(payload: Dict[str, Any]) -> Dict[str, Any]:
         beneish_m = round(m_val, 2)
         beneish_verdict = "Clean Earnings (<-1.78)" if m_val < -1.78 else "Elevated Accruals (>-1.78)"
 
-    # 3. Reverse DCF & Monte Carlo Valuation
+    # 3. Reverse DCF, 2D Sensitivity Matrix & Monte Carlo Valuation
     ttm_eps = float(eps_r.get("TTM") or eps_r.get(years[-1]) or 0) if years else 0
     ttm_pat = float(pat_r.get("TTM") or pat_r.get(years[-1]) or 0) if years else 0
     last_fcf = float(fcf_r.get(years[-1]) or 0) if years else 0
@@ -97,7 +97,7 @@ def compute_institutional_quant(payload: Dict[str, Any]) -> Dict[str, Any]:
 
     wacc, tg = 0.115, 0.055
 
-    def dcf_ps(g: float, w: float = wacc) -> float:
+    def dcf_ps(g: float, w: float = wacc, term_g: float = tg) -> float:
         if ttm_eps <= 0:
             return 0.0
         fcf = ttm_eps * fcf_conv
@@ -105,7 +105,7 @@ def compute_institutional_quant(payload: Dict[str, Any]) -> Dict[str, Any]:
         for t in range(1, 11):
             fcf *= (1 + g)
             pv += fcf / ((1 + w) ** t)
-        tv = (fcf * (1 + tg)) / max(w - tg, 0.02)
+        tv = (fcf * (1 + term_g)) / max(w - term_g, 0.02)
         pv += tv / ((1 + w) ** 10)
         return round(pv, 1)
 
@@ -127,9 +127,18 @@ def compute_institutional_quant(payload: Dict[str, Any]) -> Dict[str, Any]:
             hist_5y_cagr = round(((s_end / s_start) ** (1 / 5) - 1) * 100, 1)
 
     base_g = min(0.24, max(0.10, (hist_5y_cagr or 15.0) / 100.0))
-    bear_iv = dcf_ps(max(0.06, base_g - 0.05), wacc + 0.01)
-    base_iv = dcf_ps(base_g, wacc)
-    bull_iv = dcf_ps(base_g + 0.04, wacc - 0.005)
+    bear_iv = dcf_ps(max(0.06, base_g - 0.05), wacc + 0.01, tg - 0.005)
+    base_iv = dcf_ps(base_g, wacc, tg)
+    bull_iv = dcf_ps(base_g + 0.04, wacc - 0.005, tg + 0.005)
+
+    wacc_grid = [0.10, 0.11, 0.115, 0.125, 0.135]
+    tg_grid = [0.045, 0.05, 0.055, 0.06, 0.065]
+    sensitivity_matrix = []
+    for w_val in wacc_grid:
+        row = {"wacc": f"{round(w_val * 100, 1)}%"}
+        for t_val in tg_grid:
+            row[f"TG {round(t_val * 100, 1)}%"] = dcf_ps(base_g, w_val, t_val)
+        sensitivity_matrix.append(row)
 
     rng = np.random.default_rng(42)
     sim_g = rng.normal(base_g, 0.035, 1000)
@@ -162,6 +171,7 @@ def compute_institutional_quant(payload: Dict[str, Any]) -> Dict[str, Any]:
         "beneish_m_score": beneish_m,
         "beneish_verdict": beneish_verdict,
         "dupont_5step": dupont,
+        "sensitivity_matrix": sensitivity_matrix,
         "sim_distribution": sim_vals[:200],
     }
 
@@ -170,6 +180,8 @@ def generate_svgs(symbol: str, payload: Dict[str, Any], quant: Dict[str, Any], o
     os.makedirs(out_dir, exist_ok=True)
     tables = payload.get("screener_tables", {})
     pl = tables.get("profit_loss", [])
+    bs = tables.get("balance_sheet", [])
+    cf = tables.get("cash_flow", [])
     ratios = tables.get("ratios", [])
     sh = tables.get("shareholding", [])
     cmp = float(payload.get("price_data", {}).get("cmp") or 0)
@@ -217,7 +229,30 @@ def generate_svgs(symbol: str, payload: Dict[str, Any], quant: Dict[str, Any], o
     plt.savefig(os.path.join(out_dir, f"{symbol}_roce.svg"), format="svg")
     plt.close(fig)
 
-    # Chart 3: Shareholding Pattern
+    # Chart 3: Capex-to-Cash-Flow Inflection Tracker (Gross Block+CWIP vs CFO & FCF)
+    fa_r, cwip_r = _get_row(bs, "Fixed Assets"), _get_row(bs, "CWIP")
+    cfo_r, fcf_r = _get_row(cf, "Cash from Operating Activity"), _get_row(cf, "Free Cash Flow")
+    fig, ax1 = plt.subplots(figsize=(6.4, 2.4))
+    if years and fa_r:
+        x = np.arange(len(years))
+        block = [float(fa_r.get(y) or 0) + float(cwip_r.get(y) or 0) for y in years]
+        cfo_v = [float(cfo_r.get(y) or 0) for y in years]
+        fcf_v = [float(fcf_r.get(y) or 0) for y in years]
+        ax1.bar(x, block, width=0.45, color="#e2e8f0", edgecolor="#94a3b8", label="Net Block + CWIP (Rs Cr)")
+        ax1.set_xticks(x)
+        ax1.set_xticklabels([y.replace("Mar ", "FY") for y in years])
+        ax1.set_ylabel("Fixed Assets + CWIP (Rs Cr)")
+        ax2 = ax1.twinx()
+        ax2.plot(x, cfo_v, color="#0284c7", marker="o", linewidth=1.8, label="CFO (Rs Cr)")
+        ax2.plot(x, fcf_v, color="#16a34a", marker="^", linewidth=1.8, label="FCF (Rs Cr)")
+        ax2.set_ylabel("CFO / FCF (Rs Cr)")
+        ax1.set_title(f"{symbol}: Capex-to-Cash-Flow Inflection Tracker", fontweight="bold", pad=8)
+        ax2.legend(loc="upper left", frameon=False, fontsize=7.5)
+    plt.tight_layout()
+    plt.savefig(os.path.join(out_dir, f"{symbol}_capex.svg"), format="svg")
+    plt.close(fig)
+
+    # Chart 4: Shareholding Pattern
     prom_r, fii_r, dii_r, pub_r = _get_row(sh, "Promoters"), _get_row(sh, "FIIs"), _get_row(sh, "DIIs"), _get_row(sh, "Public")
     q_cols = [k for k in prom_r.keys() if k != "metric" and isinstance(prom_r.get(k), (int, float))][-8:]
     fig, ax = plt.subplots(figsize=(6.4, 2.4))
@@ -240,7 +275,7 @@ def generate_svgs(symbol: str, payload: Dict[str, Any], quant: Dict[str, Any], o
     plt.savefig(os.path.join(out_dir, f"{symbol}_sh.svg"), format="svg")
     plt.close(fig)
 
-    # Chart 4: Monte Carlo Intrinsic Value Distribution
+    # Chart 5: Monte Carlo Intrinsic Value Distribution
     sims = quant.get("sim_distribution", [])
     fig, ax = plt.subplots(figsize=(6.4, 2.4))
     if sims and max(sims) > 0:
