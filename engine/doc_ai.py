@@ -28,6 +28,7 @@ MODELS = ["gemini-4-hydrogen", "gemini-3.8-flash"]
 
 class ExtractedIntelligence(BaseModel):
     business_overview: str = Field(default="Not Disclosed")
+    investment_thesis_and_catalysts: List[str] = Field(default_factory=list)
     segment_and_geo_mix: List[str] = Field(default_factory=list)
     product_and_brand_portfolio: List[str] = Field(default_factory=list)
     unit_economics_and_drivers: List[str] = Field(default_factory=list)
@@ -38,8 +39,40 @@ class ExtractedIntelligence(BaseModel):
     citations: List[str] = Field(default_factory=list)
 
 
+def _clean_typst_str(text: str) -> str:
+    if not isinstance(text, str):
+        return str(text)
+    return (
+        text.replace("$", "USD ")
+        .replace("#", "No. ")
+        .replace("<", "below ")
+        .replace(">", "above ")
+        .replace("@", " at ")
+        .strip()
+    )
+
+
+def _sanitize_payload(data: Dict[str, Any]) -> Dict[str, Any]:
+    cleaned = {}
+    for k, v in data.items():
+        if isinstance(v, str):
+            cleaned[k] = _clean_typst_str(v)
+        elif isinstance(v, list):
+            cleaned[k] = [_clean_typst_str(item) for item in v]
+        elif isinstance(v, dict):
+            cleaned[k] = {str(dk): _clean_typst_str(dv) for dk, dv in v.items()}
+        else:
+            cleaned[k] = v
+    return cleaned
+
+
 def download_and_slice_pdf(url: str, max_pages: int = 18) -> str:
     try:
+        # Convert BSE AnnPdfOpen.aspx wrapper URLs into direct AttachLive PDF URLs
+        if "AnnPdfOpen.aspx?Pname=" in url:
+            fname = url.split("Pname=")[-1].split("&")[0]
+            url = f"https://www.bseindia.com/xml-data/corpfiling/AttachLive/{fname}"
+
         s = requests.Session()
         s.headers.update(HEADERS)
         if "bseindia.com" in url:
@@ -54,7 +87,7 @@ def download_and_slice_pdf(url: str, max_pages: int = 18) -> str:
 
         doc = fitz.open(stream=io.BytesIO(r.content), filetype="pdf")
         total_pages = len(doc)
-        print(f"    [DocAI] Opened PDF ({total_pages} pages)")
+        print(f"    [DocAI] Opened PDF ({total_pages} pages): {url}")
 
         if total_pages <= 35:
             selected = list(range(min(total_pages, 25)))
@@ -89,7 +122,7 @@ def run_document_intelligence(
 ) -> Dict[str, Any]:
     existing = cache.get("ticker_intel", {}).get(symbol)
     if not api_key:
-        print(f"  [DocAI] WARNING: GEMINI_API_KEY missing. Skipping {symbol}.")
+        print(f"  [DocAI] WARNING: GEMINI_API_KEY is empty! Skipping {symbol}.")
         return existing or ExtractedIntelligence().model_dump()
 
     if daily_budget[0] <= 0:
@@ -99,7 +132,7 @@ def run_document_intelligence(
     processed_urls = set(cache.get("processed_urls", []))
 
     for cat in ["concalls", "credit_ratings", "annual_reports"]:
-        items = doc_links.get(cat, [])[:3]
+        items = doc_links.get(cat, [])[:4]
         for item in items:
             url = item.get("url", "")
             if not url or url in processed_urls or daily_budget[0] <= 0:
@@ -116,21 +149,22 @@ def run_document_intelligence(
     cache["processed_urls"] = list(processed_urls)
 
     if not new_texts:
+        print(f"  [DocAI] No readable PDFs downloaded for {symbol}.")
         return existing or ExtractedIntelligence().model_dump()
 
     client = genai.Client(api_key=api_key)
     prompt = f"""
 You are a Managing Director of Institutional Equity Research covering Indian markets (NSE/BSE).
-Extract comprehensive, granular institutional intelligence for {symbol} (Sector Type: {sector_type}) STRICTLY from the primary filing excerpts below.
+Extract comprehensive, institutional-grade intelligence for {symbol} (Sector Type: {sector_type}) STRICTLY from the primary filing excerpts below.
 
 CRITICAL RULES:
 1. ZERO FABRICATION: Only state facts, numbers, store counts, capacity figures, margins, and segments explicitly present in the text. If absent, output "Not Disclosed".
-2. Attach exact page citations like [PPT p.12], [CARE p.2], or [AR p.45] to every bullet point.
-3. Extract specific brand names, store count additions, square footage, SSSG, working capital terms, debt facilities, and management commentary.
+2. Attach exact page citations like [PPT p.12], [CARE p.2], or [AR p.45] to every single bullet point.
+3. Be thorough and detailed (provide 5-8 rich, data-packed bullets per list where disclosed): extract exact brand names, store/plant counts, square footage, same-store sales growth (SSSG), working capital terms, debt facilities, and management outlook.
 4. If Sector Type is BANK_NBFC, populate bank_nbfc_metrics with exact values for GNPA, NNPA, PCR, NIM, Credit_Cost, and CAR if disclosed.
 
 FILING EXCERPTS:
-{chr(10).join(new_texts)[:55000]}
+{chr(10).join(new_texts)[:60000]}
 """
 
     for model_id in MODELS:
@@ -144,7 +178,7 @@ FILING EXCERPTS:
                     temperature=0.1,
                 ),
             )
-            parsed = json.loads(resp.text)
+            parsed = _sanitize_payload(json.loads(resp.text))
             cache.setdefault("ticker_intel", {})[symbol] = parsed
             print(f"  [DocAI] SUCCESS ({model_id}): Extracted intelligence for {symbol}.")
             return parsed
