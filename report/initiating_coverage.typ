@@ -1,4 +1,4 @@
-#let data = json(sys.inputs.data_path)
+#let data = json("/" + sys.inputs.data_path)
 #let intel = data.at("document_intel", default: (:))
 #let price = data.at("price_data", default: (:))
 #let foren = data.at("forensics", default: (:))
@@ -22,7 +22,7 @@
   ]
 )
 
-#set text(font: "Linux Libertine", size: 9.5pt, fill: luma(25))
+#set text(font: ("Liberation Sans", "DejaVu Sans", "New Computer Modern"), size: 9.5pt, fill: luma(25))
 
 // --- PAGE 1: INSTITUTIONAL TEAR SHEET ---
 #rect(fill: rgb("#0f172a"), width: 100%, inset: 12pt, radius: 4pt)[
@@ -47,8 +47,13 @@
 
 #v(8pt)
 == 2. Segment, Geography & Product Portfolio Mix
-#for item in intel.at("segment_and_geo_mix", default: ("Not Disclosed",)) [
-  - #item
+#let segs = intel.at("segment_and_geo_mix", default: ())
+#if segs.len() > 0 [
+  #for item in segs [
+    - #item
+  ]
+] else [
+  - Not Disclosed
 ]
 #for item in intel.at("product_and_brand_portfolio", default: ()) [
   - #item
@@ -56,8 +61,13 @@
 
 #v(8pt)
 == 3. Unit Economics, Operations & Capex Runway
-#for item in intel.at("unit_economics_and_drivers", default: ("Not Disclosed",)) [
-  - #item
+#let units = intel.at("unit_economics_and_drivers", default: ())
+#if units.len() > 0 [
+  #for item in units [
+    - #item
+  ]
+] else [
+  - Not Disclosed
 ]
 #for item in intel.at("capex_and_expansion_pipeline", default: ()) [
   - #item
@@ -67,20 +77,35 @@
 
 // --- PAGE 2: FORENSICS, CREDIT RATING & GOVERNANCE AUDIT ---
 == 4. Indian Accounting Guardrails & Forensic Audit
-#for note in foren.at("notes", default: ("No automated forensic anomalies triggered.",)) [
-  - *Audit Note:* #note
+#let fnotes = foren.at("notes", default: ())
+#if fnotes.len() > 0 [
+  #for note in fnotes [
+    - *Audit Note:* #note
+  ]
+] else [
+  - No automated forensic anomalies triggered.
 ]
 
 #v(8pt)
 == 5. Credit Rating Rationale & Liquidity Profile
-#for item in intel.at("credit_rating_and_liquidity", default: ("Not Disclosed",)) [
-  - #item
+#let credits = intel.at("credit_rating_and_liquidity", default: ())
+#if credits.len() > 0 [
+  #for item in credits [
+    - #item
+  ]
+] else [
+  - Not Disclosed
 ]
 
 #v(8pt)
 == 6. Key Operating & Governance Risks
-#for item in intel.at("key_risks_and_flags", default: ("Not Disclosed",)) [
-  - #item
+#let risks = intel.at("key_risks_and_flags", default: ())
+#if risks.len() > 0 [
+  #for item in risks [
+    - #item
+  ]
+] else [
+  - Not Disclosed
 ]
 
 #pagebreak()
@@ -104,7 +129,7 @@
 ]
 
 #v(10pt)
-== 8. Balance Sheet & Cash Flow Summary (Rs. Crores)
+== 8. Balance Sheet Summary (Rs. Crores)
 #let bs = data.at("screener_tables", default: (:)).at("balance_sheet", default: ())
 #if bs.len() > 0 [
   #let cols = bs.first().keys().filter(k => k != "metric")
