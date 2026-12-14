@@ -1,6 +1,6 @@
 import json
 import os
-import re
+import sys
 import time
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List
@@ -10,7 +10,9 @@ import yfinance as yf
 from bs4 import BeautifulSoup
 from pydantic import BaseModel, Field
 
-from doc_ai import run_document_intelligence
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+from engine.doc_ai import run_document_intelligence
+from report.charts import compute_institutional_quant, generate_svgs
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -44,6 +46,7 @@ class CompanyPayload(BaseModel):
     document_intel: Dict[str, Any] = Field(default_factory=dict)
     bse_announcements: List[Dict[str, str]] = Field(default_factory=list)
     forensics: ForensicFlags = Field(default_factory=ForensicFlags)
+    quant: Dict[str, Any] = Field(default_factory=dict)
 
 
 def fetch_price_metrics(symbol: str) -> Dict[str, Any]:
@@ -96,8 +99,7 @@ def fetch_bse_announcements(session: requests.Session, bse_code: str, keywords: 
         r = session.get(url, timeout=15)
         if r.status_code != 200:
             return results
-        data = r.json().get("Table", [])
-        for row in data[:25]:
+        for row in r.json().get("Table", [])[:25]:
             headline = str(row.get("NEWSSUB", "")).strip()
             att = str(row.get("ATTACHMENTNAME", "")).strip()
             pdf_url = f"https://www.bseindia.com/xml-data/corpfiling/AttachLive/{att}" if att else ""
@@ -126,7 +128,6 @@ def parse_screener_table(section) -> List[Dict[str, Any]]:
         tds = tr.find_all("td")
         if not tds:
             continue
-        # Strip Screener's hidden tooltip spans before extracting metric name
         for span in tds[0].find_all("span"):
             span.decompose()
         metric_name = tds[0].get_text(strip=True).replace("+", "").strip()
@@ -176,11 +177,10 @@ def fetch_screener_data(symbol: str):
     doc_sec = soup.find("section", id="documents")
     if doc_sec:
         for a in doc_sec.find_all("a", href=True):
-            href = a["href"]
-            txt = a.get_text(" ", strip=True)
+            href, txt = a["href"], a.get_text(" ", strip=True)
             if "annual" in txt.lower() or "financial year" in txt.lower():
                 docs["annual_reports"].append({"title": txt, "url": href})
-            elif "rating" in txt.lower() or "crisil" in href.lower() or "icra" in href.lower() or "care" in href.lower():
+            elif any(k in txt.lower() or k in href.lower() for k in ("rating", "crisil", "icra", "care")):
                 docs["credit_ratings"].append({"title": txt, "url": href})
             elif "transcript" in txt.lower() or "ppt" in txt.lower():
                 docs["concalls"].append({"title": txt, "url": href})
@@ -216,8 +216,7 @@ def run_indian_forensics(tables: Dict[str, Any], sector_type: str) -> ForensicFl
             flags.tax_anomaly_verify_sez = True
             flags.notes.append(f"Tax Anomaly — Verify SEZ / Deferred Tax ({last_yr}): Effective tax rate is {tax_val}%.")
 
-    prom = sh.get("Promoters", {})
-    pub = sh.get("Public", {})
+    prom, pub = sh.get("Promoters", {}), sh.get("Public", {})
     q_cols = [k for k in prom.keys() if k != "metric"]
     if len(q_cols) >= 3:
         p_now, p_prev = prom.get(q_cols[-1]), prom.get(q_cols[-3])
@@ -246,13 +245,15 @@ def load_existing_cache(repo: str) -> Dict[str, Any]:
 def main():
     os.makedirs("output/tickers", exist_ok=True)
     os.makedirs("output/pdfs", exist_ok=True)
+    os.makedirs("output/charts", exist_ok=True)
+
     with open("watchlist.json", "r") as f:
         cfg = json.load(f)
 
     api_key = os.environ.get("GEMINI_API_KEY", "")
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     doc_cache = load_existing_cache(repo)
-    daily_budget = [10]  # Hard cap: max 10 new PDFs per day to protect Gemini free tier
+    daily_budget = [12]
 
     bse_session = create_bse_session()
     keywords = cfg.get("bse_keywords", [])
@@ -260,9 +261,7 @@ def main():
     now_ist = datetime.now(IST).strftime("%Y-%m-%d %H:%M IST")
 
     for item in cfg["tier2_watchlist"]:
-        sym = item["symbol"]
-        bse = item["bse_code"]
-        sec = item["sector_type"]
+        sym, bse, sec = item["symbol"], item["bse_code"], item["sector_type"]
         print(f"Processing {sym} (BSE: {bse})...")
         try:
             prices = fetch_price_metrics(sym)
@@ -270,6 +269,15 @@ def main():
             anns = fetch_bse_announcements(bse_session, bse, keywords)
             forensics = run_indian_forensics(tables, sec)
             intel = run_document_intelligence(sym, sec, docs, doc_cache, api_key, daily_budget)
+
+            raw_dict = {
+                "symbol": sym,
+                "sector_type": sec,
+                "price_data": prices,
+                "screener_tables": tables,
+            }
+            quant = compute_institutional_quant(raw_dict)
+            generate_svgs(sym, raw_dict, quant, "output/charts")
 
             payload = CompanyPayload(
                 symbol=sym,
@@ -283,6 +291,7 @@ def main():
                 document_intel=intel,
                 bse_announcements=anns,
                 forensics=forensics,
+                quant=quant,
             )
 
             with open(f"output/tickers/{sym}.json", "w") as out:
@@ -295,6 +304,9 @@ def main():
                 "cmp": prices.get("cmp"),
                 "return_1y_pct": prices.get("return_1y_pct"),
                 "regime": prices.get("regime"),
+                "rating": quant.get("rating"),
+                "target_price_base": quant.get("target_price_base"),
+                "implied_upside_pct": quant.get("implied_upside_pct"),
                 "flags": forensics.model_dump(),
             })
         except Exception as e:
@@ -306,7 +318,7 @@ def main():
 
     with open("output/universe.json", "w") as out:
         json.dump({"updated_at_ist": now_ist, "stocks": universe_summary}, out, indent=2)
-    print("Phase 1B pipeline completed.")
+    print("Institutional pipeline completed.")
 
 
 if __name__ == "__main__":
