@@ -1,0 +1,42 @@
+name: Pramaan Daily Data Pipeline
+
+on:
+  schedule:
+    - cron: '0 11 * * 1-5' # 4:30 PM IST (Mon-Fri)
+  workflow_dispatch:       # Lets you click "Run workflow" manually anytime
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Pramaan Python Engine
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python engine/fetch_india.py
+
+      - name: Publish JSONs to Single-Commit Orphan Data Branch
+        run: |
+          cd output
+          git init
+          git config user.name "Pramaan Bot"
+          git config user.email "bot@pramaan.local"
+          git checkout --orphan data
+          git add .
+          git commit -m "Pramaan daily snapshot $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git remote add origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+          git push -f origin data
