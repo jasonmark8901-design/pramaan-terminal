@@ -1,0 +1,9 @@
+yfinance>=0.2.50
+requests>=2.32.0
+beautifulsoup4>=4.12.3
+lxml>=5.3.0
+pandas>=2.2.3
+numpy>=2.1.0
+pydantic>=2.10.0
+pymupdf>=1.25.0
+google-genai>=1.0.0
