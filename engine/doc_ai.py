@@ -68,7 +68,6 @@ def _sanitize_payload(data: Dict[str, Any]) -> Dict[str, Any]:
 
 def download_and_slice_pdf(url: str, max_pages: int = 18) -> str:
     try:
-        # Convert BSE AnnPdfOpen.aspx wrapper URLs into direct AttachLive PDF URLs
         if "AnnPdfOpen.aspx?Pname=" in url:
             fname = url.split("Pname=")[-1].split("&")[0]
             url = f"https://www.bseindia.com/xml-data/corpfiling/AttachLive/{fname}"
@@ -121,6 +120,8 @@ def run_document_intelligence(
     daily_budget: List[int],
 ) -> Dict[str, Any]:
     existing = cache.get("ticker_intel", {}).get(symbol)
+    has_valid_intel = bool(existing and existing.get("business_overview") and existing.get("business_overview") != "Not Disclosed")
+
     if not api_key:
         print(f"  [DocAI] WARNING: GEMINI_API_KEY is empty! Skipping {symbol}.")
         return existing or ExtractedIntelligence().model_dump()
@@ -129,7 +130,8 @@ def run_document_intelligence(
         return existing or ExtractedIntelligence().model_dump()
 
     new_texts = []
-    processed_urls = set(cache.get("processed_urls", []))
+    processed_urls = set(cache.get("processed_urls", [])) if has_valid_intel else set()
+    attempted_urls = []
 
     for cat in ["concalls", "credit_ratings", "annual_reports"]:
         items = doc_links.get(cat, [])[:4]
@@ -140,16 +142,14 @@ def run_document_intelligence(
             print(f"  [DocAI] Trying {symbol} ({cat}): {item.get('title')}")
             sliced = download_and_slice_pdf(url)
             if sliced:
-                processed_urls.add(url)
+                attempted_urls.append(url)
                 daily_budget[0] -= 1
                 new_texts.append(f"SOURCE ({cat} | {item.get('title')} | {url}):\n{sliced}")
                 break
             time.sleep(1.0)
 
-    cache["processed_urls"] = list(processed_urls)
-
     if not new_texts:
-        print(f"  [DocAI] No readable PDFs downloaded for {symbol}.")
+        print(f"  [DocAI] Using cached or empty intel for {symbol}.")
         return existing or ExtractedIntelligence().model_dump()
 
     client = genai.Client(api_key=api_key)
@@ -180,6 +180,9 @@ FILING EXCERPTS:
             )
             parsed = _sanitize_payload(json.loads(resp.text))
             cache.setdefault("ticker_intel", {})[symbol] = parsed
+            all_proc = set(cache.get("processed_urls", []))
+            all_proc.update(attempted_urls)
+            cache["processed_urls"] = list(all_proc)
             print(f"  [DocAI] SUCCESS ({model_id}): Extracted intelligence for {symbol}.")
             return parsed
         except Exception as e:
