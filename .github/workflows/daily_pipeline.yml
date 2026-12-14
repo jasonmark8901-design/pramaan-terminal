@@ -3,7 +3,7 @@ name: Pramaan Daily Data Pipeline
 on:
   schedule:
     - cron: '0 11 * * 1-5' # 4:30 PM IST (Mon-Fri)
-  workflow_dispatch:       # Lets you click "Run workflow" manually anytime
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -21,16 +21,36 @@ jobs:
           python-version: '3.13'
           cache: 'pip'
 
+      - name: Set up Typst
+        uses: typst-community/setup-typst@v5
+
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run Pramaan Python Engine
+      - name: Run Pramaan Python & Document AI Engine
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python engine/fetch_india.py
 
+      - name: Compile Typst Institutional PDFs
+        run: |
+          for f in output/tickers/*.json; do
+            sym=$(basename "$f" .json)
+            typst compile --root . --input data_path="$f" report/initiating_coverage.typ "output/pdfs/${sym}_Report.pdf" || echo "Typst skipped $sym"
+          done
+
+      - name: Publish PDFs to GitHub Release (reports-latest)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ls output/pdfs/*.pdf 1> /dev/null 2>&1; then
+            gh release view reports-latest >/dev/null 2>&1 || gh release create reports-latest --title "Latest Institutional Research Reports" --notes "Automated Typst PDFs"
+            gh release upload reports-latest output/pdfs/*.pdf --clobber
+          fi
+
       - name: Publish JSONs to Single-Commit Orphan Data Branch
         run: |
+          rm -rf output/pdfs
           cd output
           git init
           git config user.name "Pramaan Bot"
