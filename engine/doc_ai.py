@@ -3,7 +3,7 @@ import json
 import time
 from typing import Any, Dict, List
 
-import fitz  # PyMuPDF
+import pymupdf
 import requests
 from google import genai
 from google.genai import types
@@ -26,6 +26,15 @@ SLICE_KEYWORDS = [
 MODELS = ["gemini-4-hydrogen", "gemini-3.8-flash"]
 
 
+class BankNbfcMetrics(BaseModel):
+    gnpa: str = Field(default="Not Disclosed")
+    nnpa: str = Field(default="Not Disclosed")
+    pcr: str = Field(default="Not Disclosed")
+    nim: str = Field(default="Not Disclosed")
+    credit_cost: str = Field(default="Not Disclosed")
+    car: str = Field(default="Not Disclosed")
+
+
 class ExtractedIntelligence(BaseModel):
     business_overview: str = Field(default="Not Disclosed")
     investment_thesis_and_catalysts: List[str] = Field(default_factory=list)
@@ -34,7 +43,7 @@ class ExtractedIntelligence(BaseModel):
     unit_economics_and_drivers: List[str] = Field(default_factory=list)
     capex_and_expansion_pipeline: List[str] = Field(default_factory=list)
     credit_rating_and_liquidity: List[str] = Field(default_factory=list)
-    bank_nbfc_metrics: Dict[str, str] = Field(default_factory=dict)
+    bank_nbfc_metrics: BankNbfcMetrics = Field(default_factory=BankNbfcMetrics)
     key_risks_and_flags: List[str] = Field(default_factory=list)
     citations: List[str] = Field(default_factory=list)
 
@@ -84,7 +93,7 @@ def download_and_slice_pdf(url: str, max_pages: int = 18) -> str:
             print(f"    [DocAI] Skipped (HTTP {r.status_code} / non-PDF): {url}")
             return ""
 
-        doc = fitz.open(stream=io.BytesIO(r.content), filetype="pdf")
+        doc = pymupdf.open(stream=io.BytesIO(r.content), filetype="pdf")
         total_pages = len(doc)
         print(f"    [DocAI] Opened PDF ({total_pages} pages): {url}")
 
@@ -120,7 +129,11 @@ def run_document_intelligence(
     daily_budget: List[int],
 ) -> Dict[str, Any]:
     existing = cache.get("ticker_intel", {}).get(symbol)
-    has_valid_intel = bool(existing and existing.get("business_overview") and existing.get("business_overview") != "Not Disclosed")
+    has_valid_intel = bool(
+        existing
+        and existing.get("business_overview")
+        and existing.get("business_overview") != "Not Disclosed"
+    )
 
     if not api_key:
         print(f"  [DocAI] WARNING: GEMINI_API_KEY is empty! Skipping {symbol}.")
@@ -161,7 +174,7 @@ CRITICAL RULES:
 1. ZERO FABRICATION: Only state facts, numbers, store counts, capacity figures, margins, and segments explicitly present in the text. If absent, output "Not Disclosed".
 2. Attach exact page citations like [PPT p.12], [CARE p.2], or [AR p.45] to every single bullet point.
 3. Be thorough and detailed (provide 5-8 rich, data-packed bullets per list where disclosed): extract exact brand names, store/plant counts, square footage, same-store sales growth (SSSG), working capital terms, debt facilities, and management outlook.
-4. If Sector Type is BANK_NBFC, populate bank_nbfc_metrics with exact values for GNPA, NNPA, PCR, NIM, Credit_Cost, and CAR if disclosed.
+4. If Sector Type is BANK_NBFC, populate bank_nbfc_metrics with exact values for gnpa, nnpa, pcr, nim, credit_cost, and car if disclosed; otherwise set each to "Not Disclosed".
 
 FILING EXCERPTS:
 {chr(10).join(new_texts)[:60000]}
