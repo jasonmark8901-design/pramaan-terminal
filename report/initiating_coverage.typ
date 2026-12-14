@@ -7,7 +7,7 @@
 
 #set page(
   paper: "a4",
-  margin: (top: 18mm, bottom: 18mm, left: 14mm, right: 14mm),
+  margin: (top: 18mm, bottom: 18mm, left: 13mm, right: 13mm),
   header: [
     #set text(size: 7.5pt, fill: luma(100))
     *PRAMAAN INSTITUTIONAL RESEARCH* | #data.symbol (BSE: #data.bse_code)
@@ -24,30 +24,30 @@
   ]
 )
 
-#set text(font: ("Liberation Sans", "DejaVu Sans", "New Computer Modern"), size: 9pt, fill: luma(25))
+#set text(font: ("Liberation Sans", "DejaVu Sans", "New Computer Modern"), size: 8.8pt, fill: luma(25))
 #show heading.where(level: 2): it => [
   #v(6pt)
-  #text(fill: rgb("#0f172a"), size: 11.5pt, weight: "bold")[#it.body]
+  #text(fill: rgb("#0f172a"), size: 11pt, weight: "bold")[#it.body]
   #line(length: 100%, stroke: 0.8pt + rgb("#0284c7"))
   #v(4pt)
 ]
 
-#let render_table(title, rows, max_cols: 8) = {
+#let render_table(title, rows, max_cols: 10) = {
   if rows.len() > 0 {
     let cols = rows.first().keys().filter(k => k != "metric")
     let recent = cols.slice(calc.max(0, cols.len() - max_cols))
     table(
-      columns: (2.2fr,) + (1fr,) * recent.len(),
+      columns: (2.1fr,) + (1fr,) * recent.len(),
       stroke: 0.35pt + luma(210),
-      inset: 4pt,
+      inset: 3.5pt,
       fill: (x, y) => if y == 0 { rgb("#0f172a") } else if calc.rem(y, 2) == 0 { rgb("#f8fafc") } else { white },
       table.header(
-        text(fill: white, weight: "bold", size: 8pt)[#title],
-        ..recent.map(c => text(fill: white, weight: "bold", size: 8pt)[#c])
+        text(fill: white, weight: "bold", size: 7.5pt)[#title],
+        ..recent.map(c => text(fill: white, weight: "bold", size: 7.5pt)[#c])
       ),
       ..rows.map(row => (
-        text(weight: "bold", size: 8pt)[#row.at("metric", default: "")],
-        ..recent.map(c => text(size: 8pt)[#row.at(c, default: "-")])
+        text(weight: "bold", size: 7.5pt)[#row.at("metric", default: "")],
+        ..recent.map(c => text(size: 7.5pt)[#row.at(c, default: "-")])
       )).flatten()
     )
   }
@@ -78,29 +78,33 @@
 == 1. Executive Business Overview (Primary Filing Backed)
 #intel.at("business_overview", default: "Not Disclosed")
 
-== 2. 8-Year Revenue, Operating Profit & Margin Trajectory
+== 2. Core Investment Thesis & Key Catalysts
+#let thesis = intel.at("investment_thesis_and_catalysts", default: ())
+#if thesis.len() > 0 [ #for item in thesis [ - #item ] ] else [ - Not Disclosed ]
+
+== 3. 8-Year Revenue, Operating Profit & Margin Trajectory
 #image("/output/charts/" + data.symbol + "_rev.svg", width: 100%)
 
 #pagebreak()
 
 // ================= PAGE 2: BUSINESS, SEGMENTS & UNIT ECONOMICS =================
-== 3. Segment, Geography & Brand Portfolio Mix
+== 4. Segment, Geography & Brand Portfolio Mix
 #let segs = intel.at("segment_and_geo_mix", default: ())
 #if segs.len() > 0 [ #for item in segs [ - #item ] ] else [ - Not Disclosed ]
 #for item in intel.at("product_and_brand_portfolio", default: ()) [ - #item ]
 
-== 4. Unit Economics, Operating Drivers & Capex Runway
+== 5. Unit Economics, Operating Drivers & Capex Runway
 #let units = intel.at("unit_economics_and_drivers", default: ())
 #if units.len() > 0 [ #for item in units [ - #item ] ] else [ - Not Disclosed ]
 #for item in intel.at("capex_and_expansion_pipeline", default: ()) [ - #item ]
 
-== 5. Capital Efficiency (ROCE %) vs. Working Capital Cycle
-#image("/output/charts/" + data.symbol + "_roce.svg", width: 100%)
+== 6. Capex-to-Cash-Flow Inflection Tracker
+#image("/output/charts/" + data.symbol + "_capex.svg", width: 100%)
 
 #pagebreak()
 
 // ================= PAGE 3: FORENSICS, 5-STEP DUPONT & CREDIT =================
-== 6. Indian Accounting Guardrails & Forensic Scorecard
+== 7. Indian Accounting Guardrails & Forensic Scorecard
 #grid(
   columns: (1fr, 1fr),
   gutter: 8pt,
@@ -117,7 +121,7 @@
 #let fnotes = foren.at("notes", default: ())
 #if fnotes.len() > 0 [ #for note in fnotes [ - *Audit Flag:* #note ] ] else [ - No automated forensic anomalies triggered. ]
 
-== 7. 5-Step DuPont ROE Decomposition (Last 5 Years)
+== 8. 5-Step DuPont ROE Decomposition (Last 6 Years)
 #let dp = quant.at("dupont_5step", default: ())
 #if dp.len() > 0 [
   #table(
@@ -140,17 +144,24 @@
   )
 ]
 
-== 8. Credit Rating Rationale, Liquidity & Key Risks
+== 9. Capital Efficiency (ROCE %) vs. Working Capital Cycle
+#image("/output/charts/" + data.symbol + "_roce.svg", width: 100%)
+
+#pagebreak()
+
+// ================= PAGE 4: CREDIT RATING, LIQUIDITY & RISKS =================
+== 10. Credit Rating Rationale & Liquidity Profile
 #let credits = intel.at("credit_rating_and_liquidity", default: ())
 #if credits.len() > 0 [ #for item in credits [ - #item ] ] else [ - Not Disclosed ]
-#v(4pt)
+
+== 11. Key Operating, Governance & Thesis Risks
 #let risks = intel.at("key_risks_and_flags", default: ())
 #if risks.len() > 0 [ #for item in risks [ - *Risk:* #item ] ] else [ - Not Disclosed ]
 
 #pagebreak()
 
-// ================= PAGE 4: VALUATION, MONTE CARLO & OWNERSHIP =================
-== 9. Valuation Scenarios, Reverse DCF & Monte Carlo Distribution
+// ================= PAGE 5: VALUATION, SENSITIVITY & MONTE CARLO =================
+== 12. Valuation Scenarios, 2D Sensitivity & Monte Carlo Distribution
 #grid(
   columns: (1fr, 1fr, 1fr),
   gutter: 8pt,
@@ -159,26 +170,50 @@
   rect(stroke: 0.5pt + luma(200), inset: 8pt)[*Bull Case Target* \ #text(size: 12pt, weight: "bold")[₹#quant.at("bull_target", default: "N/A")] \ P90 Monte Carlo: ₹#quant.at("mc_p90", default: "-")],
 )
 #v(6pt)
+#let sens = quant.at("sensitivity_matrix", default: ())
+#if sens.len() > 0 [
+  #let scols = sens.first().keys().filter(k => k != "wacc")
+  #table(
+    columns: (1.2fr,) + (1fr,) * scols.len(),
+    stroke: 0.35pt + luma(210),
+    inset: 4pt,
+    fill: (x, y) => if y == 0 { rgb("#0f172a") } else { white },
+    table.header(
+      text(fill: white, weight: "bold")[WACC \ Term. G],
+      ..scols.map(c => text(fill: white, weight: "bold")[#c])
+    ),
+    ..sens.map(r => (
+      [*#r.wacc*],
+      ..scols.map(c => [₹#r.at(c, default: "-")])
+    )).flatten()
+  )
+]
+#v(6pt)
 #image("/output/charts/" + data.symbol + "_mc.svg", width: 100%)
 
-== 10. Shareholding Pattern & Institutional Handover
+#pagebreak()
+
+// ================= PAGE 6: INSTITUTIONAL OWNERSHIP & SHAREHOLDING =================
+== 13. Shareholding Pattern & Institutional Handover
 #image("/output/charts/" + data.symbol + "_sh.svg", width: 100%)
-
-#pagebreak()
-
-// ================= PAGE 5+: FULL HISTORICAL FINANCIAL STATEMENTS =================
-== 11. Historical Profit & Loss Statement (Rs. Crores)
-#render_table("Profit & Loss", tables.at("profit_loss", default: ()), max_cols: 8)
-
-== 12. Quarterly Results Trajectory (Rs. Crores)
-#render_table("Quarters", tables.at("quarters", default: ()), max_cols: 8)
-
-#pagebreak()
-
-== 13. Balance Sheet Statement (Rs. Crores)
-#render_table("Balance Sheet", tables.at("balance_sheet", default: ()), max_cols: 8)
-
-== 14. Cash Flow Statement & Efficiency Ratios (Rs. Crores)
-#render_table("Cash Flow", tables.at("cash_flow", default: ()), max_cols: 8)
 #v(6pt)
-#render_table("Efficiency Ratios", tables.at("ratios", default: ()), max_cols: 8)
+#render_table("Quarterly Shareholding (%)", tables.at("shareholding", default: ()), max_cols: 10)
+
+#pagebreak()
+
+// ================= PAGE 7+: FULL 10-YEAR FINANCIAL STATEMENTS =================
+== 14. 10-Year Historical Profit & Loss Statement (Rs. Crores)
+#render_table("Profit & Loss", tables.at("profit_loss", default: ()), max_cols: 10)
+
+== 15. Quarterly Results Trajectory (Rs. Crores)
+#render_table("Quarters", tables.at("quarters", default: ()), max_cols: 10)
+
+#pagebreak()
+
+== 16. 10-Year Balance Sheet Statement (Rs. Crores)
+#render_table("Balance Sheet", tables.at("balance_sheet", default: ()), max_cols: 10)
+
+== 17. 10-Year Cash Flow Statement & Efficiency Ratios (Rs. Crores)
+#render_table("Cash Flow", tables.at("cash_flow", default: ()), max_cols: 10)
+#v(6pt)
+#render_table("Efficiency Ratios", tables.at("ratios", default: ()), max_cols: 10)
