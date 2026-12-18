@@ -1,0 +1,113 @@
+{
+  "updated_at_ist": "2026-12-18 16:55 IST",
+  "stocks": [
+    {
+      "symbol": "TRENT",
+      "bse_code": "500251",
+      "sector_type": "IND_AS_116",
+      "cmp": 3195.9,
+      "return_1y_pct": -20.58,
+      "regime": "Bullish",
+      "rating": "REDUCE",
+      "target_price_base": 1208.2,
+      "implied_upside_pct": -62.2,
+      "flags": {
+        "sector_router": "IND_AS_116",
+        "ind_as_116_warning": true,
+        "other_income_distortion": false,
+        "tax_anomaly_verify_sez": false,
+        "channel_stuffing_alert": false,
+        "institutional_handover": true,
+        "notes": [
+          "Ind-AS 116 Lease-Heavy Sector: EBITDA and CFO are elevated by lease accounting; verify pre-Ind-AS margins.",
+          "Institutional Handover: Promoter holding steady/up while Public (retail) holding declined over 3 quarters."
+        ]
+      }
+    },
+    {
+      "symbol": "HDFCBANK",
+      "bse_code": "500180",
+      "sector_type": "BANK_NBFC",
+      "cmp": 876.45,
+      "return_1y_pct": -9.06,
+      "regime": "Bullish",
+      "rating": "HOLD",
+      "target_price_base": 0.0,
+      "implied_upside_pct": null,
+      "flags": {
+        "sector_router": "BANK_NBFC",
+        "ind_as_116_warning": false,
+        "other_income_distortion": false,
+        "tax_anomaly_verify_sez": false,
+        "channel_stuffing_alert": false,
+        "institutional_handover": false,
+        "notes": [
+          "Bank/NBFC detected: Standard EV/EBITDA, ROIC & Beneish M-Score disabled. Routed to GNPA/NIM/CAR."
+        ]
+      }
+    },
+    {
+      "symbol": "PERSISTENT",
+      "bse_code": "533179",
+      "sector_type": "STANDARD",
+      "cmp": 6429.0,
+      "return_1y_pct": 2.47,
+      "regime": "Bullish",
+      "rating": "ACCUMULATE",
+      "target_price_base": 6943.5,
+      "implied_upside_pct": 8.0,
+      "flags": {
+        "sector_router": "STANDARD",
+        "ind_as_116_warning": false,
+        "other_income_distortion": false,
+        "tax_anomaly_verify_sez": false,
+        "channel_stuffing_alert": false,
+        "institutional_handover": false,
+        "notes": []
+      }
+    },
+    {
+      "symbol": "TITAN",
+      "bse_code": "500114",
+      "sector_type": "IND_AS_116",
+      "cmp": 4662.6,
+      "return_1y_pct": 19.36,
+      "regime": "Bullish",
+      "rating": "REDUCE",
+      "target_price_base": 3698.6,
+      "implied_upside_pct": -20.7,
+      "flags": {
+        "sector_router": "IND_AS_116",
+        "ind_as_116_warning": true,
+        "other_income_distortion": false,
+        "tax_anomaly_verify_sez": false,
+        "channel_stuffing_alert": false,
+        "institutional_handover": true,
+        "notes": [
+          "Ind-AS 116 Lease-Heavy Sector: EBITDA and CFO are elevated by lease accounting; verify pre-Ind-AS margins.",
+          "Institutional Handover: Promoter holding steady/up while Public (retail) holding declined over 3 quarters."
+        ]
+      }
+    },
+    {
+      "symbol": "ITC",
+      "bse_code": "500875",
+      "sector_type": "STANDARD",
+      "cmp": 305.0,
+      "return_1y_pct": -20.11,
+      "regime": "Neutral/Bearish",
+      "rating": "HOLD",
+      "target_price_base": 315.7,
+      "implied_upside_pct": 3.5,
+      "flags": {
+        "sector_router": "STANDARD",
+        "ind_as_116_warning": false,
+        "other_income_distortion": false,
+        "tax_anomaly_verify_sez": false,
+        "channel_stuffing_alert": false,
+        "institutional_handover": false,
+        "notes": []
+      }
+    }
+  ]
+}
