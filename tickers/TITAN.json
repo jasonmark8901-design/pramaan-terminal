@@ -1,0 +1,1732 @@
+{
+  "symbol": "TITAN",
+  "bse_code": "500114",
+  "updated_at_ist": "2026-12-25 16:58 IST",
+  "sector_type": "IND_AS_116",
+  "exclude_years": [],
+  "price_data": {
+    "status": "Verified",
+    "cmp": 4776.0,
+    "high_52w": 5186.7,
+    "low_52w": 3812.49,
+    "dma_50": 4658.43,
+    "dma_200": 4546.61,
+    "return_1y_pct": 22.57,
+    "regime": "Bullish"
+  },
+  "screener_tables": {
+    "quarters": [
+      {
+        "metric": "Sales",
+        "Sep 2023": 12529.0,
+        "Dec 2023": 14164.0,
+        "Mar 2024": 12494.0,
+        "Jun 2024": 13266.0,
+        "Sep 2024": 14534.0,
+        "Dec 2024": 17740.0,
+        "Mar 2025": 14916.0,
+        "Jun 2025": 16523.0,
+        "Sep 2025": 18725.0,
+        "Dec 2025": 25416.0,
+        "Mar 2026": 26920.0,
+        "Jun 2026": 21356.0,
+        "Sep 2026": 20614.0
+      },
+      {
+        "metric": "YoY Sales growth",
+        "Sep 2023": 37.0,
+        "Dec 2023": 22.0,
+        "Mar 2024": 21.0,
+        "Jun 2024": 12.0,
+        "Sep 2024": 16.0,
+        "Dec 2024": 25.0,
+        "Mar 2025": 19.0,
+        "Jun 2025": 25.0,
+        "Sep 2025": 29.0,
+        "Dec 2025": 43.0,
+        "Mar 2026": 80.0,
+        "Jun 2026": 29.0,
+        "Sep 2026": 10.0
+      },
+      {
+        "metric": "Expenses",
+        "Sep 2023": 11118.0,
+        "Dec 2023": 12599.0,
+        "Mar 2024": 11303.0,
+        "Jun 2024": 12019.0,
+        "Sep 2024": 13298.0,
+        "Dec 2024": 16066.0,
+        "Mar 2025": 13379.0,
+        "Jun 2025": 14693.0,
+        "Sep 2025": 16850.0,
+        "Dec 2025": 22703.0,
+        "Mar 2026": 24982.0,
+        "Jun 2026": 18466.0,
+        "Sep 2026": 17631.0
+      },
+      {
+        "metric": "Operating Profit",
+        "Sep 2023": 1411.0,
+        "Dec 2023": 1565.0,
+        "Mar 2024": 1191.0,
+        "Jun 2024": 1247.0,
+        "Sep 2024": 1236.0,
+        "Dec 2024": 1674.0,
+        "Mar 2025": 1537.0,
+        "Jun 2025": 1830.0,
+        "Sep 2025": 1875.0,
+        "Dec 2025": 2713.0,
+        "Mar 2026": 1938.0,
+        "Jun 2026": 2890.0,
+        "Sep 2026": 2983.0
+      },
+      {
+        "metric": "OPM %",
+        "Sep 2023": 11.0,
+        "Dec 2023": 11.0,
+        "Mar 2024": 10.0,
+        "Jun 2024": 9.0,
+        "Sep 2024": 8.0,
+        "Dec 2024": 9.0,
+        "Mar 2025": 10.0,
+        "Jun 2025": 11.0,
+        "Sep 2025": 10.0,
+        "Dec 2025": 11.0,
+        "Mar 2026": 7.0,
+        "Jun 2026": 14.0,
+        "Sep 2026": 14.0
+      },
+      {
+        "metric": "Other Income",
+        "Sep 2023": 125.0,
+        "Dec 2023": 136.0,
+        "Mar 2024": 159.0,
+        "Jun 2024": 120.0,
+        "Sep 2024": 123.0,
+        "Dec 2024": 128.0,
+        "Mar 2025": 116.0,
+        "Jun 2025": 105.0,
+        "Sep 2025": 113.0,
+        "Dec 2025": -1.0,
+        "Mar 2026": 235.0,
+        "Jun 2026": 148.0,
+        "Sep 2026": 816.0
+      },
+      {
+        "metric": "Interest",
+        "Sep 2023": 140.0,
+        "Dec 2023": 169.0,
+        "Mar 2024": 201.0,
+        "Jun 2024": 230.0,
+        "Sep 2024": 240.0,
+        "Dec 2024": 231.0,
+        "Mar 2025": 252.0,
+        "Jun 2025": 271.0,
+        "Sep 2025": 277.0,
+        "Dec 2025": 282.0,
+        "Mar 2026": 350.0,
+        "Jun 2026": 353.0,
+        "Sep 2026": 536.0
+      },
+      {
+        "metric": "Depreciation",
+        "Sep 2023": 144.0,
+        "Dec 2023": 154.0,
+        "Mar 2024": 158.0,
+        "Jun 2024": 164.0,
+        "Sep 2024": 171.0,
+        "Dec 2024": 175.0,
+        "Mar 2025": 183.0,
+        "Jun 2025": 184.0,
+        "Sep 2025": 189.0,
+        "Dec 2025": 207.0,
+        "Mar 2026": 246.0,
+        "Jun 2026": 256.0,
+        "Sep 2026": 263.0
+      },
+      {
+        "metric": "Profit before tax",
+        "Sep 2023": 1252.0,
+        "Dec 2023": 1378.0,
+        "Mar 2024": 991.0,
+        "Jun 2024": 973.0,
+        "Sep 2024": 948.0,
+        "Dec 2024": 1396.0,
+        "Mar 2025": 1218.0,
+        "Jun 2025": 1480.0,
+        "Sep 2025": 1522.0,
+        "Dec 2025": 2223.0,
+        "Mar 2026": 1577.0,
+        "Jun 2026": 2429.0,
+        "Sep 2026": 3000.0
+      },
+      {
+        "metric": "Tax %",
+        "Sep 2023": 27.0,
+        "Dec 2023": 24.0,
+        "Mar 2024": 22.0,
+        "Jun 2024": 27.0,
+        "Sep 2024": 26.0,
+        "Dec 2024": 25.0,
+        "Mar 2025": 28.0,
+        "Jun 2025": 26.0,
+        "Sep 2025": 26.0,
+        "Dec 2025": 24.0,
+        "Mar 2026": 25.0,
+        "Jun 2026": 27.0,
+        "Sep 2026": 20.0
+      },
+      {
+        "metric": "Net Profit",
+        "Sep 2023": 916.0,
+        "Dec 2023": 1053.0,
+        "Mar 2024": 771.0,
+        "Jun 2024": 715.0,
+        "Sep 2024": 704.0,
+        "Dec 2024": 1047.0,
+        "Mar 2025": 871.0,
+        "Jun 2025": 1091.0,
+        "Sep 2025": 1120.0,
+        "Dec 2025": 1684.0,
+        "Mar 2026": 1179.0,
+        "Jun 2026": 1777.0,
+        "Sep 2026": 2393.0
+      },
+      {
+        "metric": "EPS in Rs",
+        "Sep 2023": 10.31,
+        "Dec 2023": 11.86,
+        "Mar 2024": 8.68,
+        "Jun 2024": 8.05,
+        "Sep 2024": 7.93,
+        "Dec 2024": 11.79,
+        "Mar 2025": 9.81,
+        "Jun 2025": 12.29,
+        "Sep 2025": 12.62,
+        "Dec 2025": 18.97,
+        "Mar 2026": 13.28,
+        "Jun 2026": 20.02,
+        "Sep 2026": 26.95
+      }
+    ],
+    "profit_loss": [
+      {
+        "metric": "Sales",
+        "Mar 2015": 11913.0,
+        "Mar 2016": 11276.0,
+        "Mar 2017": 13261.0,
+        "Mar 2018": 16120.0,
+        "Mar 2019": 19779.0,
+        "Mar 2020": 21052.0,
+        "Mar 2021": 21644.0,
+        "Mar 2022": 28799.0,
+        "Mar 2023": 40575.0,
+        "Mar 2024": 51084.0,
+        "Mar 2025": 60456.0,
+        "Mar 2026": 87584.0,
+        "TTM": 94306.0
+      },
+      {
+        "metric": "Sales growth",
+        "Mar 2015": 9.0,
+        "Mar 2016": -5.0,
+        "Mar 2017": 18.0,
+        "Mar 2018": 22.0,
+        "Mar 2019": 23.0,
+        "Mar 2020": 6.0,
+        "Mar 2021": 3.0,
+        "Mar 2022": 33.0,
+        "Mar 2023": 41.0,
+        "Mar 2024": 26.0,
+        "Mar 2025": 18.0,
+        "Mar 2026": 45.0,
+        "TTM": 39.0
+      },
+      {
+        "metric": "Expenses",
+        "Mar 2015": 10761.0,
+        "Mar 2016": 10337.0,
+        "Mar 2017": 12097.0,
+        "Mar 2018": 14476.0,
+        "Mar 2019": 17785.0,
+        "Mar 2020": 18589.0,
+        "Mar 2021": 19919.0,
+        "Mar 2022": 25455.0,
+        "Mar 2023": 35693.0,
+        "Mar 2024": 45792.0,
+        "Mar 2025": 54762.0,
+        "Mar 2026": 79227.0,
+        "TTM": 83782.0
+      },
+      {
+        "metric": "Operating Profit",
+        "Mar 2015": 1153.0,
+        "Mar 2016": 939.0,
+        "Mar 2017": 1164.0,
+        "Mar 2018": 1644.0,
+        "Mar 2019": 1994.0,
+        "Mar 2020": 2463.0,
+        "Mar 2021": 1725.0,
+        "Mar 2022": 3344.0,
+        "Mar 2023": 4882.0,
+        "Mar 2024": 5292.0,
+        "Mar 2025": 5694.0,
+        "Mar 2026": 8357.0,
+        "TTM": 10524.0
+      },
+      {
+        "metric": "OPM %",
+        "Mar 2015": 10.0,
+        "Mar 2016": 8.0,
+        "Mar 2017": 9.0,
+        "Mar 2018": 10.0,
+        "Mar 2019": 10.0,
+        "Mar 2020": 12.0,
+        "Mar 2021": 8.0,
+        "Mar 2022": 12.0,
+        "Mar 2023": 12.0,
+        "Mar 2024": 10.0,
+        "Mar 2025": 9.0,
+        "Mar 2026": 10.0,
+        "TTM": 11.0
+      },
+      {
+        "metric": "Other Income",
+        "Mar 2015": 67.0,
+        "Mar 2016": 69.0,
+        "Mar 2017": -42.0,
+        "Mar 2018": 70.0,
+        "Mar 2019": 178.0,
+        "Mar 2020": 153.0,
+        "Mar 2021": 180.0,
+        "Mar 2022": 177.0,
+        "Mar 2023": 306.0,
+        "Mar 2024": 534.0,
+        "Mar 2025": 487.0,
+        "Mar 2026": 450.0,
+        "TTM": 1198.0
+      },
+      {
+        "metric": "Interest",
+        "Mar 2015": 81.0,
+        "Mar 2016": 42.0,
+        "Mar 2017": 38.0,
+        "Mar 2018": 53.0,
+        "Mar 2019": 53.0,
+        "Mar 2020": 166.0,
+        "Mar 2021": 203.0,
+        "Mar 2022": 218.0,
+        "Mar 2023": 300.0,
+        "Mar 2024": 619.0,
+        "Mar 2025": 953.0,
+        "Mar 2026": 1180.0,
+        "TTM": 1521.0
+      },
+      {
+        "metric": "Depreciation",
+        "Mar 2015": 90.0,
+        "Mar 2016": 98.0,
+        "Mar 2017": 111.0,
+        "Mar 2018": 131.0,
+        "Mar 2019": 163.0,
+        "Mar 2020": 348.0,
+        "Mar 2021": 375.0,
+        "Mar 2022": 399.0,
+        "Mar 2023": 441.0,
+        "Mar 2024": 584.0,
+        "Mar 2025": 693.0,
+        "Mar 2026": 826.0,
+        "TTM": 972.0
+      },
+      {
+        "metric": "Profit before tax",
+        "Mar 2015": 1049.0,
+        "Mar 2016": 868.0,
+        "Mar 2017": 973.0,
+        "Mar 2018": 1530.0,
+        "Mar 2019": 1957.0,
+        "Mar 2020": 2102.0,
+        "Mar 2021": 1327.0,
+        "Mar 2022": 2904.0,
+        "Mar 2023": 4447.0,
+        "Mar 2024": 4623.0,
+        "Mar 2025": 4535.0,
+        "Mar 2026": 6801.0,
+        "TTM": 9229.0
+      },
+      {
+        "metric": "Tax %",
+        "Mar 2015": 22.0,
+        "Mar 2016": 22.0,
+        "Mar 2017": 28.0,
+        "Mar 2018": 28.0,
+        "Mar 2019": 29.0,
+        "Mar 2020": 29.0,
+        "Mar 2021": 27.0,
+        "Mar 2022": 24.0,
+        "Mar 2023": 26.0,
+        "Mar 2024": 24.0,
+        "Mar 2025": 26.0,
+        "Mar 2026": 25.0,
+        "TTM": null
+      },
+      {
+        "metric": "Net Profit",
+        "Mar 2015": 816.0,
+        "Mar 2016": 675.0,
+        "Mar 2017": 697.0,
+        "Mar 2018": 1102.0,
+        "Mar 2019": 1389.0,
+        "Mar 2020": 1493.0,
+        "Mar 2021": 974.0,
+        "Mar 2022": 2198.0,
+        "Mar 2023": 3274.0,
+        "Mar 2024": 3496.0,
+        "Mar 2025": 3337.0,
+        "Mar 2026": 5073.0,
+        "TTM": 7033.0
+      },
+      {
+        "metric": "EPS in Rs",
+        "Mar 2015": 9.19,
+        "Mar 2016": 7.6,
+        "Mar 2017": 8.01,
+        "Mar 2018": 12.73,
+        "Mar 2019": 15.82,
+        "Mar 2020": 16.91,
+        "Mar 2021": 10.96,
+        "Mar 2022": 24.48,
+        "Mar 2023": 36.61,
+        "Mar 2024": 39.38,
+        "Mar 2025": 37.59,
+        "Mar 2026": 57.14,
+        "TTM": 79.22
+      },
+      {
+        "metric": "Dividend Payout %",
+        "Mar 2015": 25.0,
+        "Mar 2016": 29.0,
+        "Mar 2017": 32.0,
+        "Mar 2018": 29.0,
+        "Mar 2019": 32.0,
+        "Mar 2020": 24.0,
+        "Mar 2021": 37.0,
+        "Mar 2022": 31.0,
+        "Mar 2023": 27.0,
+        "Mar 2024": 28.0,
+        "Mar 2025": 29.0,
+        "Mar 2026": 26.0,
+        "TTM": null
+      }
+    ],
+    "balance_sheet": [
+      {
+        "metric": "Equity Capital",
+        "Mar 2015": 89.0,
+        "Mar 2016": 89.0,
+        "Mar 2017": 89.0,
+        "Mar 2018": 89.0,
+        "Mar 2019": 89.0,
+        "Mar 2020": 89.0,
+        "Mar 2021": 89.0,
+        "Mar 2022": 89.0,
+        "Mar 2023": 89.0,
+        "Mar 2024": 89.0,
+        "Mar 2025": 89.0,
+        "Mar 2026": 89.0,
+        "Sep 2026": 89.0
+      },
+      {
+        "metric": "Reserves",
+        "Mar 2015": 2995.0,
+        "Mar 2016": 3418.0,
+        "Mar 2017": 4144.0,
+        "Mar 2018": 5001.0,
+        "Mar 2019": 5981.0,
+        "Mar 2020": 6580.0,
+        "Mar 2021": 7408.0,
+        "Mar 2022": 9214.0,
+        "Mar 2023": 11762.0,
+        "Mar 2024": 9304.0,
+        "Mar 2025": 11535.0,
+        "Mar 2026": 15614.0,
+        "Sep 2026": 18174.0
+      },
+      {
+        "metric": "Borrowings",
+        "Mar 2015": 100.0,
+        "Mar 2016": 113.0,
+        "Mar 2017": 1882.0,
+        "Mar 2018": 1691.0,
+        "Mar 2019": 2393.0,
+        "Mar 2020": 3562.0,
+        "Mar 2021": 5638.0,
+        "Mar 2022": 7275.0,
+        "Mar 2023": 9367.0,
+        "Mar 2024": 15528.0,
+        "Mar 2025": 20777.0,
+        "Mar 2026": 30621.0,
+        "Sep 2026": 27638.0
+      },
+      {
+        "metric": "Other Liabilities",
+        "Mar 2015": 2684.0,
+        "Mar 2016": 2723.0,
+        "Mar 2017": 2293.0,
+        "Mar 2018": 2740.0,
+        "Mar 2019": 3247.0,
+        "Mar 2020": 3313.0,
+        "Mar 2021": 3309.0,
+        "Mar 2022": 4610.0,
+        "Mar 2023": 5802.0,
+        "Mar 2024": 6626.0,
+        "Mar 2025": 8244.0,
+        "Mar 2026": 14237.0,
+        "Sep 2026": 25905.0
+      },
+      {
+        "metric": "Total Liabilities",
+        "Mar 2015": 5868.0,
+        "Mar 2016": 6342.0,
+        "Mar 2017": 8408.0,
+        "Mar 2018": 9521.0,
+        "Mar 2019": 11710.0,
+        "Mar 2020": 13544.0,
+        "Mar 2021": 16444.0,
+        "Mar 2022": 21188.0,
+        "Mar 2023": 27020.0,
+        "Mar 2024": 31547.0,
+        "Mar 2025": 40645.0,
+        "Mar 2026": 60561.0,
+        "Sep 2026": 71806.0
+      },
+      {
+        "metric": "Fixed Assets",
+        "Mar 2015": 699.0,
+        "Mar 2016": 771.0,
+        "Mar 2017": 1189.0,
+        "Mar 2018": 1474.0,
+        "Mar 2019": 1567.0,
+        "Mar 2020": 2633.0,
+        "Mar 2021": 2523.0,
+        "Mar 2022": 2544.0,
+        "Mar 2023": 2998.0,
+        "Mar 2024": 3709.0,
+        "Mar 2025": 4062.0,
+        "Mar 2026": 6878.0,
+        "Sep 2026": 7159.0
+      },
+      {
+        "metric": "CWIP",
+        "Mar 2015": 55.0,
+        "Mar 2016": 107.0,
+        "Mar 2017": 152.0,
+        "Mar 2018": 43.0,
+        "Mar 2019": 32.0,
+        "Mar 2020": 18.0,
+        "Mar 2021": 32.0,
+        "Mar 2022": 85.0,
+        "Mar 2023": 144.0,
+        "Mar 2024": 97.0,
+        "Mar 2025": 105.0,
+        "Mar 2026": 163.0,
+        "Sep 2026": 142.0
+      },
+      {
+        "metric": "Investments",
+        "Mar 2015": 3.0,
+        "Mar 2016": 30.0,
+        "Mar 2017": 431.0,
+        "Mar 2018": 36.0,
+        "Mar 2019": 108.0,
+        "Mar 2020": 158.0,
+        "Mar 2021": 2824.0,
+        "Mar 2022": 294.0,
+        "Mar 2023": 2515.0,
+        "Mar 2024": 2345.0,
+        "Mar 2025": 1988.0,
+        "Mar 2026": 3506.0,
+        "Sep 2026": 2672.0
+      },
+      {
+        "metric": "Other Assets",
+        "Mar 2015": 5111.0,
+        "Mar 2016": 5434.0,
+        "Mar 2017": 6636.0,
+        "Mar 2018": 7968.0,
+        "Mar 2019": 10003.0,
+        "Mar 2020": 10735.0,
+        "Mar 2021": 11065.0,
+        "Mar 2022": 18265.0,
+        "Mar 2023": 21363.0,
+        "Mar 2024": 25396.0,
+        "Mar 2025": 34490.0,
+        "Mar 2026": 50014.0,
+        "Sep 2026": 61833.0
+      },
+      {
+        "metric": "Total Assets",
+        "Mar 2015": 5868.0,
+        "Mar 2016": 6342.0,
+        "Mar 2017": 8408.0,
+        "Mar 2018": 9521.0,
+        "Mar 2019": 11710.0,
+        "Mar 2020": 13544.0,
+        "Mar 2021": 16444.0,
+        "Mar 2022": 21188.0,
+        "Mar 2023": 27020.0,
+        "Mar 2024": 31547.0,
+        "Mar 2025": 40645.0,
+        "Mar 2026": 60561.0,
+        "Sep 2026": 71806.0
+      }
+    ],
+    "cash_flow": [
+      {
+        "metric": "Cash from Operating Activity",
+        "Mar 2015": 503.0,
+        "Mar 2016": 576.0,
+        "Mar 2017": 1712.0,
+        "Mar 2018": -51.0,
+        "Mar 2019": 1243.0,
+        "Mar 2020": -348.0,
+        "Mar 2021": 4139.0,
+        "Mar 2022": -724.0,
+        "Mar 2023": 1370.0,
+        "Mar 2024": 1695.0,
+        "Mar 2025": -541.0,
+        "Mar 2026": 5590.0
+      },
+      {
+        "metric": "Cash from Investing Activity",
+        "Mar 2015": -118.0,
+        "Mar 2016": -159.0,
+        "Mar 2017": -953.0,
+        "Mar 2018": 98.0,
+        "Mar 2019": -797.0,
+        "Mar 2020": 235.0,
+        "Mar 2021": -2799.0,
+        "Mar 2022": 1165.0,
+        "Mar 2023": -1814.0,
+        "Mar 2024": -189.0,
+        "Mar 2025": 546.0,
+        "Mar 2026": -2965.0
+      },
+      {
+        "metric": "Cash from Financing Activity",
+        "Mar 2015": -1005.0,
+        "Mar 2016": -505.0,
+        "Mar 2017": -166.0,
+        "Mar 2018": -252.0,
+        "Mar 2019": -489.0,
+        "Mar 2020": -242.0,
+        "Mar 2021": -1234.0,
+        "Mar 2022": -403.0,
+        "Mar 2023": 457.0,
+        "Mar 2024": -1329.0,
+        "Mar 2025": -7.0,
+        "Mar 2026": -2159.0
+      },
+      {
+        "metric": "Net Cash Flow",
+        "Mar 2015": -620.0,
+        "Mar 2016": -88.0,
+        "Mar 2017": 594.0,
+        "Mar 2018": -206.0,
+        "Mar 2019": -43.0,
+        "Mar 2020": -355.0,
+        "Mar 2021": 106.0,
+        "Mar 2022": 38.0,
+        "Mar 2023": 13.0,
+        "Mar 2024": 177.0,
+        "Mar 2025": -2.0,
+        "Mar 2026": 466.0
+      },
+      {
+        "metric": "Free Cash Flow",
+        "Mar 2015": 296.0,
+        "Mar 2016": 324.0,
+        "Mar 2017": 1461.0,
+        "Mar 2018": -350.0,
+        "Mar 2019": 980.0,
+        "Mar 2020": -693.0,
+        "Mar 2021": 4000.0,
+        "Mar 2022": -940.0,
+        "Mar 2023": 950.0,
+        "Mar 2024": 1024.0,
+        "Mar 2025": -1011.0,
+        "Mar 2026": 4713.0
+      },
+      {
+        "metric": "CFO/EBITDA",
+        "Mar 2015": 65.0,
+        "Mar 2016": 83.0,
+        "Mar 2017": 171.0,
+        "Mar 2018": 25.0,
+        "Mar 2019": 94.0,
+        "Mar 2020": 8.0,
+        "Mar 2021": 256.0,
+        "Mar 2022": 2.0,
+        "Mar 2023": 52.0,
+        "Mar 2024": 54.0,
+        "Mar 2025": 10.0,
+        "Mar 2026": 88.0
+      }
+    ],
+    "ratios": [
+      {
+        "metric": "Debtor Days",
+        "Mar 2015": 6.0,
+        "Mar 2016": 6.0,
+        "Mar 2017": 6.0,
+        "Mar 2018": 7.0,
+        "Mar 2019": 8.0,
+        "Mar 2020": 5.0,
+        "Mar 2021": 6.0,
+        "Mar 2022": 7.0,
+        "Mar 2023": 6.0,
+        "Mar 2024": 7.0,
+        "Mar 2025": 6.0,
+        "Mar 2026": 4.0
+      },
+      {
+        "metric": "Inventory Days",
+        "Mar 2015": 169.0,
+        "Mar 2016": 198.0,
+        "Mar 2017": 189.0,
+        "Mar 2018": 185.0,
+        "Mar 2019": 178.0,
+        "Mar 2020": 195.0,
+        "Mar 2021": 187.0,
+        "Mar 2022": 230.0,
+        "Mar 2023": 199.0,
+        "Mar 2024": 176.0,
+        "Mar 2025": 217.0,
+        "Mar 2026": 222.0
+      },
+      {
+        "metric": "Days Payable",
+        "Mar 2015": 81.0,
+        "Mar 2016": 74.0,
+        "Mar 2017": 30.0,
+        "Mar 2018": 27.0,
+        "Mar 2019": 23.0,
+        "Mar 2020": 14.0,
+        "Mar 2021": 18.0,
+        "Mar 2022": 22.0,
+        "Mar 2023": 15.0,
+        "Mar 2024": 13.0,
+        "Mar 2025": 15.0,
+        "Mar 2026": 15.0
+      },
+      {
+        "metric": "Cash Conversion Cycle",
+        "Mar 2015": 94.0,
+        "Mar 2016": 131.0,
+        "Mar 2017": 165.0,
+        "Mar 2018": 164.0,
+        "Mar 2019": 163.0,
+        "Mar 2020": 186.0,
+        "Mar 2021": 176.0,
+        "Mar 2022": 215.0,
+        "Mar 2023": 191.0,
+        "Mar 2024": 171.0,
+        "Mar 2025": 208.0,
+        "Mar 2026": 211.0
+      },
+      {
+        "metric": "Working Capital Days",
+        "Mar 2015": 59.0,
+        "Mar 2016": 74.0,
+        "Mar 2017": 42.0,
+        "Mar 2018": 60.0,
+        "Mar 2019": 55.0,
+        "Mar 2020": 69.0,
+        "Mar 2021": 36.0,
+        "Mar 2022": 68.0,
+        "Mar 2023": 51.0,
+        "Mar 2024": 42.0,
+        "Mar 2025": 35.0,
+        "Mar 2026": 28.0
+      },
+      {
+        "metric": "ROCE %",
+        "Mar 2015": 35.0,
+        "Mar 2016": 27.0,
+        "Mar 2017": 23.0,
+        "Mar 2018": 25.0,
+        "Mar 2019": 26.0,
+        "Mar 2020": 24.0,
+        "Mar 2021": 13.0,
+        "Mar 2022": 21.0,
+        "Mar 2023": 25.0,
+        "Mar 2024": 23.0,
+        "Mar 2025": 19.0,
+        "Mar 2026": 21.0
+      }
+    ],
+    "shareholding": [
+      {
+        "metric": "Promoters",
+        "Dec 2023": 52.9,
+        "Mar 2024": 52.9,
+        "Jun 2024": 52.9,
+        "Sep 2024": 52.9,
+        "Dec 2024": 52.9,
+        "Mar 2025": 52.9,
+        "Jun 2025": 52.9,
+        "Sep 2025": 52.9,
+        "Dec 2025": 52.9,
+        "Mar 2026": 52.9,
+        "Jun 2026": 52.9,
+        "Sep 2026": 52.9
+      },
+      {
+        "metric": "FIIs",
+        "Dec 2023": 18.89,
+        "Mar 2024": 19.01,
+        "Jun 2024": 18.21,
+        "Sep 2024": 18.23,
+        "Dec 2024": 18.11,
+        "Mar 2025": 17.82,
+        "Jun 2025": 17.54,
+        "Sep 2025": 16.11,
+        "Dec 2025": 15.55,
+        "Mar 2026": 15.65,
+        "Jun 2026": 15.39,
+        "Sep 2026": 16.37
+      },
+      {
+        "metric": "DIIs",
+        "Dec 2023": 10.25,
+        "Mar 2024": 10.29,
+        "Jun 2024": 10.68,
+        "Sep 2024": 11.28,
+        "Dec 2024": 11.37,
+        "Mar 2025": 12.01,
+        "Jun 2025": 12.59,
+        "Sep 2025": 13.99,
+        "Dec 2025": 14.83,
+        "Mar 2026": 14.84,
+        "Jun 2026": 15.15,
+        "Sep 2026": 14.42
+      },
+      {
+        "metric": "Government",
+        "Dec 2023": 0.17,
+        "Mar 2024": 0.17,
+        "Jun 2024": 0.19,
+        "Sep 2024": 0.19,
+        "Dec 2024": 0.19,
+        "Mar 2025": 0.19,
+        "Jun 2025": 0.19,
+        "Sep 2025": 0.19,
+        "Dec 2025": 0.19,
+        "Mar 2026": 0.19,
+        "Jun 2026": 0.19,
+        "Sep 2026": 0.0
+      },
+      {
+        "metric": "Public",
+        "Dec 2023": 17.77,
+        "Mar 2024": 17.57,
+        "Jun 2024": 17.94,
+        "Sep 2024": 17.33,
+        "Dec 2024": 17.35,
+        "Mar 2025": 17.01,
+        "Jun 2025": 16.69,
+        "Sep 2025": 16.76,
+        "Dec 2025": 16.45,
+        "Mar 2026": 16.34,
+        "Jun 2026": 16.31,
+        "Sep 2026": 16.2
+      },
+      {
+        "metric": "Others",
+        "Dec 2023": 0.0,
+        "Mar 2024": 0.08,
+        "Jun 2024": 0.08,
+        "Sep 2024": 0.08,
+        "Dec 2024": 0.08,
+        "Mar 2025": 0.08,
+        "Jun 2025": 0.08,
+        "Sep 2025": 0.08,
+        "Dec 2025": 0.08,
+        "Mar 2026": 0.08,
+        "Jun 2026": 0.05,
+        "Sep 2026": 0.1
+      },
+      {
+        "metric": "No. of Shareholders",
+        "Dec 2023": 710646.0,
+        "Mar 2024": 749319.0,
+        "Jun 2024": 880587.0,
+        "Sep 2024": 824661.0,
+        "Dec 2024": 875901.0,
+        "Mar 2025": 855126.0,
+        "Jun 2025": 792131.0,
+        "Sep 2025": 795466.0,
+        "Dec 2025": 749373.0,
+        "Mar 2026": 735599.0,
+        "Jun 2026": 733428.0,
+        "Sep 2026": 724298.0
+      }
+    ]
+  },
+  "document_links": {
+    "annual_reports": [
+      {
+        "title": "Annual Report 2026",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1e85b157-d3b6-44c8-ab75-4776048dab00.pdf"
+      },
+      {
+        "title": "Annual Report 2025",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/92f76ec9-cc9b-4534-ad82-2cbd920a55b7.pdf"
+      },
+      {
+        "title": "Annual Report 2024",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6b841ec3-461e-4368-8fb9-d95df5065e11.pdf"
+      },
+      {
+        "title": "Annual Report 2023",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/45417344-b78e-4ff6-8085-7c17a0e906db.pdf"
+      },
+      {
+        "title": "Annual Report 2022",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/73425500114_05_07_22.pdf"
+      },
+      {
+        "title": "Annual Report 2021",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/68767500114.pdf"
+      },
+      {
+        "title": "Annual Report 2020",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/5001140320.pdf"
+      },
+      {
+        "title": "Annual Report 2019",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/5001140319.pdf"
+      },
+      {
+        "title": "Annual Report 2018",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/5001140318.pdf"
+      },
+      {
+        "title": "Annual Report 2017",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/5001140317.pdf"
+      },
+      {
+        "title": "Annual Report 2016",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/5001140316.pdf"
+      },
+      {
+        "title": "Annual Report 2015",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/5001140315.pdf"
+      },
+      {
+        "title": "Annual Report 2014",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/5001140314.pdf"
+      },
+      {
+        "title": "Annual Report 2013",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/5001140313.pdf"
+      },
+      {
+        "title": "Annual Report 2012",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500114/5001140312.pdf"
+      }
+    ],
+    "credit_ratings": [
+      {
+        "title": "Rating update 1 Dec from crisil",
+        "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/TitanCompanyLimited_December 01_ 2026_RR_410658.html"
+      },
+      {
+        "title": "Rating update 25 Nov from icra",
+        "url": "https://www.icra.in/Rationale/ShowRationaleReport/?Id=147117"
+      },
+      {
+        "title": "Rating update 23 Sep from crisil",
+        "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/TitanCompanyLimited_September 23_ 2026_RR_405400.html"
+      },
+      {
+        "title": "Rating update 21 Sep from care",
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202609120912_Titan_Company_Limited.pdf"
+      },
+      {
+        "title": "Rating update 3 Aug from care",
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202608120808_Titan_Company_Limited.pdf"
+      },
+      {
+        "title": "Rating update 30 Jul from crisil",
+        "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/TitanCompanyLimited_July 30_ 2026_RR_400718.html"
+      }
+    ],
+    "concalls": [
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=daa6c172-771a-4af5-b4b3-9813fdf7536a.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4287a766-ee46-4987-a623-d5715303854c.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f70a0a33-43cf-40b6-a753-67b06123e8de.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b02a958-6fd3-4a5c-86f9-b741a1e20ddd.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1a3bc0e3-c7ff-4887-a18a-f73fd400e8ca.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2a44057f-f3eb-4183-a3f0-08dafa095930.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=50c87137-297a-4b93-81ce-024b08b65b09.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0ee5b68b-8f66-4705-9a84-9debaa9aae1d.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c59f4f91-69ed-4be2-9374-d369ac3ba0f4.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c3a5d70a-78ac-4407-aed7-e06b93e17a8f.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f5f3ace-fe6b-4549-952e-8f8c2a9dbe23.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=91e6dc31-44a8-4bae-bea2-9f10e08c8dec.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5e22db5b-633b-4bc9-bc79-f281d0dcfa96.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0dac2b9f-43e8-45a3-b740-77eb219ad965.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c30ed25f-9212-411d-bce8-0ba98361a738.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fd2cdcfd-40b3-41b2-a164-c70724772ee8.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a043aef-45e7-4f5e-a8ab-eac5ef191365.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b12f030-221a-4dd4-81b5-ce2723150a9a.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6aea44df-c40b-42aa-9c1b-7179ac491020.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b28c2675-91ae-4c88-b03b-5dfbbce6bfcb.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7e8defd7-7abf-498e-ba37-e604afdf19da.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.titancompany.in/sites/default/files/2024-08/Q1FY25%20Earnings%20Presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=053a0123-0143-4181-b688-a0576aca84c1.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e9fbd222-c220-41f2-8d15-1bf7175e904a.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=25f69d4b-4b90-4b69-80cb-da8b38788d9d.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ac2e841a-c6e8-47b4-b804-aff4113bf0b5.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c1bfbdb2-92c2-44f4-8fc0-617b9ea463c7.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cf53d432-9035-4e77-9a07-d57bc5ed0454.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=27c7a225-cfb5-4ee1-ae82-6ed4696d8ddd.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1d9b698b-cb02-4fd1-82d3-6781e3c13f0f.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a4c1459-96b8-4fdc-961e-d9e0b1f532f5.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6d475788-18fb-4256-a5cf-f966f351a27e.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4de74390-24ad-44ef-811d-963cba2467d5.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ce70ef38-a3f4-46a0-8fcf-51451d73d7ec.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=78a57240-a12c-471b-a6ab-46182a7cb6ab.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=32464b64-465d-4a5f-9750-b3c38e1fc275.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39c4032a-db76-4bfb-8a49-5171b6a279b4.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9c0dfd70-25be-4194-86cf-8883d9e72bbb.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a4c6bdeb-dcd2-4760-b9aa-e6177a1db1fc.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4a7735a9-a225-4f4d-b7f8-5b63af8a23ee.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e1b661a4-6878-49d1-8d92-30ae9c5b31fb.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=91dd0cb8-0bea-4659-82c4-cbc68f63a2a6.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d45c51bc-3c0e-4d15-810f-74e6a4a4a7dc.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9293c434-9dde-492a-9cfb-3d8490c4cc2d.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=09bfc085-67f8-4e5d-83e5-78c452fb6519.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cdd41b7e-3cb0-4bbc-8003-38323a52026a.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8dee69d1-5412-4801-8095-f6d01f70e616.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2101b735-2e33-44fe-a835-196d7381290e.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Titan%20Earnings%20Call%20Transcript%20Q1%20FY%2722.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ccc74eba-ecc5-49dc-97b3-119030dbf8f0.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d3ea92bf-4e27-405f-b64e-761500cf0cab.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Titan-Earnings-Apr29-2021.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ca58b3b9-180a-4e83-b81e-94925ab78de7.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Titan-Earnings-10Feb-2021.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1ea99adf-7e4e-41ad-a32f-04145a0a7317.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ff819dff-42e8-4abb-b60f-d6f4099d5cf9.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Titan-Earnings-Oct28-2020%20Transcript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bc89be4d-8aae-4295-91c0-ae47dfbf7acd.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Q1%20FY21%20Transcript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5d4dceb0-efc8-4959-afc0-fb2ab2739c7d.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9e8e384c-7b12-4739-b8d6-2f2fad63b408.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Q4%20FY20%20Transcript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1a914094-ca22-4234-ab7b-9c7ca38ffdaa.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bebcfabe-0ba2-4881-8b76-735ce63800f4.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b5b8322d-9a5d-4432-b1b2-eae36e31cd5d.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fec88b03-4b79-445d-b389-ee1d828d56ca.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Q3%20FY20%20Earnings%20Call%20Transcript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f0b5a3f8-ec33-4f52-b0a0-bc33b1a531cd.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/2023-08/Q3%20FY20%20Earnings%20Call%20Transcript.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/TitanCompany-Earnings-05Nov2019%20%281%29.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ce73f512-5c1f-4129-a94a-269d73397772.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b8293e6b-feaa-46d0-86ea-6ad5ef778d11.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=af36728a-174a-433d-b6cb-bebd07a89488.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Q1%2720%20-%20Earnings%20Call%20Transcript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=da941f12-ff6d-424b-9065-0092fe18bc62.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Q4%2719%20Earnings%20Call%20Transcript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b449d09a-dcae-4176-9112-2970ad37c36e.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=df97370e-8ae0-4b6a-842a-9e24c92d6771.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Q3%20FY%20%2719%20-%20Earnings%20Call%20Transcript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=72278068-4e6b-49bc-ba95-30ed54bce7eb.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Q2%2719%20Earnings%20Call%20Transcript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=793b93be-32dd-4842-8477-98442ea7b8c0.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Titan%20-%20Q1%2719%20Earnings%20Call%20-%20Transcript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ccb6a69b-9e32-4ed6-9c11-3219d7965727.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/Titan-Earnings-May10-2018.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=43664512-d361-4973-8cf6-6f75349105e4.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.titancompany.in/sites/default/files/TitanCo-Earnings-04Nov-2016.pdf"
+      }
+    ]
+  },
+  "document_intel": {
+    "business_overview": "Titan Company Limited is a leading Indian consumer lifestyle enterprise operating across Jewellery, Watches & Wearables, EyeCare, Fragrances & Fashion Accessories, and Indian Dress Wear divisions [AR p.122, AR p.162]. In FY 2022-23, standalone total revenue grew 41% YoY to Rs. 38,270 crore (from Rs. 27,210 crore in FY22), profit before tax and exceptional items rose 50% to Rs. 4,465 crore, and net profit increased 53% to Rs. 3,333 crore, while consolidated revenue reached Rs. 40,575 crore (up from Rs. 28,799 crore in FY22) [AR p.122]. Supported by state-of-the-art manufacturing plants, an in-house Design Excellence Centre (DEC), omni-channel capabilities, and an expanding retail network, Titan also scaled its international presence in the GCC and the USA during FY 2022-23 [AR p.36, AR p.44, AR p.79, AR p.80, AR p.146].",
+    "investment_thesis_and_catalysts": [
+      "Strong earnings compounding and return ratios: FY23 standalone revenue grew 41% to Rs. 38,270 crore, PBT grew 50% to Rs. 4,465 crore, and net profit rose 53% to Rs. 3,333 crore, while operating profit margin expanded to 11.5% (vs 10.8% in FY22), net profit margin reached 8.7% (vs 8.0%), ROCE (EBIT) improved to 44% (vs 38%), and Return on Net Worth rose to 31.2% (vs 26%) [AR p.122, AR p.163].",
+      "Continued market share gains and formalisation in Jewellery: Despite geopolitical diamond supply disruptions and gold price volatility, Jewellery revenue grew 37% YoY to Rs. 31,897 crore (excluding Rs. 2,208 crore bullion sales) with equal contributions from buyer growth and ticket-size expansion, positioned for medium-term gains driven by industry formalisation and rising per capita incomes [AR p.36, AR p.122, AR p.148].",
+      "Regionalisation and international store expansion: Deeper regionalisation yielded notable market share gains in southern and eastern India, while international expansion added 6 UAE stores, 1 Tanishq store in New Jersey (USA), and 1 Titan Eye+ store in Dubai, with a target of 25 international jewellery stores by end-FY24 [AR p.36, AR p.44, AR p.156].",
+      "Premiumisation and smartwatches driving Watches & Wearables: Division revenue grew 43% to Rs. 3,296 crore (crossing Rs. 5,000 crore UCP turnover), led by analogue premiumisation, brand campaigns, and smartwatches reaching their highest-ever share at 10% of division revenue, placing Titan and Fastrack among the top 5 Indian smartwatch players [AR p.122, AR p.147].",
+      "Rapid acceleration in Emerging Businesses: New Businesses (Indian Dress Wear and Fragrances & Fashion Accessories) surged 92% to Rs. 295 crore in FY23, led by 168% growth in Indian Dress Wear (Taneira) and 56% growth in Fragrances & Fashion Accessories, alongside SKINN ranking top 3 in MBO/LFS perfumes and the October 2022 launch of Irth women's bags [AR p.46, AR p.80, AR p.122, AR p.151].",
+      "Phygital and omni-channel integration: Integration of EBOs, large format stores, MBOs, websites, and apps (such as the Titan Eye+ app featuring virtual try-on) with CRM and IT-led analytics drives broader customer acquisition and seamless omni-channel engagement [AR p.41, AR p.44, AR p.79].",
+      "Positive FY24 management outlook: Management anticipates a very positive FY 2023-24 driven by low current market shares across categories, accelerating formalisation, rising households in the top half of the income pyramid aligned with Titan's portfolio, and growing affinity for Tata brands [AR p.164]."
+    ],
+    "segment_and_geo_mix": [
+      "Jewellery Division: Generated FY23 segment net sales of Rs. 34,105 crore (vs Rs. 24,313 crore in FY22; Rs. 31,897 crore excluding Rs. 2,208 crore bullion sales) and segment PBIT of Rs. 4,363 crore (vs Rs. 3,027 crore in FY22) on segment net assets of Rs. 6,376 crore [AR p.122, AR p.162, AR p.163].",
+      "Watches & Wearables Division: Recorded FY23 segment net sales of Rs. 3,296 crore (up 43% from Rs. 2,309 crore in FY22; crossing Rs. 5,000 crore UCP sales) and segment PBIT of Rs. 413 crore (up from Rs. 108 crore in FY22) on net assets of Rs. 1,764 crore, with smartwatches contributing 10% of division revenue [AR p.122, AR p.147, AR p.162, AR p.163].",
+      "EyeCare Division: Delivered FY23 segment net sales of Rs. 689 crore (up 33% from Rs. 517 crore in FY22; crossing four-digit consumer price turnover) and segment PBIT of Rs. 98 crore (up from Rs. 50 crore in FY22) on net assets of Rs. 256 crore [AR p.44, AR p.149, AR p.162, AR p.163].",
+      "Others / New Businesses (Indian Dress Wear & Fragrances and Fashion Accessories): Posted FY23 net sales of Rs. 295 crore (up 92% from Rs. 154 crore in FY22, with Indian Dress Wear up 168% and Fragrances & Fashion Accessories up 56%) and a segment PBIT loss of Rs. (78) crore (vs Rs. (36) crore in FY22) on net assets of Rs. 168 crore [AR p.122, AR p.162, AR p.163].",
+      "Corporate (Unallocated): Contributed Rs. 184 crore in unallocated income (vs Rs. 163 crore in FY22), Rs. (91) crore unallocated expense, and Rs. 3,430 crore in net assets, bringing total standalone net sales to Rs. 38,569 crore and total segment net assets to Rs. 11,994 crore [AR p.162, AR p.163].",
+      "Domestic Geographic & Channel Footprint: Regionalisation strengthened Jewellery share in southern and eastern India; EyeCare spans 379 Indian cities/towns; Fragrances generates ~25% mix from online channels alongside 3,700 general trade dealers (up ~37% YoY) [AR p.36, AR p.44, AR p.46].",
+      "International Markets: Expanded overseas with 6 new jewellery stores in the UAE, 1 Tanishq store in New Jersey (USA), and 1 Titan Eye+ store in Dubai, supported by employees across 8 nationalities in the overseas ecosystem [AR p.36, AR p.44, AR p.156, AR p.158]."
+    ],
+    "product_and_brand_portfolio": [
+      "Jewellery Portfolio: Comprises flagship brand Tanishq, Mia by Tanishq (lightweight/contemporary), Zoya (luxury niche), and CaratLane (omni-channel subsidiary), complemented by lightweight jewellery engineered with new hard alloys [AR p.36, AR p.79, AR p.148].",
+      "Watches & Wearables Portfolio: Features Titan (including Edge Ceramic Squircle and Automatics), Titan Raga (with brand ambassador Alia Bhatt), Fastrack (including Stunners collection), Helios, Titan World, Titan and Fastrack smartwatches, and an International Brands portfolio [AR p.41, AR p.79, AR p.147].",
+      "EyeCare Portfolio: Encompasses Titan Eye+ and Fastrack frames and sunglasses (Crystal Fusion, Retro, Crystal Burst collections), the Riviera collection, sustainable frames from castor seeds and recycled acetate, premium titanium and carbon fibre frames, and Titan Ultima customised progressive lenses [AR p.44, AR p.80, AR p.149].",
+      "Fragrances & Fashion Accessories Portfolio: Includes SKINN by Titan (top 3 perfume brand in MBOs and large format stores), Fastrack Girls bags (targeting youth), and Irth Bags (launched in October 2022 for women aged 25-45 years) [AR p.46, AR p.80, AR p.151].",
+      "Indian Dress Wear Portfolio: Operated under brand Taneira, offering bridal/wedding, festive, and formal wear sarees sourced from weaving clusters across India [AR p.80, AR p.146]."
+    ],
+    "unit_economics_and_drivers": [
+      "Jewellery Demand & Pricing Drivers: Full-year Jewellery growth of 37% (and 17% across Q2-Q4 on a normalised base) was driven equally by buyer growth and ticket-size growth, with lightweight product engineering using new hard alloys helping preserve budget-friendly affordability amid elevated gold prices [AR p.36, AR p.79, AR p.148].",
+      "Capital Efficiency & Asset Turnover: Standalone Sales to Net Fixed Assets improved to 32x in FY23 (from 25x in FY22 and 20x in FY21), Sales to Inventory improved to 2.6x (from 2.1x in FY22), and Sales to Debtors stood at 42x (from 55x in FY22) [AR p.163].",
+      "Margin & Return Profile: Operating Profit Margin expanded to 11.5% in FY23 (vs 10.8% in FY22 and 6.7% in FY21), Net Profit Margin improved to 8.7% (vs 8.0% in FY22), ROCE (EBIT) reached 44% (vs 38% in FY22), and Return on Net Worth climbed to 31.2% (vs 26% in FY22) [AR p.163].",
+      "Manufacturing & Responsible Sourcing: Over 85% of Watches & Wearables production is manufactured in India using Special Purpose Machines (SPMs) for micro-precision parts; in Jewellery, 95% of vendor partners achieved the 'Standard' category under the 4P framework with 100% ethical sourcing of LBMA gold and recycled customer-exchanged gold [AR p.80, AR p.147, AR p.148].",
+      "Category & Channel Economics: Fragrances growth relies on sampling and trials (including airlines and general trade) with omni-channel pricing stability; Women's Bags represents a ~Rs. 4,500 crore market (1/3rd organised) projected to grow at 10% annually with organised players outpacing by 3-4% [AR p.46, AR p.151].",
+      "Same-Store Sales Growth (SSSG) & Store Square Footage: Not Disclosed."
+    ],
+    "capex_and_expansion_pipeline": [
+      "Integrated Retail Services Group (IRSG) Execution: IRSG completed a record 727 store projects (new openings, revamps, and relocations) across all businesses in FY23, up from 464 projects in FY22, including international store buildouts in Dubai and New Jersey [AR p.156].",
+      "Jewellery Network Pipeline: Added 100 new stores in FY23 (34 Tanishq, 18 Mia by Tanishq, 1 Zoya, and 47 CaratLane) plus 6 UAE stores and 1 US store expansion; FY 2023-24 targets include expanding space in 15 existing stores, opening over 40 new domestic stores, and reaching 25 international stores (led by GCC) by end-FY24 [AR p.36].",
+      "Watches & Wearables Store Rollout: Crossed 1,000 total stores in FY23 via 163 net store additions (including a record single-quarter net expansion of 52 stores: 21 Titan World, 16 Helios, 15 Fastrack), renovated 115 stores, and established 200 multi-brand retail 'lighthouse stores' [AR p.41, AR p.147].",
+      "EyeCare Network Expansion: Added 180 new stores in FY23 (including 5 Fastrack stores), scaling the network to 900 stores across 379 Indian cities and towns alongside its first international Titan Eye+ store in Dubai [AR p.44, AR p.149].",
+      "Emerging Brands Rollout: Fragrances expanded general trade reach by ~37% to 3,700 dealers in FY23; Irth Bags plans to establish exclusive brand stores in the current financial year; Taneira executed substantial store network expansion [AR p.46, AR p.80, AR p.146]."
+    ],
+    "credit_rating_and_liquidity": [
+      "Credit Rating: ICRA maintained Titan's long-term credit rating at AAA with a stable outlook [AR p.122].",
+      "Leverage, Liquidity & Coverage Ratios: Standalone Debt Equity Ratio stood at 0.1 in FY23 (vs 0.02 in FY22), Current Ratio improved to 1.8 (vs 1.7 in FY22 and FY21), and Interest Coverage Ratio stood at 299x (vs 1,049x in FY22), with segment finance costs of Rs. 240 crore in FY23 (vs Rs. 195 crore in FY22) [AR p.162, AR p.163].",
+      "Inventory & Cash Flow Optimisation: Retained earnings rose to Rs. 8,771 crore in FY23 (from Rs. 6,104 crore in FY22), and the company actively optimises inventory efficiency and cash flows by selling excessive bullion as necessary (recording Rs. 2,208 crore in bullion sales in FY23) [AR p.122, AR p.163].",
+      "Dividend & Capital Retention: The Board recommended a 1000% dividend (Rs. 10 per Rs. 1 equity share), aggregating to ~Rs. 888 crore (26.6% payout ratio), while retaining all remaining profits in the profit and loss account without transferring to general reserve [AR p.122].",
+      "Specific Debt Facilities & Working Capital Terms: Not Disclosed."
+    ],
+    "bank_nbfc_metrics": {
+      "gnpa": "Not Disclosed",
+      "nnpa": "Not Disclosed",
+      "pcr": "Not Disclosed",
+      "nim": "Not Disclosed",
+      "credit_cost": "Not Disclosed",
+      "car": "Not Disclosed"
+    },
+    "key_risks_and_flags": [
+      "Precious Metal & Diamond Supply Volatility: Geopolitical disruptions to diamond supply, consequent diamond price volatility, and sudden spikes in gold rates can temporarily soften customer demand in the Jewellery Division [AR p.36, AR p.148].",
+      "Intense Competition & Price Wars: Intense competitive intensity in gold jewellery has resulted in price wars, while Women's Bags faces risks from disruptive new brand entries and aggressive price cuts by competitors [AR p.148, AR p.151].",
+      "Vendor Base Constraints: A restricted vendor base poses a key operational risk of delays in new product launches within the Women's Bags business [AR p.151].",
+      "Retail Talent Attraction & Retention: EyeCare faces challenges in attracting and retaining retail personnel, requiring exploration of alternate employment models [AR p.158].",
+      "Emerging Segment Operating Losses: The Others segment (Indian Dress Wear and Fragrances & Fashion Accessories) generated a segment PBIT loss of Rs. (78) crore in FY23, widening from Rs. (36) crore in FY22 [AR p.162].",
+      "Macroeconomic, Regulatory & External Shocks: Management highlights potential risks from domestic and overseas economic conditions, regulatory and tax law changes, epidemics/pandemics, and natural calamities beyond company control [AR p.164]."
+    ],
+    "citations": [
+      "AR p.36",
+      "AR p.41",
+      "AR p.44",
+      "AR p.46",
+      "AR p.79",
+      "AR p.80",
+      "AR p.122",
+      "AR p.146",
+      "AR p.147",
+      "AR p.148",
+      "AR p.149",
+      "AR p.151",
+      "AR p.156",
+      "AR p.158",
+      "AR p.162",
+      "AR p.163",
+      "AR p.164"
+    ]
+  },
+  "bse_announcements": [],
+  "forensics": {
+    "sector_router": "IND_AS_116",
+    "ind_as_116_warning": true,
+    "other_income_distortion": false,
+    "tax_anomaly_verify_sez": false,
+    "channel_stuffing_alert": false,
+    "institutional_handover": true,
+    "notes": [
+      "Ind-AS 116 Lease-Heavy Sector: EBITDA and CFO are elevated by lease accounting; verify pre-Ind-AS margins.",
+      "Institutional Handover: Promoter holding steady/up while Public (retail) holding declined over 3 quarters."
+    ]
+  },
+  "quant": {
+    "rating": "REDUCE",
+    "target_price_base": 3698.6,
+    "bear_target": 2035.8,
+    "bull_target": 5941.7,
+    "implied_upside_pct": -22.6,
+    "hist_5y_sales_cagr_pct": 32.3,
+    "reverse_dcf_implied_cagr_pct": 27.5,
+    "wacc_used_pct": 11.5,
+    "terminal_growth_pct": 5.5,
+    "mc_p10": 2506.2,
+    "mc_p50": 3769.7,
+    "mc_p90": 5839.1,
+    "altman_z_score": 3.14,
+    "altman_zone": "Safe Zone (>2.99)",
+    "beneish_m_score": -3.42,
+    "beneish_verdict": "Clean Earnings (<-1.78)",
+    "dupont_5step": [
+      {
+        "year": "Mar 2021",
+        "tax_burden": 0.73,
+        "interest_burden": 0.98,
+        "ebit_margin_pct": 6.2,
+        "asset_turnover": 1.32,
+        "leverage": 2.19,
+        "roe_pct": 13.0
+      },
+      {
+        "year": "Mar 2022",
+        "tax_burden": 0.76,
+        "interest_burden": 0.99,
+        "ebit_margin_pct": 10.2,
+        "asset_turnover": 1.36,
+        "leverage": 2.28,
+        "roe_pct": 23.6
+      },
+      {
+        "year": "Mar 2023",
+        "tax_burden": 0.74,
+        "interest_burden": 1.0,
+        "ebit_margin_pct": 10.9,
+        "asset_turnover": 1.5,
+        "leverage": 2.28,
+        "roe_pct": 27.6
+      },
+      {
+        "year": "Mar 2024",
+        "tax_burden": 0.76,
+        "interest_burden": 0.98,
+        "ebit_margin_pct": 9.2,
+        "asset_turnover": 1.62,
+        "leverage": 3.36,
+        "roe_pct": 37.2
+      },
+      {
+        "year": "Mar 2025",
+        "tax_burden": 0.74,
+        "interest_burden": 0.91,
+        "ebit_margin_pct": 8.3,
+        "asset_turnover": 1.49,
+        "leverage": 3.5,
+        "roe_pct": 28.7
+      },
+      {
+        "year": "Mar 2026",
+        "tax_burden": 0.75,
+        "interest_burden": 0.9,
+        "ebit_margin_pct": 8.6,
+        "asset_turnover": 1.45,
+        "leverage": 3.86,
+        "roe_pct": 32.3
+      }
+    ],
+    "sensitivity_matrix": [
+      {
+        "wacc": "10.0%",
+        "TG 4.5%": 4430.0,
+        "TG 5.0%": 4781.9,
+        "TG 5.5%": 5211.9,
+        "TG 6.0%": 5749.3,
+        "TG 6.5%": 6440.4
+      },
+      {
+        "wacc": "11.0%",
+        "TG 4.5%": 3609.7,
+        "TG 5.0%": 3838.3,
+        "TG 5.5%": 4108.6,
+        "TG 6.0%": 4432.9,
+        "TG 6.5%": 4829.2
+      },
+      {
+        "wacc": "11.5%",
+        "TG 4.5%": 3290.7,
+        "TG 5.0%": 3478.9,
+        "TG 5.5%": 3698.6,
+        "TG 6.0%": 3958.1,
+        "TG 6.5%": 4269.5
+      },
+      {
+        "wacc": "12.5%",
+        "TG 4.5%": 2777.9,
+        "TG 5.0%": 2909.6,
+        "TG 5.5%": 3060.1,
+        "TG 6.0%": 3233.8,
+        "TG 6.5%": 3436.5
+      },
+      {
+        "wacc": "13.5%",
+        "TG 4.5%": 2385.0,
+        "TG 5.0%": 2480.4,
+        "TG 5.5%": 2587.7,
+        "TG 6.0%": 2709.4,
+        "TG 6.5%": 2848.4
+      }
+    ],
+    "sim_distribution": [
+      4045.0,
+      3299.7,
+      4883.7,
+      4138.3,
+      2236.3,
+      2481.0,
+      3354.8,
+      3686.9,
+      3184.1,
+      2763.2,
+      6115.6,
+      3435.1,
+      4179.5,
+      7275.0,
+      5250.6,
+      3697.2,
+      4018.7,
+      3057.7,
+      4960.0,
+      3238.3,
+      3299.8,
+      2921.9,
+      4635.1,
+      3156.1,
+      5505.1,
+      3644.9,
+      7249.7,
+      4028.5,
+      4111.0,
+      3379.6,
+      5013.9,
+      3203.0,
+      3600.6,
+      2736.2,
+      4839.2,
+      4920.1,
+      2981.4,
+      3348.3,
+      2574.3,
+      3818.5,
+      5514.9,
+      3520.2,
+      2732.1,
+      3843.3,
+      4489.2,
+      4712.7,
+      5174.9,
+      3519.5,
+      5425.9,
+      3452.2,
+      5261.8,
+      4528.8,
+      2490.3,
+      2234.2,
+      4464.8,
+      2406.3,
+      3346.5,
+      4957.8,
+      2895.1,
+      4321.3,
+      2472.5,
+      2603.3,
+      4243.2,
+      3458.7,
+      5089.2,
+      4577.9,
+      4277.1,
+      3008.8,
+      3501.7,
+      3578.2,
+      2772.6,
+      3516.3,
+      3060.9,
+      6079.4,
+      4679.2,
+      4207.9,
+      2602.4,
+      2377.3,
+      4914.9,
+      2628.1,
+      3954.3,
+      3219.5,
+      3098.7,
+      3314.0,
+      2663.6,
+      4561.4,
+      4489.4,
+      5288.8,
+      3676.5,
+      4388.6,
+      4975.6,
+      3600.7,
+      2854.4,
+      3496.0,
+      2739.7,
+      2046.3,
+      1993.6,
+      2606.6,
+      3397.0,
+      2339.0,
+      2721.1,
+      4540.4,
+      3009.2,
+      4020.8,
+      3691.3,
+      3067.6,
+      3913.0,
+      4019.6,
+      3573.2,
+      2034.4,
+      3132.3,
+      4157.0,
+      4089.0,
+      2676.0,
+      3690.4,
+      3180.3,
+      3167.2,
+      4009.7,
+      5150.7,
+      4314.6,
+      2610.5,
+      3868.6,
+      4597.0,
+      5476.9,
+      4748.2,
+      4283.7,
+      3840.0,
+      2780.3,
+      3300.1,
+      4803.5,
+      4058.6,
+      2737.3,
+      5038.7,
+      2710.0,
+      2618.7,
+      2257.6,
+      3955.3,
+      4537.6,
+      6219.6,
+      7636.1,
+      2998.5,
+      5045.7,
+      3371.7,
+      4442.5,
+      2995.2,
+      2915.0,
+      2886.7,
+      3864.8,
+      3974.2,
+      3165.5,
+      3424.1,
+      2374.1,
+      2282.8,
+      3673.3,
+      3188.7,
+      5636.4,
+      3822.1,
+      3593.3,
+      5998.4,
+      3733.6,
+      3740.0,
+      3309.4,
+      6659.7,
+      4206.4,
+      5692.0,
+      3522.7,
+      3021.7,
+      2936.5,
+      3871.8,
+      3947.8,
+      4021.5,
+      6543.9,
+      3371.7,
+      3339.3,
+      2709.5,
+      5597.9,
+      6513.4,
+      3738.6,
+      3338.7,
+      3661.5,
+      6970.0,
+      3318.2,
+      3950.3,
+      4313.0,
+      4132.7,
+      7497.0,
+      4138.6,
+      2519.1,
+      2320.6,
+      5772.1,
+      4261.5,
+      2921.8,
+      3534.9,
+      4605.1,
+      1989.7,
+      2088.5,
+      5745.9,
+      4084.0,
+      2810.9,
+      4473.9
+    ]
+  }
+}

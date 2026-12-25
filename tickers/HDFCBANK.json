@@ -1,0 +1,1440 @@
+{
+  "symbol": "HDFCBANK",
+  "bse_code": "500180",
+  "updated_at_ist": "2026-12-25 16:58 IST",
+  "sector_type": "BANK_NBFC",
+  "exclude_years": [
+    "2024"
+  ],
+  "price_data": {
+    "status": "Verified",
+    "cmp": 859.8,
+    "high_52w": 990.03,
+    "low_52w": 669.2,
+    "dma_50": 800.62,
+    "dma_200": 768.4,
+    "return_1y_pct": -12.35,
+    "regime": "Bullish"
+  },
+  "screener_tables": {
+    "quarters": [
+      {
+        "metric": "Revenue",
+        "Sep 2023": 75039.0,
+        "Dec 2023": 78008.0,
+        "Mar 2024": 79434.0,
+        "Jun 2024": 81546.0,
+        "Sep 2024": 83002.0,
+        "Dec 2024": 85040.0,
+        "Mar 2025": 86779.0,
+        "Jun 2025": 87372.0,
+        "Sep 2025": 86994.0,
+        "Dec 2025": 87067.0,
+        "Mar 2026": 87182.0,
+        "Jun 2026": 90575.0,
+        "Sep 2026": 95132.0
+      },
+      {
+        "metric": "YoY Revenue growth",
+        "Sep 2023": 83.0,
+        "Dec 2023": 73.0,
+        "Mar 2024": 67.0,
+        "Jun 2024": 59.0,
+        "Sep 2024": 11.0,
+        "Dec 2024": 9.0,
+        "Mar 2025": 9.0,
+        "Jun 2025": 7.0,
+        "Sep 2025": 5.0,
+        "Dec 2025": 2.0,
+        "Mar 2026": 0.0,
+        "Jun 2026": 4.0,
+        "Sep 2026": 9.0
+      },
+      {
+        "metric": "Interest",
+        "Sep 2023": 41250.0,
+        "Dec 2023": 43242.0,
+        "Mar 2024": 43692.0,
+        "Jun 2024": 44580.0,
+        "Sep 2024": 45414.0,
+        "Dec 2024": 46914.0,
+        "Mar 2025": 46986.0,
+        "Jun 2025": 47709.0,
+        "Sep 2025": 46741.0,
+        "Dec 2025": 45821.0,
+        "Mar 2026": 45220.0,
+        "Jun 2026": 47626.0,
+        "Sep 2026": 50667.0
+      },
+      {
+        "metric": "Expenses",
+        "Sep 2023": 45349.0,
+        "Dec 2023": 50530.0,
+        "Mar 2024": 62938.0,
+        "Jun 2024": 49690.0,
+        "Sep 2024": 52074.0,
+        "Dec 2024": 41307.0,
+        "Mar 2025": 47709.0,
+        "Jun 2025": 64497.0,
+        "Sep 2025": 45161.0,
+        "Dec 2025": 54145.0,
+        "Mar 2026": 44028.0,
+        "Jun 2026": 58292.0,
+        "Sep 2026": 50029.0
+      },
+      {
+        "metric": "Financing Profit",
+        "Sep 2023": -11560.0,
+        "Dec 2023": -15764.0,
+        "Mar 2024": -27196.0,
+        "Jun 2024": -12723.0,
+        "Sep 2024": -14487.0,
+        "Dec 2024": -3181.0,
+        "Mar 2025": -7916.0,
+        "Jun 2025": -24833.0,
+        "Sep 2025": -4908.0,
+        "Dec 2025": -12899.0,
+        "Mar 2026": -2066.0,
+        "Jun 2026": -15342.0,
+        "Sep 2026": -5565.0
+      },
+      {
+        "metric": "Financing Margin %",
+        "Sep 2023": -15.0,
+        "Dec 2023": -20.0,
+        "Mar 2024": -34.0,
+        "Jun 2024": -16.0,
+        "Sep 2024": -17.0,
+        "Dec 2024": -4.0,
+        "Mar 2025": -9.0,
+        "Jun 2025": -28.0,
+        "Sep 2025": -6.0,
+        "Dec 2025": -15.0,
+        "Mar 2026": -2.0,
+        "Jun 2026": -17.0,
+        "Sep 2026": -6.0
+      },
+      {
+        "metric": "Other Income",
+        "Sep 2023": 32528.0,
+        "Dec 2023": 37007.0,
+        "Mar 2024": 44958.0,
+        "Jun 2024": 35450.0,
+        "Sep 2024": 38455.0,
+        "Dec 2024": 27154.0,
+        "Mar 2025": 33489.0,
+        "Jun 2025": 45683.0,
+        "Sep 2025": 31567.0,
+        "Dec 2025": 39860.0,
+        "Mar 2026": 29737.0,
+        "Jun 2026": 42535.0,
+        "Sep 2026": 34227.0
+      },
+      {
+        "metric": "Depreciation",
+        "Sep 2023": 0.0,
+        "Dec 2023": 0.0,
+        "Mar 2024": 0.0,
+        "Jun 2024": 0.0,
+        "Sep 2024": 0.0,
+        "Dec 2024": 0.0,
+        "Mar 2025": 0.0,
+        "Jun 2025": 0.0,
+        "Sep 2025": 0.0,
+        "Dec 2025": 0.0,
+        "Mar 2026": 0.0,
+        "Jun 2026": 0.0,
+        "Sep 2026": 0.0
+      },
+      {
+        "metric": "Profit before tax",
+        "Sep 2023": 20967.0,
+        "Dec 2023": 21243.0,
+        "Mar 2024": 17761.0,
+        "Jun 2024": 22727.0,
+        "Sep 2024": 23968.0,
+        "Dec 2024": 23973.0,
+        "Mar 2025": 25573.0,
+        "Jun 2025": 20850.0,
+        "Sep 2025": 26659.0,
+        "Dec 2025": 26961.0,
+        "Mar 2026": 27672.0,
+        "Jun 2026": 27193.0,
+        "Sep 2026": 28663.0
+      },
+      {
+        "metric": "Tax %",
+        "Sep 2023": 17.0,
+        "Dec 2023": 17.0,
+        "Mar 2024": -1.0,
+        "Jun 2024": 24.0,
+        "Sep 2024": 22.0,
+        "Dec 2024": 24.0,
+        "Mar 2025": 25.0,
+        "Jun 2025": 18.0,
+        "Sep 2025": 24.0,
+        "Dec 2025": 23.0,
+        "Mar 2026": 24.0,
+        "Jun 2026": 25.0,
+        "Sep 2026": 25.0
+      },
+      {
+        "metric": "Net Profit",
+        "Sep 2023": 17312.0,
+        "Dec 2023": 17718.0,
+        "Mar 2024": 18013.0,
+        "Jun 2024": 17188.0,
+        "Sep 2024": 18627.0,
+        "Dec 2024": 18340.0,
+        "Mar 2025": 19285.0,
+        "Jun 2025": 17090.0,
+        "Sep 2025": 20364.0,
+        "Dec 2025": 20691.0,
+        "Mar 2026": 21074.0,
+        "Jun 2026": 20383.0,
+        "Sep 2026": 21537.0
+      },
+      {
+        "metric": "EPS in Rs",
+        "Sep 2023": 11.09,
+        "Dec 2023": 11.37,
+        "Mar 2024": 11.6,
+        "Jun 2024": 10.83,
+        "Sep 2024": 11.68,
+        "Dec 2024": 11.54,
+        "Mar 2025": 12.31,
+        "Jun 2025": 10.6,
+        "Sep 2025": 12.76,
+        "Dec 2025": 12.87,
+        "Mar 2026": 13.22,
+        "Jun 2026": 12.5,
+        "Sep 2026": 13.43
+      },
+      {
+        "metric": "Gross NPA %",
+        "Sep 2023": null,
+        "Dec 2023": null,
+        "Mar 2024": null,
+        "Jun 2024": null,
+        "Sep 2024": null,
+        "Dec 2024": null,
+        "Mar 2025": null,
+        "Jun 2025": null,
+        "Sep 2025": null,
+        "Dec 2025": null,
+        "Mar 2026": null,
+        "Jun 2026": null,
+        "Sep 2026": null
+      },
+      {
+        "metric": "Net NPA %",
+        "Sep 2023": null,
+        "Dec 2023": null,
+        "Mar 2024": null,
+        "Jun 2024": null,
+        "Sep 2024": null,
+        "Dec 2024": null,
+        "Mar 2025": null,
+        "Jun 2025": null,
+        "Sep 2025": null,
+        "Dec 2025": null,
+        "Mar 2026": null,
+        "Jun 2026": null,
+        "Sep 2026": null
+      }
+    ],
+    "profit_loss": [
+      {
+        "metric": "Revenue",
+        "Mar 2015": 50666.0,
+        "Mar 2016": 63162.0,
+        "Mar 2017": 73271.0,
+        "Mar 2018": 85288.0,
+        "Mar 2019": 105161.0,
+        "Mar 2020": 122189.0,
+        "Mar 2021": 128552.0,
+        "Mar 2022": 135936.0,
+        "Mar 2023": 170754.0,
+        "Mar 2024": 283649.0,
+        "Mar 2025": 336367.0,
+        "Mar 2026": 348615.0,
+        "TTM": 359956.0
+      },
+      {
+        "metric": "Revenue growth",
+        "Mar 2015": 19.0,
+        "Mar 2016": 25.0,
+        "Mar 2017": 16.0,
+        "Mar 2018": 16.0,
+        "Mar 2019": 23.0,
+        "Mar 2020": 16.0,
+        "Mar 2021": 5.0,
+        "Mar 2022": 6.0,
+        "Mar 2023": 26.0,
+        "Mar 2024": 66.0,
+        "Mar 2025": 19.0,
+        "Mar 2026": 4.0,
+        "TTM": 4.0
+      },
+      {
+        "metric": "Interest",
+        "Mar 2015": 27288.0,
+        "Mar 2016": 34070.0,
+        "Mar 2017": 38042.0,
+        "Mar 2018": 42381.0,
+        "Mar 2019": 53713.0,
+        "Mar 2020": 62137.0,
+        "Mar 2021": 59248.0,
+        "Mar 2022": 58584.0,
+        "Mar 2023": 77780.0,
+        "Mar 2024": 154139.0,
+        "Mar 2025": 183894.0,
+        "Mar 2026": 185491.0,
+        "TTM": 189335.0
+      },
+      {
+        "metric": "Expenses",
+        "Mar 2015": 16164.0,
+        "Mar 2016": 20055.0,
+        "Mar 2017": 23856.0,
+        "Mar 2018": 29532.0,
+        "Mar 2019": 34856.0,
+        "Mar 2020": 45459.0,
+        "Mar 2021": 52457.0,
+        "Mar 2022": 56557.0,
+        "Mar 2023": 63042.0,
+        "Mar 2024": 174196.0,
+        "Mar 2025": 186974.0,
+        "Mar 2026": 203635.0,
+        "TTM": 206493.0
+      },
+      {
+        "metric": "Financing Profit",
+        "Mar 2015": 7214.0,
+        "Mar 2016": 9037.0,
+        "Mar 2017": 11374.0,
+        "Mar 2018": 13374.0,
+        "Mar 2019": 16592.0,
+        "Mar 2020": 14593.0,
+        "Mar 2021": 16848.0,
+        "Mar 2022": 20795.0,
+        "Mar 2023": 29932.0,
+        "Mar 2024": -44685.0,
+        "Mar 2025": -34501.0,
+        "Mar 2026": -40511.0,
+        "TTM": -35871.0
+      },
+      {
+        "metric": "Financing Margin %",
+        "Mar 2015": 14.0,
+        "Mar 2016": 14.0,
+        "Mar 2017": 16.0,
+        "Mar 2018": 16.0,
+        "Mar 2019": 16.0,
+        "Mar 2020": 12.0,
+        "Mar 2021": 13.0,
+        "Mar 2022": 15.0,
+        "Mar 2023": 18.0,
+        "Mar 2024": -16.0,
+        "Mar 2025": -10.0,
+        "Mar 2026": -12.0,
+        "TTM": -10.0
+      },
+      {
+        "metric": "Other Income",
+        "Mar 2015": 9546.0,
+        "Mar 2016": 11212.0,
+        "Mar 2017": 12905.0,
+        "Mar 2018": 16057.0,
+        "Mar 2019": 18947.0,
+        "Mar 2020": 24879.0,
+        "Mar 2021": 27333.0,
+        "Mar 2022": 31759.0,
+        "Mar 2023": 33912.0,
+        "Mar 2024": 124346.0,
+        "Mar 2025": 134548.0,
+        "Mar 2026": 146848.0,
+        "TTM": 146360.0
+      },
+      {
+        "metric": "Depreciation",
+        "Mar 2015": 680.0,
+        "Mar 2016": 738.0,
+        "Mar 2017": 886.0,
+        "Mar 2018": 967.0,
+        "Mar 2019": 1221.0,
+        "Mar 2020": 1277.0,
+        "Mar 2021": 1385.0,
+        "Mar 2022": 1681.0,
+        "Mar 2023": 2345.0,
+        "Mar 2024": 3092.0,
+        "Mar 2025": 3805.0,
+        "Mar 2026": 4195.0,
+        "TTM": 0.0
+      },
+      {
+        "metric": "Profit before tax",
+        "Mar 2015": 16079.0,
+        "Mar 2016": 19511.0,
+        "Mar 2017": 23393.0,
+        "Mar 2018": 28464.0,
+        "Mar 2019": 34318.0,
+        "Mar 2020": 38195.0,
+        "Mar 2021": 42796.0,
+        "Mar 2022": 50873.0,
+        "Mar 2023": 61498.0,
+        "Mar 2024": 76569.0,
+        "Mar 2025": 96242.0,
+        "Mar 2026": 102141.0,
+        "TTM": 110488.0
+      },
+      {
+        "metric": "Tax %",
+        "Mar 2015": 33.0,
+        "Mar 2016": 34.0,
+        "Mar 2017": 35.0,
+        "Mar 2018": 35.0,
+        "Mar 2019": 35.0,
+        "Mar 2020": 29.0,
+        "Mar 2021": 26.0,
+        "Mar 2022": 25.0,
+        "Mar 2023": 25.0,
+        "Mar 2024": 15.0,
+        "Mar 2025": 24.0,
+        "Mar 2026": 22.0,
+        "TTM": null
+      },
+      {
+        "metric": "Net Profit",
+        "Mar 2015": 10703.0,
+        "Mar 2016": 12821.0,
+        "Mar 2017": 15317.0,
+        "Mar 2018": 18561.0,
+        "Mar 2019": 22446.0,
+        "Mar 2020": 27296.0,
+        "Mar 2021": 31857.0,
+        "Mar 2022": 38151.0,
+        "Mar 2023": 46149.0,
+        "Mar 2024": 65446.0,
+        "Mar 2025": 73440.0,
+        "Mar 2026": 79219.0,
+        "TTM": 83685.0
+      },
+      {
+        "metric": "EPS in Rs",
+        "Mar 2015": 10.66,
+        "Mar 2016": 12.66,
+        "Mar 2017": 14.91,
+        "Mar 2018": 17.83,
+        "Mar 2019": 20.5,
+        "Mar 2020": 24.85,
+        "Mar 2021": 28.87,
+        "Mar 2022": 34.31,
+        "Mar 2023": 41.22,
+        "Mar 2024": 42.16,
+        "Mar 2025": 46.26,
+        "Mar 2026": 49.39,
+        "TTM": 52.02
+      },
+      {
+        "metric": "Dividend Payout %",
+        "Mar 2015": 19.0,
+        "Mar 2016": 19.0,
+        "Mar 2017": 18.0,
+        "Mar 2018": 18.0,
+        "Mar 2019": 18.0,
+        "Mar 2020": 5.0,
+        "Mar 2021": 11.0,
+        "Mar 2022": 23.0,
+        "Mar 2023": 23.0,
+        "Mar 2024": 23.0,
+        "Mar 2025": 24.0,
+        "Mar 2026": 31.0,
+        "TTM": null
+      }
+    ],
+    "balance_sheet": [
+      {
+        "metric": "Equity Capital",
+        "Mar 2015": 501.0,
+        "Mar 2016": 506.0,
+        "Mar 2017": 513.0,
+        "Mar 2018": 519.0,
+        "Mar 2019": 545.0,
+        "Mar 2020": 548.0,
+        "Mar 2021": 551.0,
+        "Mar 2022": 555.0,
+        "Mar 2023": 558.0,
+        "Mar 2024": 760.0,
+        "Mar 2025": 765.0,
+        "Mar 2026": 1539.0,
+        "Sep 2026": 1542.0
+      },
+      {
+        "metric": "Reserves",
+        "Mar 2015": 62653.0,
+        "Mar 2016": 73798.0,
+        "Mar 2017": 91281.0,
+        "Mar 2018": 109080.0,
+        "Mar 2019": 153128.0,
+        "Mar 2020": 175810.0,
+        "Mar 2021": 209259.0,
+        "Mar 2022": 246772.0,
+        "Mar 2023": 288880.0,
+        "Mar 2024": 455636.0,
+        "Mar 2025": 521024.0,
+        "Mar 2026": 584520.0,
+        "Sep 2026": 601927.0
+      },
+      {
+        "metric": "Deposits",
+        "Mar 2015": 450284.0,
+        "Mar 2016": 545873.0,
+        "Mar 2017": 643134.0,
+        "Mar 2018": 788375.0,
+        "Mar 2019": 922503.0,
+        "Mar 2020": 1146207.0,
+        "Mar 2021": 1333721.0,
+        "Mar 2022": 1558003.0,
+        "Mar 2023": 1882663.0,
+        "Mar 2024": 2376887.0,
+        "Mar 2025": 2710898.0,
+        "Mar 2026": 3099638.0,
+        "Sep 2026": 3324146.0
+      },
+      {
+        "metric": "Borrowing",
+        "Mar 2015": 59478.0,
+        "Mar 2016": 103714.0,
+        "Mar 2017": 98416.0,
+        "Mar 2018": 156442.0,
+        "Mar 2019": 157733.0,
+        "Mar 2020": 186834.0,
+        "Mar 2021": 177697.0,
+        "Mar 2022": 226966.0,
+        "Mar 2023": 256549.0,
+        "Mar 2024": 730615.0,
+        "Mar 2025": 634606.0,
+        "Mar 2026": 588485.0,
+        "Sep 2026": 594144.0
+      },
+      {
+        "metric": "Other Liabilities",
+        "Mar 2015": 34181.0,
+        "Mar 2016": 38321.0,
+        "Mar 2017": 59000.0,
+        "Mar 2018": 48770.0,
+        "Mar 2019": 58898.0,
+        "Mar 2020": 71430.0,
+        "Mar 2021": 78279.0,
+        "Mar 2022": 90639.0,
+        "Mar 2023": 101783.0,
+        "Mar 2024": 466296.0,
+        "Mar 2025": 524817.0,
+        "Mar 2026": 633519.0,
+        "Sep 2026": 644083.0
+      },
+      {
+        "metric": "Total Liabilities",
+        "Mar 2015": 607097.0,
+        "Mar 2016": 762212.0,
+        "Mar 2017": 892344.0,
+        "Mar 2018": 1103186.0,
+        "Mar 2019": 1292806.0,
+        "Mar 2020": 1580830.0,
+        "Mar 2021": 1799507.0,
+        "Mar 2022": 2122934.0,
+        "Mar 2023": 2530432.0,
+        "Mar 2024": 4030194.0,
+        "Mar 2025": 4392110.0,
+        "Mar 2026": 4907701.0,
+        "Sep 2026": 5165842.0
+      },
+      {
+        "metric": "Fixed Assets",
+        "Mar 2015": 3225.0,
+        "Mar 2016": 3667.0,
+        "Mar 2017": 4000.0,
+        "Mar 2018": 4008.0,
+        "Mar 2019": 4369.0,
+        "Mar 2020": 4776.0,
+        "Mar 2021": 5248.0,
+        "Mar 2022": 6432.0,
+        "Mar 2023": 8431.0,
+        "Mar 2024": 12604.0,
+        "Mar 2025": 15258.0,
+        "Mar 2026": 16492.0,
+        "Sep 2026": 16431.0
+      },
+      {
+        "metric": "CWIP",
+        "Mar 2015": 0.0,
+        "Mar 2016": 0.0,
+        "Mar 2017": 0.0,
+        "Mar 2018": 0.0,
+        "Mar 2019": 0.0,
+        "Mar 2020": 0.0,
+        "Mar 2021": 0.0,
+        "Mar 2022": 0.0,
+        "Mar 2023": 0.0,
+        "Mar 2024": 0.0,
+        "Mar 2025": 0.0,
+        "Mar 2026": 0.0,
+        "Sep 2026": 0.0
+      },
+      {
+        "metric": "Investments",
+        "Mar 2015": 149454.0,
+        "Mar 2016": 193634.0,
+        "Mar 2017": 210777.0,
+        "Mar 2018": 238461.0,
+        "Mar 2019": 289446.0,
+        "Mar 2020": 389305.0,
+        "Mar 2021": 438823.0,
+        "Mar 2022": 449264.0,
+        "Mar 2023": 511582.0,
+        "Mar 2024": 1005682.0,
+        "Mar 2025": 1186473.0,
+        "Mar 2026": 1280216.0,
+        "Sep 2026": 1356850.0
+      },
+      {
+        "metric": "Other Assets",
+        "Mar 2015": 454417.0,
+        "Mar 2016": 564912.0,
+        "Mar 2017": 677567.0,
+        "Mar 2018": 860717.0,
+        "Mar 2019": 998991.0,
+        "Mar 2020": 1186750.0,
+        "Mar 2021": 1355435.0,
+        "Mar 2022": 1667238.0,
+        "Mar 2023": 2010419.0,
+        "Mar 2024": 3011909.0,
+        "Mar 2025": 3190379.0,
+        "Mar 2026": 3610993.0,
+        "Sep 2026": 3792561.0
+      },
+      {
+        "metric": "Total Assets",
+        "Mar 2015": 607097.0,
+        "Mar 2016": 762212.0,
+        "Mar 2017": 892344.0,
+        "Mar 2018": 1103186.0,
+        "Mar 2019": 1292806.0,
+        "Mar 2020": 1580830.0,
+        "Mar 2021": 1799507.0,
+        "Mar 2022": 2122934.0,
+        "Mar 2023": 2530432.0,
+        "Mar 2024": 4030194.0,
+        "Mar 2025": 4392110.0,
+        "Mar 2026": 4907701.0,
+        "Sep 2026": 5165842.0
+      }
+    ],
+    "cash_flow": [
+      {
+        "metric": "Cash from Operating Activity",
+        "Mar 2015": -21281.0,
+        "Mar 2016": -34435.0,
+        "Mar 2017": 17282.0,
+        "Mar 2018": 17214.0,
+        "Mar 2019": -62872.0,
+        "Mar 2020": -16869.0,
+        "Mar 2021": 42476.0,
+        "Mar 2022": -11960.0,
+        "Mar 2023": 20814.0,
+        "Mar 2024": 19069.0,
+        "Mar 2025": 127242.0,
+        "Mar 2026": 113506.0
+      },
+      {
+        "metric": "Cash from Investing Activity",
+        "Mar 2015": -800.0,
+        "Mar 2016": -837.0,
+        "Mar 2017": -1146.0,
+        "Mar 2018": -842.0,
+        "Mar 2019": -1503.0,
+        "Mar 2020": -1403.0,
+        "Mar 2021": -1823.0,
+        "Mar 2022": -2051.0,
+        "Mar 2023": -2992.0,
+        "Mar 2024": 16600.0,
+        "Mar 2025": -3651.0,
+        "Mar 2026": 7477.0
+      },
+      {
+        "metric": "Cash from Financing Activity",
+        "Mar 2015": 18694.0,
+        "Mar 2016": 37815.0,
+        "Mar 2017": -5893.0,
+        "Mar 2018": 57378.0,
+        "Mar 2019": 23131.0,
+        "Mar 2020": 24394.0,
+        "Mar 2021": -7321.0,
+        "Mar 2022": 48124.0,
+        "Mar 2023": 23941.0,
+        "Mar 2024": -3983.0,
+        "Mar 2025": -102478.0,
+        "Mar 2026": -59005.0
+      },
+      {
+        "metric": "Net Cash Flow",
+        "Mar 2015": -3387.0,
+        "Mar 2016": 2542.0,
+        "Mar 2017": 10242.0,
+        "Mar 2018": 73750.0,
+        "Mar 2019": -41244.0,
+        "Mar 2020": 6122.0,
+        "Mar 2021": 33332.0,
+        "Mar 2022": 34113.0,
+        "Mar 2023": 41762.0,
+        "Mar 2024": 31687.0,
+        "Mar 2025": 21113.0,
+        "Mar 2026": 61978.0
+      },
+      {
+        "metric": "Free Cash Flow",
+        "Mar 2015": -22020.0,
+        "Mar 2016": -35301.0,
+        "Mar 2017": 16134.0,
+        "Mar 2018": 16377.0,
+        "Mar 2019": -64470.0,
+        "Mar 2020": -18486.0,
+        "Mar 2021": 40796.0,
+        "Mar 2022": -14176.0,
+        "Mar 2023": 17390.0,
+        "Mar 2024": 14882.0,
+        "Mar 2025": 123267.0,
+        "Mar 2026": 110144.0
+      }
+    ],
+    "ratios": [
+      {
+        "metric": "ROE %",
+        "Mar 2015": 20.0,
+        "Mar 2016": 19.0,
+        "Mar 2017": 18.0,
+        "Mar 2018": 18.0,
+        "Mar 2019": 17.0,
+        "Mar 2020": 16.0,
+        "Mar 2021": 16.0,
+        "Mar 2022": 17.0,
+        "Mar 2023": 17.0,
+        "Mar 2024": 17.0,
+        "Mar 2025": 14.0,
+        "Mar 2026": 14.0
+      }
+    ],
+    "shareholding": [
+      {
+        "metric": "FIIs",
+        "Dec 2023": 52.31,
+        "Mar 2024": 47.83,
+        "Jun 2024": 47.17,
+        "Sep 2024": 48.02,
+        "Dec 2024": 49.21,
+        "Mar 2025": 48.3,
+        "Jun 2025": 48.84,
+        "Sep 2025": 48.38,
+        "Dec 2025": 47.67,
+        "Mar 2026": 44.05,
+        "Jun 2026": 41.82,
+        "Sep 2026": 39.39
+      },
+      {
+        "metric": "DIIs",
+        "Dec 2023": 30.54,
+        "Mar 2024": 33.33,
+        "Jun 2024": 35.2,
+        "Sep 2024": 35.05,
+        "Dec 2024": 34.37,
+        "Mar 2025": 35.68,
+        "Jun 2025": 35.77,
+        "Sep 2025": 36.07,
+        "Dec 2025": 37.0,
+        "Mar 2026": 40.14,
+        "Jun 2026": 41.75,
+        "Sep 2026": 43.44
+      },
+      {
+        "metric": "Government",
+        "Dec 2023": 0.17,
+        "Mar 2024": 0.18,
+        "Jun 2024": 0.18,
+        "Sep 2024": 0.18,
+        "Dec 2024": 0.18,
+        "Mar 2025": 0.18,
+        "Jun 2025": 0.18,
+        "Sep 2025": 0.18,
+        "Dec 2025": 0.18,
+        "Mar 2026": 0.18,
+        "Jun 2026": 0.18,
+        "Sep 2026": 0.19
+      },
+      {
+        "metric": "Public",
+        "Dec 2023": 16.98,
+        "Mar 2024": 18.64,
+        "Jun 2024": 17.44,
+        "Sep 2024": 16.75,
+        "Dec 2024": 16.23,
+        "Mar 2025": 15.84,
+        "Jun 2025": 15.19,
+        "Sep 2025": 15.33,
+        "Dec 2025": 15.11,
+        "Mar 2026": 15.64,
+        "Jun 2026": 16.27,
+        "Sep 2026": 16.96
+      },
+      {
+        "metric": "No. of Shareholders",
+        "Dec 2023": 3018247.0,
+        "Mar 2024": 4121815.0,
+        "Jun 2024": 3664325.0,
+        "Sep 2024": 3921910.0,
+        "Dec 2024": 3924442.0,
+        "Mar 2025": 3829146.0,
+        "Jun 2025": 3725911.0,
+        "Sep 2025": 3701272.0,
+        "Dec 2025": 3650087.0,
+        "Mar 2026": 4230425.0,
+        "Jun 2026": 4532753.0,
+        "Sep 2026": 4807998.0
+      }
+    ]
+  },
+  "document_links": {
+    "annual_reports": [
+      {
+        "title": "Annual Report 2026",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7d621500-082a-4342-b98d-ba677d3890c5.pdf"
+      },
+      {
+        "title": "Annual Report 2025",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/411e22d2-0720-4cec-b659-9ccd639f0f1a.pdf"
+      },
+      {
+        "title": "Annual Report 2024",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2160dea5-d49e-4409-83a4-c2b111a3bd12.pdf"
+      },
+      {
+        "title": "Annual Report 2023",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0fb0e6bd-7110-44c3-a750-76933ddf105c.pdf"
+      },
+      {
+        "title": "Annual Report 2022",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/73256500180.pdf"
+      },
+      {
+        "title": "Annual Report 2021",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/68609500180.pdf"
+      },
+      {
+        "title": "Annual Report 2020",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/5001800320.pdf"
+      },
+      {
+        "title": "Annual Report 2019",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/5001800319.pdf"
+      },
+      {
+        "title": "Annual Report 2018",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/5001800318.pdf"
+      },
+      {
+        "title": "Annual Report 2017",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/5001800317.pdf"
+      },
+      {
+        "title": "Annual Report 2016",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/5001800316.pdf"
+      },
+      {
+        "title": "Annual Report 2015",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/5001800315.pdf"
+      },
+      {
+        "title": "Annual Report 2014",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/5001800314.pdf"
+      },
+      {
+        "title": "Annual Report 2013",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/5001800313.pdf"
+      },
+      {
+        "title": "Annual Report 2012",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500180/5001800312.pdf"
+      }
+    ],
+    "credit_ratings": [
+      {
+        "title": "Intimation Of ESG Ratings Pursuant To Regulation 30 Of SEBI (LODR) Regulations, 2015 16 Dec - NSE Sustainability assigns HDFC Bank ESG rating of 73; bank says rating independently prepared, not engaged.",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0874c7e4-431d-4726-a008-28f72cb6184f.pdf"
+      },
+      {
+        "title": "Rating update 29 Nov from crisil",
+        "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/IndiaUniversalTrustAL2_November 29_ 2026_RR_409627.html"
+      },
+      {
+        "title": "Rating update 23 Oct from care",
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202610121018_HDFC_Bank_Limited.pdf"
+      },
+      {
+        "title": "Rating update 27 Aug from care",
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202608140858_HDFC_Bank_Limited.pdf"
+      },
+      {
+        "title": "Rating update 19 Aug from fitch",
+        "url": "https://www.indiaratings.co.in/pressrelease/84898"
+      },
+      {
+        "title": "Rating update 23 Jun from icra",
+        "url": "https://www.icra.in/Rationale/ShowRationaleReport/?Id=143772"
+      },
+      {
+        "title": "Rating update 23 Jun from crisil",
+        "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/HDFCBankLimited_June 23_ 2026_RR_398560.html"
+      }
+    ],
+    "concalls": [
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-2/q2fy27-earnings-presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=509cc499-6cb1-4d9f-8de9-9c7de6c70eef.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/q1fy27-earnings-presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a77abbbb-954a-4221-8240-67bf0da6ba1c.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2025-2026/quarter-4/q4fy26-earnings-presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56739132-e21e-4503-aeb6-85f4f53c1244.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e45f8a0-0fe6-40a3-8e5a-51c53713e6f0.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/financial-results/2025-2026/quarter-3/Q3FY26-earnings-presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=145964f9-580c-4d3f-b239-759f7b6a7a28.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "http://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2025/oct/Q2FY26-Earnings-Presentation.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2025/oct/Q2FY26-Earnings-Presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d1268138-e288-4335-9764-7a944dfa3570.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "http://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2025/jul/Q1FY26-Earnings-Presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ff4ae1b4-cf07-4f6d-b097-3bd8139fb570.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK_19042025160318_SEpresentation19042025.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a7e4ad26-5c9e-4ffe-a610-28241b35c3b0.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2024/dec/22/Q3FY25-Earnings-Presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c7affe75-673f-4507-b421-a7d5bab9d3e6.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2024/oct/Q2FY25-Earnings-Presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=94d03650-9410-4870-b9ba-d4c553d2740b.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/About%20Investor%20Relations/pdf/2024/july/Q1FY25_Earnings_Presentation.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/About%20Investor%20Relations/pdf/2024/july/Q1FY25_Earnings_Presentation.pdfhttps://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/About%20Investor%20Relations/pdf/2024/july/Q1FY25_Earnings_Presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=880ee466-e764-4e05-9ef3-3d9bb8e485f4.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2024/20April/Q4FY24-Earnings-Presentation.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=12bab14e-f504-46e9-90cd-0881a76dd4a6.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d34bd589-124e-40f2-80b5-82f360a98639.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=163829d1-3b5f-41f7-bd9e-9f3509869245.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2024/23/Earnings-Call-Transcript-Jan16-2024.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2024/16/Q3FY24_Earnings_Presentation.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/Financial%20Information/PDF/HDFC-Bank-Day/1.%20HDFCB_Day_30Oct23_vF.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d420b35c-488c-4ea9-84ca-6183de7e29f4.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7931b031-359d-4da8-8425-b4f26c2d2547.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2023/oct/HDFC-EarningsCall-Oct16-2023_CallTranscript.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2023/oct/Q2FY24%20Earnings%20Presentation.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d28f086c-3d7a-4a6d-a138-a0c2123a963a.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=989cf3a5-9a81-458e-b0ec-7ea60cc482a7.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2023/july/HDFCB_Q1FY24_Earnings_Presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=57e720ab-83b3-4b34-bb81-0c364e88c938.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Investor%20Relation/Detail%20PAges/financial%20results/PDFs/2023/Q4FY23-Earnings-Presentation.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=42e79ecc-a641-4f9d-8fdc-a4dde6cefb16.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e9327050-8f62-42f3-a539-bd91f156647d.pdf"
+      },
+      {
+        "title": "Transcript",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5ad442e-6916-47c7-ac65-c42c31df289f.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=25b7a31b-fd86-456f-8a27-51b4119fe7ce.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=27bf8aa3-9098-4724-9192-7f384e76f3c2.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b3087c6b-5b89-43bd-bea9-4250ab026f85.pdf"
+      }
+    ]
+  },
+  "document_intel": {
+    "business_overview": "HDFC Bank Limited is India's largest private sector bank, delivering full-suite financial services across Wholesale Banking, Retail Banking, and Commercial and Rural Banking (CRB). Its operations span corporate lending, SME and trade finance, treasury, retail loans, deposits, and payments. The bank's mission is to be a 'World-Class Indian Bank' grounded in core values of Customer Focus, Operational Excellence, Product Leadership, People, and Sustainability [AR p.46, p.52, p.190].",
+    "investment_thesis_and_catalysts": [
+      "Transformational mega-merger with HDFC Limited effective July 01, 2023, expanding the bank's distribution scale and balance sheet [AR p.190].",
+      "Pace of growth targets creating 'a new HDFC Bank every 4 years' driven by massive branch expansion and digital customer acquisition [AR p.40].",
+      "Commercial and Rural Banking (CRB) operates as an emerging high-ROA growth engine, achieving an average of ~29% YoY growth over eight consecutive quarters with a GNPA of 1.5% [AR p.48, p.69].",
+      "Digital scalability is reinforced by digital properties generating a 35% increase in traffic and selling above 3.8 million products directly via digital acquisition platforms [AR p.43].",
+      "Significant liability franchise strength, supporting a 20.8% YoY deposit growth to reach Rs 18,83,395 crore and 16.9% gross advances growth to Rs 16,00,586 crore [AR p.52, p.194]."
+    ],
+    "segment_and_geo_mix": [
+      "Wholesale Banking provides working capital facilities, term lending, project finance, cash management solutions, letters of credit, guarantees, and trade credit to Large Corporates, MNCs, PSUs, and Emerging Corporates [AR p.46].",
+      "Retail Banking caters to individuals, salaried professionals, kirana stores, SHGs, and NRIs via personal loans, auto, home, gold loans, two-wheelers, credit/debit cards, and deposits [AR p.46].",
+      "Commercial and Rural Banking (CRB) serves MSMEs, emerging corporates, small and marginal farmers, equipment finance, and transport companies, operating across 7,800+ branches [AR p.48].",
+      "Semi Urban and Rural (SURU) branches account for about half of the bank's branch network, with rural banking reaching 165,000 villages in FY23 and targeting 200,000+ villages [AR p.48, p.200].",
+      "Core PSL contribution: CRB contributed over 70% of the bank's core Priority Sector Lending (PSL); total PSL comprises 46% of the bank's total book (36% organic) [AR p.69]."
+    ],
+    "product_and_brand_portfolio": [
+      "PayZapp 2.0: Modernised consumer payment platform offering diversified payment options to drive New To Bank (NTB) customer acquisition and digital cards [AR p.40, p.126].",
+      "SmartHub Vyapar: Merchant banking platform with over 1.5 million merchants handling above 18 lakh transactions daily [AR p.40, p.69].",
+      "Xpress Car Loan: Digital loan platform for car loan origination and disbursement with over 50,000 customers [AR p.40].",
+      "Bank One Program: Cloud-native conversational AI & ML platform with multilingual bots covering ~40% of customer interactions [AR p.40].",
+      "Smart Saathi: Omnichannel digital enablement tool launched for Business Correspondents and Business Facilitators [AR p.40].",
+      "Corporate Banking eXchange (CBX): Large corporate transaction banking and trade finance platform [AR p.40].",
+      "SmartWealth & BizXpress: Upcoming mobile-first wealth management portfolio solution and MSME digital portal platform [AR p.126]."
+    ],
+    "unit_economics_and_drivers": [
+      "Net Interest Income (NII) expanded by 20.6% YoY to Rs 86,842.2 crore in FY23, supported by a healthy Net Interest Margin (NIM) of 4.1% [AR p.52, p.194].",
+      "Total Net Revenue (NII + Other Income) rose 16.3% YoY to Rs 1,18,057.1 crore; Other Income grew 5.8% to Rs 31,214.8 crore [AR p.194].",
+      "Fee and commission income stood at Rs 23,844.1 crore, with approximately 94% derived from Retail [AR p.194].",
+      "Cost to Income Ratio rose to 40.4% (vs. 36.9% in FY22) as Operating Non-Interest Expenses reached Rs 47,652.1 crore due to additions of 1,479 branches, 1,597 ATMs/CDMs, higher staffing costs, IT spend, and DICGC premiums [AR p.194].",
+      "Recoveries from written-off accounts contributed Rs 3,382.4 crore and FX & derivatives revenue added Rs 4,081.9 crore, offset by a Rs 1,131.2 crore loss on revaluation and sale of investments [AR p.194]."
+    ],
+    "capex_and_expansion_pipeline": [
+      "Physical network addition of 1,479 new branches and 1,597 ATMs/CDMs during FY23, bringing the total branch network to 7,800+ [AR p.48, p.194].",
+      "Rural coverage expansion planned to scale from 165,000 villages to 200,000+ villages in the upcoming year, with an overarching goal to reach 2.5 lakh villages within two years [AR p.48, p.200].",
+      "Renewable and green asset financing underwriting reached Rs 15,115 crore across 6,110 MW cumulative capacity; 947 branches certified green by IGBC [AR p.52, p.96].",
+      "Technology investments across cloud-native architecture, Securonix AWS Security Operations Center with above 10,000 logging devices, and low-code/no-code platforms [AR p.126]."
+    ],
+    "credit_rating_and_liquidity": [
+      "Total Capital Adequacy Ratio (CAR) under Basel III stood at 19.3% as of March 31, 2023 [AR p.193].",
+      "Total deposits stood at Rs 18,83,395 crore, shareholder's funds at Rs 2,80,199 crore, and total borrowings at Rs 2,06,766 crore [AR p.52].",
+      "Liquidity coverage ratio (LCR) framework is maintained in compliance with the RBI minimum requirement of 100%, backed by unencumbered High-Quality Liquid Assets (HQLA) [AR p.317].",
+      "Liquidity risk is monitored and managed via the Board-approved Asset Liability Management (ALM) policy and ALCO, with Group Risk Management Committee (GRMC) overseeing subsidiary liquidity [AR p.317]."
+    ],
+    "bank_nbfc_metrics": {
+      "gnpa": "1.5% in Commercial and Rural Banking vertical; overall bank GNPA Not Disclosed",
+      "nnpa": "Not Disclosed",
+      "pcr": "Not Disclosed",
+      "nim": "4.1%",
+      "credit_cost": "Not Disclosed",
+      "car": "19.3%"
+    },
+    "key_risks_and_flags": [
+      "Spill-over risk from subsidiaries HDB Financial Services Limited and HDFC Securities Limited impacting group capital adequacy and financial stability [AR p.86].",
+      "Cyber and information security risks requiring 24/7 SOC monitoring, zero-trust architecture, and extensive patch management against intrusions [AR p.89, p.126].",
+      "Macroeconomic and inflation headwinds, uneven monsoon distribution, and El-Nino risks threatening agricultural output and domestic consumption [AR p.193, p.194].",
+      "Operating expense inflation driven by rapid branch expansion, wage revisions, tech investments, and DICGC insurance premium escalation [AR p.194]."
+    ],
+    "citations": [
+      "AR p.40",
+      "AR p.43",
+      "AR p.46",
+      "AR p.48",
+      "AR p.52",
+      "AR p.69",
+      "AR p.75",
+      "AR p.86",
+      "AR p.89",
+      "AR p.95",
+      "AR p.96",
+      "AR p.126",
+      "AR p.190",
+      "AR p.193",
+      "AR p.194",
+      "AR p.200",
+      "AR p.206",
+      "AR p.317"
+    ]
+  },
+  "bse_announcements": [],
+  "forensics": {
+    "sector_router": "BANK_NBFC",
+    "ind_as_116_warning": false,
+    "other_income_distortion": false,
+    "tax_anomaly_verify_sez": false,
+    "channel_stuffing_alert": false,
+    "institutional_handover": false,
+    "notes": [
+      "Bank/NBFC detected: Standard EV/EBITDA, ROIC & Beneish M-Score disabled. Routed to GNPA/NIM/CAR."
+    ]
+  },
+  "quant": {
+    "rating": "HOLD",
+    "target_price_base": 0.0,
+    "bear_target": 0.0,
+    "bull_target": 0.0,
+    "implied_upside_pct": null,
+    "hist_5y_sales_cagr_pct": null,
+    "reverse_dcf_implied_cagr_pct": null,
+    "wacc_used_pct": 11.5,
+    "terminal_growth_pct": 5.5,
+    "mc_p10": 0.0,
+    "mc_p50": 0.0,
+    "mc_p90": 0.0,
+    "altman_z_score": null,
+    "altman_zone": "N/A (Bank/NBFC)",
+    "beneish_m_score": null,
+    "beneish_verdict": "N/A (Bank/NBFC)",
+    "dupont_5step": [],
+    "sensitivity_matrix": [
+      {
+        "wacc": "10.0%",
+        "TG 4.5%": 0.0,
+        "TG 5.0%": 0.0,
+        "TG 5.5%": 0.0,
+        "TG 6.0%": 0.0,
+        "TG 6.5%": 0.0
+      },
+      {
+        "wacc": "11.0%",
+        "TG 4.5%": 0.0,
+        "TG 5.0%": 0.0,
+        "TG 5.5%": 0.0,
+        "TG 6.0%": 0.0,
+        "TG 6.5%": 0.0
+      },
+      {
+        "wacc": "11.5%",
+        "TG 4.5%": 0.0,
+        "TG 5.0%": 0.0,
+        "TG 5.5%": 0.0,
+        "TG 6.0%": 0.0,
+        "TG 6.5%": 0.0
+      },
+      {
+        "wacc": "12.5%",
+        "TG 4.5%": 0.0,
+        "TG 5.0%": 0.0,
+        "TG 5.5%": 0.0,
+        "TG 6.0%": 0.0,
+        "TG 6.5%": 0.0
+      },
+      {
+        "wacc": "13.5%",
+        "TG 4.5%": 0.0,
+        "TG 5.0%": 0.0,
+        "TG 5.5%": 0.0,
+        "TG 6.0%": 0.0,
+        "TG 6.5%": 0.0
+      }
+    ],
+    "sim_distribution": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

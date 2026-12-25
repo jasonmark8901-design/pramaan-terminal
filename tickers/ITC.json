@@ -1,0 +1,1508 @@
+{
+  "symbol": "ITC",
+  "bse_code": "500875",
+  "updated_at_ist": "2026-12-25 16:58 IST",
+  "sector_type": "STANDARD",
+  "exclude_years": [
+    "2025"
+  ],
+  "price_data": {
+    "status": "Verified",
+    "cmp": 296.5,
+    "high_52w": 390.46,
+    "low_52w": 252.8,
+    "dma_50": 287.4,
+    "dma_200": 284.58,
+    "return_1y_pct": -23.52,
+    "regime": "Bullish"
+  },
+  "screener_tables": {
+    "quarters": [
+      {
+        "metric": "Sales",
+        "Sep 2023": 17774.0,
+        "Dec 2023": 17195.0,
+        "Mar 2024": 17038.0,
+        "Jun 2024": 17778.0,
+        "Sep 2024": 19990.0,
+        "Dec 2024": 18790.0,
+        "Mar 2025": 18765.0,
+        "Jun 2025": 21495.0,
+        "Sep 2025": 19502.0,
+        "Dec 2025": 20047.0,
+        "Mar 2026": 17825.0,
+        "Jun 2026": 19114.0,
+        "Sep 2026": 20269.0
+      },
+      {
+        "metric": "YoY Sales growth",
+        "Sep 2023": 4.0,
+        "Dec 2023": -3.0,
+        "Mar 2024": -3.0,
+        "Jun 2024": 4.0,
+        "Sep 2024": 12.0,
+        "Dec 2024": 9.0,
+        "Mar 2025": 10.0,
+        "Jun 2025": 21.0,
+        "Sep 2025": -2.0,
+        "Dec 2025": 7.0,
+        "Mar 2026": -5.0,
+        "Jun 2026": -11.0,
+        "Sep 2026": 4.0
+      },
+      {
+        "metric": "Expenses",
+        "Sep 2023": 11320.0,
+        "Dec 2023": 10985.0,
+        "Mar 2024": 10736.0,
+        "Jun 2024": 11233.0,
+        "Sep 2024": 13438.0,
+        "Dec 2024": 12428.0,
+        "Mar 2025": 12246.0,
+        "Jun 2025": 14678.0,
+        "Sep 2025": 12807.0,
+        "Dec 2025": 13165.0,
+        "Mar 2026": 10900.0,
+        "Jun 2026": 13934.0,
+        "Sep 2026": 14624.0
+      },
+      {
+        "metric": "Operating Profit",
+        "Sep 2023": 6454.0,
+        "Dec 2023": 6210.0,
+        "Mar 2024": 6302.0,
+        "Jun 2024": 6545.0,
+        "Sep 2024": 6552.0,
+        "Dec 2024": 6362.0,
+        "Mar 2025": 6519.0,
+        "Jun 2025": 6816.0,
+        "Sep 2025": 6695.0,
+        "Dec 2025": 6883.0,
+        "Mar 2026": 6924.0,
+        "Jun 2026": 5181.0,
+        "Sep 2026": 5645.0
+      },
+      {
+        "metric": "OPM %",
+        "Sep 2023": 36.0,
+        "Dec 2023": 36.0,
+        "Mar 2024": 37.0,
+        "Jun 2024": 37.0,
+        "Sep 2024": 33.0,
+        "Dec 2024": 34.0,
+        "Mar 2025": 35.0,
+        "Jun 2025": 32.0,
+        "Sep 2025": 34.0,
+        "Dec 2025": 34.0,
+        "Mar 2026": 39.0,
+        "Jun 2026": 27.0,
+        "Sep 2026": 28.0
+      },
+      {
+        "metric": "Other Income",
+        "Sep 2023": 674.0,
+        "Dec 2023": 820.0,
+        "Mar 2024": 868.0,
+        "Jun 2024": 771.0,
+        "Sep 2024": 690.0,
+        "Dec 2024": 803.0,
+        "Mar 2025": 15391.0,
+        "Jun 2025": 751.0,
+        "Sep 2025": 739.0,
+        "Dec 2025": 322.0,
+        "Mar 2026": 700.0,
+        "Jun 2026": 1148.0,
+        "Sep 2026": 579.0
+      },
+      {
+        "metric": "Interest",
+        "Sep 2023": 10.0,
+        "Dec 2023": 12.0,
+        "Mar 2024": 11.0,
+        "Jun 2024": 10.0,
+        "Sep 2024": 15.0,
+        "Dec 2024": 10.0,
+        "Mar 2025": 11.0,
+        "Jun 2025": 16.0,
+        "Sep 2025": 20.0,
+        "Dec 2025": 19.0,
+        "Mar 2026": 29.0,
+        "Jun 2026": 40.0,
+        "Sep 2026": 38.0
+      },
+      {
+        "metric": "Depreciation",
+        "Sep 2023": 453.0,
+        "Dec 2023": 384.0,
+        "Mar 2024": 385.0,
+        "Jun 2024": 403.0,
+        "Sep 2024": 416.0,
+        "Dec 2024": 416.0,
+        "Mar 2025": 411.0,
+        "Jun 2025": 423.0,
+        "Sep 2025": 435.0,
+        "Dec 2025": 431.0,
+        "Mar 2026": 422.0,
+        "Jun 2026": 428.0,
+        "Sep 2026": 491.0
+      },
+      {
+        "metric": "Profit before tax",
+        "Sep 2023": 6665.0,
+        "Dec 2023": 6635.0,
+        "Mar 2024": 6774.0,
+        "Jun 2024": 6903.0,
+        "Sep 2024": 6811.0,
+        "Dec 2024": 6740.0,
+        "Mar 2025": 21489.0,
+        "Jun 2025": 7128.0,
+        "Sep 2025": 6979.0,
+        "Dec 2025": 6754.0,
+        "Mar 2026": 7173.0,
+        "Jun 2026": 5861.0,
+        "Sep 2026": 5695.0
+      },
+      {
+        "metric": "Tax %",
+        "Sep 2023": 26.0,
+        "Dec 2023": 19.0,
+        "Mar 2024": 23.0,
+        "Jun 2024": 25.0,
+        "Sep 2024": 26.0,
+        "Dec 2024": 26.0,
+        "Mar 2025": 8.0,
+        "Jun 2025": 25.0,
+        "Sep 2025": 26.0,
+        "Dec 2025": 26.0,
+        "Mar 2026": 24.0,
+        "Jun 2026": 23.0,
+        "Sep 2026": 26.0
+      },
+      {
+        "metric": "Net Profit",
+        "Sep 2023": 4965.0,
+        "Dec 2023": 5407.0,
+        "Mar 2024": 5191.0,
+        "Jun 2024": 5177.0,
+        "Sep 2024": 5054.0,
+        "Dec 2024": 5013.0,
+        "Mar 2025": 19808.0,
+        "Jun 2025": 5343.0,
+        "Sep 2025": 5187.0,
+        "Dec 2025": 5018.0,
+        "Mar 2026": 5470.0,
+        "Jun 2026": 4509.0,
+        "Sep 2026": 4229.0
+      },
+      {
+        "metric": "EPS in Rs",
+        "Sep 2023": 3.93,
+        "Dec 2023": 4.28,
+        "Mar 2024": 4.1,
+        "Jun 2024": 4.08,
+        "Sep 2024": 3.99,
+        "Dec 2024": 3.94,
+        "Mar 2025": 15.76,
+        "Jun 2025": 4.19,
+        "Sep 2025": 4.09,
+        "Dec 2025": 3.94,
+        "Mar 2026": 4.3,
+        "Jun 2026": 3.51,
+        "Sep 2026": 3.33
+      }
+    ],
+    "profit_loss": [
+      {
+        "metric": "Sales",
+        "Mar 2015": 38817.0,
+        "Mar 2016": 39192.0,
+        "Mar 2017": 42768.0,
+        "Mar 2018": 43449.0,
+        "Mar 2019": 48340.0,
+        "Mar 2020": 49388.0,
+        "Mar 2021": 49257.0,
+        "Mar 2022": 60645.0,
+        "Mar 2023": 70919.0,
+        "Mar 2024": 67932.0,
+        "Mar 2025": 75323.0,
+        "Mar 2026": 78868.0,
+        "TTM": 77255.0
+      },
+      {
+        "metric": "Sales growth",
+        "Mar 2015": 10.0,
+        "Mar 2016": 1.0,
+        "Mar 2017": 9.0,
+        "Mar 2018": 2.0,
+        "Mar 2019": 11.0,
+        "Mar 2020": 2.0,
+        "Mar 2021": -0.0,
+        "Mar 2022": 23.0,
+        "Mar 2023": 17.0,
+        "Mar 2024": -4.0,
+        "Mar 2025": 11.0,
+        "Mar 2026": 5.0,
+        "TTM": -2.0
+      },
+      {
+        "metric": "Expenses",
+        "Mar 2015": 24566.0,
+        "Mar 2016": 24661.0,
+        "Mar 2017": 27298.0,
+        "Mar 2018": 26928.0,
+        "Mar 2019": 29802.0,
+        "Mar 2020": 30044.0,
+        "Mar 2021": 32193.0,
+        "Mar 2022": 40021.0,
+        "Mar 2023": 45215.0,
+        "Mar 2024": 42744.0,
+        "Mar 2025": 49492.0,
+        "Mar 2026": 51562.0,
+        "TTM": 52623.0
+      },
+      {
+        "metric": "Operating Profit",
+        "Mar 2015": 14252.0,
+        "Mar 2016": 14531.0,
+        "Mar 2017": 15470.0,
+        "Mar 2018": 16521.0,
+        "Mar 2019": 18537.0,
+        "Mar 2020": 19344.0,
+        "Mar 2021": 17065.0,
+        "Mar 2022": 20623.0,
+        "Mar 2023": 25704.0,
+        "Mar 2024": 25188.0,
+        "Mar 2025": 25832.0,
+        "Mar 2026": 27306.0,
+        "TTM": 24632.0
+      },
+      {
+        "metric": "OPM %",
+        "Mar 2015": 37.0,
+        "Mar 2016": 37.0,
+        "Mar 2017": 36.0,
+        "Mar 2018": 38.0,
+        "Mar 2019": 38.0,
+        "Mar 2020": 39.0,
+        "Mar 2021": 35.0,
+        "Mar 2022": 34.0,
+        "Mar 2023": 36.0,
+        "Mar 2024": 37.0,
+        "Mar 2025": 34.0,
+        "Mar 2026": 35.0,
+        "TTM": 32.0
+      },
+      {
+        "metric": "Other Income",
+        "Mar 2015": 1229.0,
+        "Mar 2016": 1483.0,
+        "Mar 2017": 1759.0,
+        "Mar 2018": 2240.0,
+        "Mar 2019": 2080.0,
+        "Mar 2020": 2417.0,
+        "Mar 2021": 2577.0,
+        "Mar 2022": 1910.0,
+        "Mar 2023": 2098.0,
+        "Mar 2024": 3330.0,
+        "Mar 2025": 17803.0,
+        "Mar 2026": 2523.0,
+        "TTM": 2748.0
+      },
+      {
+        "metric": "Interest",
+        "Mar 2015": 91.0,
+        "Mar 2016": 78.0,
+        "Mar 2017": 49.0,
+        "Mar 2018": 115.0,
+        "Mar 2019": 71.0,
+        "Mar 2020": 81.0,
+        "Mar 2021": 58.0,
+        "Mar 2022": 60.0,
+        "Mar 2023": 78.0,
+        "Mar 2024": 39.0,
+        "Mar 2025": 45.0,
+        "Mar 2026": 85.0,
+        "TTM": 127.0
+      },
+      {
+        "metric": "Depreciation",
+        "Mar 2015": 1028.0,
+        "Mar 2016": 1077.0,
+        "Mar 2017": 1153.0,
+        "Mar 2018": 1236.0,
+        "Mar 2019": 1397.0,
+        "Mar 2020": 1645.0,
+        "Mar 2021": 1646.0,
+        "Mar 2022": 1732.0,
+        "Mar 2023": 1809.0,
+        "Mar 2024": 1518.0,
+        "Mar 2025": 1646.0,
+        "Mar 2026": 1711.0,
+        "TTM": 1771.0
+      },
+      {
+        "metric": "Profit before tax",
+        "Mar 2015": 14362.0,
+        "Mar 2016": 14859.0,
+        "Mar 2017": 16026.0,
+        "Mar 2018": 17409.0,
+        "Mar 2019": 19150.0,
+        "Mar 2020": 20035.0,
+        "Mar 2021": 17938.0,
+        "Mar 2022": 20740.0,
+        "Mar 2023": 25915.0,
+        "Mar 2024": 26961.0,
+        "Mar 2025": 41943.0,
+        "Mar 2026": 28033.0,
+        "TTM": 25482.0
+      },
+      {
+        "metric": "Tax %",
+        "Mar 2015": 32.0,
+        "Mar 2016": 36.0,
+        "Mar 2017": 35.0,
+        "Mar 2018": 34.0,
+        "Mar 2019": 33.0,
+        "Mar 2020": 22.0,
+        "Mar 2021": 25.0,
+        "Mar 2022": 25.0,
+        "Mar 2023": 25.0,
+        "Mar 2024": 23.0,
+        "Mar 2025": 16.0,
+        "Mar 2026": 25.0,
+        "TTM": null
+      },
+      {
+        "metric": "Net Profit",
+        "Mar 2015": 9779.0,
+        "Mar 2016": 9501.0,
+        "Mar 2017": 10477.0,
+        "Mar 2018": 11493.0,
+        "Mar 2019": 12836.0,
+        "Mar 2020": 15593.0,
+        "Mar 2021": 13383.0,
+        "Mar 2022": 15503.0,
+        "Mar 2023": 19477.0,
+        "Mar 2024": 20751.0,
+        "Mar 2025": 35052.0,
+        "Mar 2026": 21018.0,
+        "TTM": 19226.0
+      },
+      {
+        "metric": "EPS in Rs",
+        "Mar 2015": 8.04,
+        "Mar 2016": 7.74,
+        "Mar 2017": 8.47,
+        "Mar 2018": 9.24,
+        "Mar 2019": 10.27,
+        "Mar 2020": 12.45,
+        "Mar 2021": 10.69,
+        "Mar 2022": 12.37,
+        "Mar 2023": 15.44,
+        "Mar 2024": 16.39,
+        "Mar 2025": 27.77,
+        "Mar 2026": 16.51,
+        "TTM": 15.08
+      },
+      {
+        "metric": "Dividend Payout %",
+        "Mar 2015": 52.0,
+        "Mar 2016": 73.0,
+        "Mar 2017": 56.0,
+        "Mar 2018": 56.0,
+        "Mar 2019": 56.0,
+        "Mar 2020": 82.0,
+        "Mar 2021": 101.0,
+        "Mar 2022": 93.0,
+        "Mar 2023": 100.0,
+        "Mar 2024": 84.0,
+        "Mar 2025": 52.0,
+        "Mar 2026": 88.0,
+        "TTM": null
+      }
+    ],
+    "balance_sheet": [
+      {
+        "metric": "Equity Capital",
+        "Mar 2015": 802.0,
+        "Mar 2016": 805.0,
+        "Mar 2017": 1215.0,
+        "Mar 2018": 1220.0,
+        "Mar 2019": 1226.0,
+        "Mar 2020": 1229.0,
+        "Mar 2021": 1231.0,
+        "Mar 2022": 1232.0,
+        "Mar 2023": 1243.0,
+        "Mar 2024": 1248.0,
+        "Mar 2025": 1251.0,
+        "Mar 2026": 1253.0,
+        "Sep 2026": 1253.0
+      },
+      {
+        "metric": "Reserves",
+        "Mar 2015": 30934.0,
+        "Mar 2016": 41875.0,
+        "Mar 2017": 45198.0,
+        "Mar 2018": 51290.0,
+        "Mar 2019": 57915.0,
+        "Mar 2020": 64044.0,
+        "Mar 2021": 59116.0,
+        "Mar 2022": 61223.0,
+        "Mar 2023": 67912.0,
+        "Mar 2024": 73259.0,
+        "Mar 2025": 68779.0,
+        "Mar 2026": 71254.0,
+        "Sep 2026": 70149.0
+      },
+      {
+        "metric": "Borrowings",
+        "Mar 2015": 269.0,
+        "Mar 2016": 84.0,
+        "Mar 2017": 46.0,
+        "Mar 2018": 36.0,
+        "Mar 2019": 13.0,
+        "Mar 2020": 277.0,
+        "Mar 2021": 271.0,
+        "Mar 2022": 249.0,
+        "Mar 2023": 306.0,
+        "Mar 2024": 303.0,
+        "Mar 2025": 285.0,
+        "Mar 2026": 2399.0,
+        "Sep 2026": 491.0
+      },
+      {
+        "metric": "Other Liabilities",
+        "Mar 2015": 13948.0,
+        "Mar 2016": 8888.0,
+        "Mar 2017": 9440.0,
+        "Mar 2018": 11695.0,
+        "Mar 2019": 12585.0,
+        "Mar 2020": 11760.0,
+        "Mar 2021": 13143.0,
+        "Mar 2022": 14491.0,
+        "Mar 2023": 16370.0,
+        "Mar 2024": 16944.0,
+        "Mar 2025": 17688.0,
+        "Mar 2026": 18731.0,
+        "Sep 2026": 24462.0
+      },
+      {
+        "metric": "Total Liabilities",
+        "Mar 2015": 45952.0,
+        "Mar 2016": 51651.0,
+        "Mar 2017": 55898.0,
+        "Mar 2018": 64241.0,
+        "Mar 2019": 71739.0,
+        "Mar 2020": 77311.0,
+        "Mar 2021": 73761.0,
+        "Mar 2022": 77196.0,
+        "Mar 2023": 85831.0,
+        "Mar 2024": 91754.0,
+        "Mar 2025": 88003.0,
+        "Mar 2026": 93637.0,
+        "Sep 2026": 96356.0
+      },
+      {
+        "metric": "Fixed Assets",
+        "Mar 2015": 15303.0,
+        "Mar 2016": 15107.0,
+        "Mar 2017": 15893.0,
+        "Mar 2018": 16524.0,
+        "Mar 2019": 19374.0,
+        "Mar 2020": 21713.0,
+        "Mar 2021": 23298.0,
+        "Mar 2022": 24232.0,
+        "Mar 2023": 25851.0,
+        "Mar 2024": 27820.0,
+        "Mar 2025": 21955.0,
+        "Mar 2026": 22443.0,
+        "Sep 2026": 26766.0
+      },
+      {
+        "metric": "CWIP",
+        "Mar 2015": 2700.0,
+        "Mar 2016": 2560.0,
+        "Mar 2017": 3730.0,
+        "Mar 2018": 5508.0,
+        "Mar 2019": 4136.0,
+        "Mar 2020": 3256.0,
+        "Mar 2021": 4011.0,
+        "Mar 2022": 3226.0,
+        "Mar 2023": 3003.0,
+        "Mar 2024": 2861.0,
+        "Mar 2025": 1091.0,
+        "Mar 2026": 1602.0,
+        "Sep 2026": 1924.0
+      },
+      {
+        "metric": "Investments",
+        "Mar 2015": 6943.0,
+        "Mar 2016": 11748.0,
+        "Mar 2017": 17581.0,
+        "Mar 2018": 22053.0,
+        "Mar 2019": 25043.0,
+        "Mar 2020": 28663.0,
+        "Mar 2021": 24871.0,
+        "Mar 2022": 24841.0,
+        "Mar 2023": 29415.0,
+        "Mar 2024": 31114.0,
+        "Mar 2025": 34720.0,
+        "Mar 2026": 38128.0,
+        "Sep 2026": 30135.0
+      },
+      {
+        "metric": "Other Assets",
+        "Mar 2015": 21006.0,
+        "Mar 2016": 22237.0,
+        "Mar 2017": 18694.0,
+        "Mar 2018": 20156.0,
+        "Mar 2019": 23185.0,
+        "Mar 2020": 23678.0,
+        "Mar 2021": 21580.0,
+        "Mar 2022": 24898.0,
+        "Mar 2023": 27561.0,
+        "Mar 2024": 29959.0,
+        "Mar 2025": 30237.0,
+        "Mar 2026": 31464.0,
+        "Sep 2026": 37530.0
+      },
+      {
+        "metric": "Total Assets",
+        "Mar 2015": 45952.0,
+        "Mar 2016": 51651.0,
+        "Mar 2017": 55898.0,
+        "Mar 2018": 64241.0,
+        "Mar 2019": 71739.0,
+        "Mar 2020": 77311.0,
+        "Mar 2021": 73761.0,
+        "Mar 2022": 77196.0,
+        "Mar 2023": 85831.0,
+        "Mar 2024": 91754.0,
+        "Mar 2025": 88003.0,
+        "Mar 2026": 93637.0,
+        "Sep 2026": 96356.0
+      }
+    ],
+    "cash_flow": [
+      {
+        "metric": "Cash from Operating Activity",
+        "Mar 2015": 9843.0,
+        "Mar 2016": 9799.0,
+        "Mar 2017": 10627.0,
+        "Mar 2018": 13169.0,
+        "Mar 2019": 12583.0,
+        "Mar 2020": 14690.0,
+        "Mar 2021": 12527.0,
+        "Mar 2022": 15776.0,
+        "Mar 2023": 18878.0,
+        "Mar 2024": 17179.0,
+        "Mar 2025": 17627.0,
+        "Mar 2026": 18464.0
+      },
+      {
+        "metric": "Cash from Investing Activity",
+        "Mar 2015": -5275.0,
+        "Mar 2016": -3921.0,
+        "Mar 2017": -3251.0,
+        "Mar 2018": -7114.0,
+        "Mar 2019": -5546.0,
+        "Mar 2020": -6174.0,
+        "Mar 2021": 5740.0,
+        "Mar 2022": -2238.0,
+        "Mar 2023": -5732.0,
+        "Mar 2024": 1563.0,
+        "Mar 2025": -564.0,
+        "Mar 2026": -2321.0
+      },
+      {
+        "metric": "Cash from Financing Activity",
+        "Mar 2015": -4661.0,
+        "Mar 2016": -5613.0,
+        "Mar 2017": -7301.0,
+        "Mar 2018": -6221.0,
+        "Mar 2019": -6869.0,
+        "Mar 2020": -8181.0,
+        "Mar 2021": -18634.0,
+        "Mar 2022": -13580.0,
+        "Mar 2023": -13006.0,
+        "Mar 2024": -18551.0,
+        "Mar 2025": -17037.0,
+        "Mar 2026": -16147.0
+      },
+      {
+        "metric": "Net Cash Flow",
+        "Mar 2015": -93.0,
+        "Mar 2016": 266.0,
+        "Mar 2017": 75.0,
+        "Mar 2018": -166.0,
+        "Mar 2019": 169.0,
+        "Mar 2020": 334.0,
+        "Mar 2021": -367.0,
+        "Mar 2022": -43.0,
+        "Mar 2023": 139.0,
+        "Mar 2024": 191.0,
+        "Mar 2025": 26.0,
+        "Mar 2026": -4.0
+      },
+      {
+        "metric": "Free Cash Flow",
+        "Mar 2015": 6552.0,
+        "Mar 2016": 7459.0,
+        "Mar 2017": 7556.0,
+        "Mar 2018": 10371.0,
+        "Mar 2019": 9442.0,
+        "Mar 2020": 12276.0,
+        "Mar 2021": 10693.0,
+        "Mar 2022": 13767.0,
+        "Mar 2023": 16184.0,
+        "Mar 2024": 13724.0,
+        "Mar 2025": 15524.0,
+        "Mar 2026": 16332.0
+      },
+      {
+        "metric": "CFO/EBITDA",
+        "Mar 2015": 100.0,
+        "Mar 2016": 102.0,
+        "Mar 2017": 104.0,
+        "Mar 2018": 116.0,
+        "Mar 2019": 99.0,
+        "Mar 2020": 102.0,
+        "Mar 2021": 99.0,
+        "Mar 2022": 101.0,
+        "Mar 2023": 98.0,
+        "Mar 2024": 92.0,
+        "Mar 2025": 93.0,
+        "Mar 2026": 91.0
+      }
+    ],
+    "ratios": [
+      {
+        "metric": "Debtor Days",
+        "Mar 2015": 19.0,
+        "Mar 2016": 18.0,
+        "Mar 2017": 21.0,
+        "Mar 2018": 23.0,
+        "Mar 2019": 30.0,
+        "Mar 2020": 19.0,
+        "Mar 2021": 19.0,
+        "Mar 2022": 15.0,
+        "Mar 2023": 15.0,
+        "Mar 2024": 22.0,
+        "Mar 2025": 23.0,
+        "Mar 2026": 18.0
+      },
+      {
+        "metric": "Inventory Days",
+        "Mar 2015": 212.0,
+        "Mar 2016": 244.0,
+        "Mar 2017": 185.0,
+        "Mar 2018": 173.0,
+        "Mar 2019": 165.0,
+        "Mar 2020": 187.0,
+        "Mar 2021": 189.0,
+        "Mar 2022": 150.0,
+        "Mar 2023": 148.0,
+        "Mar 2024": 191.0,
+        "Mar 2025": 178.0,
+        "Mar 2026": 209.0
+      },
+      {
+        "metric": "Days Payable",
+        "Mar 2015": 50.0,
+        "Mar 2016": 63.0,
+        "Mar 2017": 60.0,
+        "Mar 2018": 80.0,
+        "Mar 2019": 74.0,
+        "Mar 2020": 76.0,
+        "Mar 2021": 78.0,
+        "Mar 2022": 61.0,
+        "Mar 2023": 59.0,
+        "Mar 2024": 65.0,
+        "Mar 2025": 55.0,
+        "Mar 2026": 63.0
+      },
+      {
+        "metric": "Cash Conversion Cycle",
+        "Mar 2015": 181.0,
+        "Mar 2016": 199.0,
+        "Mar 2017": 145.0,
+        "Mar 2018": 115.0,
+        "Mar 2019": 122.0,
+        "Mar 2020": 129.0,
+        "Mar 2021": 129.0,
+        "Mar 2022": 104.0,
+        "Mar 2023": 105.0,
+        "Mar 2024": 148.0,
+        "Mar 2025": 146.0,
+        "Mar 2026": 164.0
+      },
+      {
+        "metric": "Working Capital Days",
+        "Mar 2015": -6.0,
+        "Mar 2016": 51.0,
+        "Mar 2017": 45.0,
+        "Mar 2018": 31.0,
+        "Mar 2019": 32.0,
+        "Mar 2020": 35.0,
+        "Mar 2021": 36.0,
+        "Mar 2022": 31.0,
+        "Mar 2023": 20.0,
+        "Mar 2024": 39.0,
+        "Mar 2025": 45.0,
+        "Mar 2026": 47.0
+      },
+      {
+        "metric": "ROCE %",
+        "Mar 2015": 47.0,
+        "Mar 2016": 40.0,
+        "Mar 2017": 36.0,
+        "Mar 2018": 34.0,
+        "Mar 2019": 34.0,
+        "Mar 2020": 32.0,
+        "Mar 2021": 28.0,
+        "Mar 2022": 33.0,
+        "Mar 2023": 39.0,
+        "Mar 2024": 36.0,
+        "Mar 2025": 37.0,
+        "Mar 2026": 39.0
+      }
+    ],
+    "shareholding": [
+      {
+        "metric": "FIIs",
+        "Dec 2023": 43.26,
+        "Mar 2024": 40.95,
+        "Jun 2024": 40.47,
+        "Sep 2024": 40.53,
+        "Dec 2024": 40.17,
+        "Mar 2025": 39.87,
+        "Jun 2025": 37.98,
+        "Sep 2025": 37.39,
+        "Dec 2025": 36.11,
+        "Mar 2026": 34.83,
+        "Jun 2026": 34.23,
+        "Sep 2026": 33.22
+      },
+      {
+        "metric": "DIIs",
+        "Dec 2023": 41.98,
+        "Mar 2024": 43.76,
+        "Jun 2024": 44.02,
+        "Sep 2024": 44.59,
+        "Dec 2024": 44.91,
+        "Mar 2025": 45.19,
+        "Jun 2025": 46.91,
+        "Sep 2025": 47.41,
+        "Dec 2025": 48.9,
+        "Mar 2026": 49.15,
+        "Jun 2026": 49.13,
+        "Sep 2026": 49.81
+      },
+      {
+        "metric": "Government",
+        "Dec 2023": 0.04,
+        "Mar 2024": 0.04,
+        "Jun 2024": 0.04,
+        "Sep 2024": 0.04,
+        "Dec 2024": 0.04,
+        "Mar 2025": 0.04,
+        "Jun 2025": 0.04,
+        "Sep 2025": 0.04,
+        "Dec 2025": 0.04,
+        "Mar 2026": 0.04,
+        "Jun 2026": 0.04,
+        "Sep 2026": 0.04
+      },
+      {
+        "metric": "Public",
+        "Dec 2023": 14.71,
+        "Mar 2024": 15.23,
+        "Jun 2024": 15.47,
+        "Sep 2024": 14.83,
+        "Dec 2024": 14.88,
+        "Mar 2025": 14.9,
+        "Jun 2025": 15.07,
+        "Sep 2025": 15.16,
+        "Dec 2025": 14.95,
+        "Mar 2026": 15.96,
+        "Jun 2026": 16.61,
+        "Sep 2026": 16.93
+      },
+      {
+        "metric": "No. of Shareholders",
+        "Dec 2023": 3335815.0,
+        "Mar 2024": 3648537.0,
+        "Jun 2024": 3756541.0,
+        "Sep 2024": 3568560.0,
+        "Dec 2024": 3710169.0,
+        "Mar 2025": 3647886.0,
+        "Jun 2025": 3648989.0,
+        "Sep 2025": 3666407.0,
+        "Dec 2025": 3608157.0,
+        "Mar 2026": 4041653.0,
+        "Jun 2026": 4152430.0,
+        "Sep 2026": 4218619.0
+      }
+    ]
+  },
+  "document_links": {
+    "annual_reports": [
+      {
+        "title": "Annual Report 2026",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/590b42ae-15c9-44cf-be69-e58053128a6b.pdf"
+      },
+      {
+        "title": "Annual Report 2025",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8ba4a189-5fd2-4851-af6f-ec365f7edea2.pdf"
+      },
+      {
+        "title": "Annual Report 2024",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f0d1e906-3c13-4993-ad06-e04ad1d3edf9.pdf"
+      },
+      {
+        "title": "Annual Report 2023",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/139aec7a-7a7c-458f-ac5a-29f6dbe67c93.pdf"
+      },
+      {
+        "title": "Annual Report 2022",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/73265500875.pdf"
+      },
+      {
+        "title": "Annual Report 2021",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/68921500875.pdf"
+      },
+      {
+        "title": "Annual Report 2020",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/5008750320.pdf"
+      },
+      {
+        "title": "Annual Report 2019",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/5008750319.pdf"
+      },
+      {
+        "title": "Annual Report 2018",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/5008750318.pdf"
+      },
+      {
+        "title": "Annual Report 2017",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/5008750317.pdf"
+      },
+      {
+        "title": "Annual Report 2016",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/5008750316.pdf"
+      },
+      {
+        "title": "Annual Report 2015",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/5008750315.pdf"
+      },
+      {
+        "title": "Annual Report 2014",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/5008750314.pdf"
+      },
+      {
+        "title": "Annual Report 2013",
+        "url": "https://archives.nseindia.com/annual_reports/AR_78_ITC_2012_2013_14062013150845.zip"
+      },
+      {
+        "title": "Annual Report 2013",
+        "url": "https://www.bseindia.com/bseplus/AnnualReport/500875/5008750313.pdf"
+      }
+    ],
+    "credit_ratings": [
+      {
+        "title": "Rating update 30 Nov from icra",
+        "url": "https://www.icra.in/Rationale/ShowRationaleReport/?Id=147329"
+      },
+      {
+        "title": "Rating update 24 Apr from crisil",
+        "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/ITCLimited_April 24_ 2026_RR_394279.html"
+      },
+      {
+        "title": "Rating update 27 Nov 2025 from icra",
+        "url": "https://www.icra.in/Rationale/ShowRationaleReport/?Id=139292"
+      },
+      {
+        "title": "Rating update 9 Apr 2025 from crisil",
+        "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/ITCLimited_April 09_ 2025_RR_366545.html"
+      },
+      {
+        "title": "Rating update 29 Nov 2024 from icra",
+        "url": "https://www.icra.in/Rationale/ShowRationaleReport/?Id=131524"
+      },
+      {
+        "title": "Rating update 26 Sep 2024 from crisil",
+        "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/ITCLimited_September 26_ 2024_RR_353346.html"
+      }
+    ],
+    "concalls": [
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ff62231c-b3bd-48d1-a643-8b379a46cb57.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20b685f4-2aec-4887-bb2a-eaf9fd999da2.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7ed30323-0ded-4685-b1b4-fd441908505c.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9f154edb-b1e2-43fa-98af-04d0a1c49062.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5822a588-ec86-4294-909b-875e4062acea.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0c251f7d-9278-4673-a72a-b44867704934.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3f080690-3c12-43b7-81b5-49b477522dca.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=eb24ba27-a9eb-42ca-b4dd-29312337bdcf.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65b2ed41-0032-4f8f-a4b2-686ac5ea9431.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=134d99b1-1215-47db-975d-039499f7de17.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e143ba8a-59aa-4e63-a006-959b3ce87ff4.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d69065ea-9ed8-4c10-8c73-8a808e67b8af.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.itcportal.com/investor/pdf/ITC-Quarterly-Result-Presentation-Q1-FY2025.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=454583fe-e8a2-460f-ba6c-a1a1a18cb212.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.itcportal.com/investor/pdf/ITC-Quarterly-Result-Presentation-Q3-FY2024.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=15fd926d-385d-48cb-b633-2881957ea931.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=48d23504-9689-4992-84d0-3fa3d87f1292.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cd6cc39f-c7ae-4992-a507-cf03c161331c.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dd8c529d-569d-48b3-a6a5-20775e32469a.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d3fdc92d-c38c-47e8-970f-3a3cd3029ad3.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fcf710b0-8cea-4618-b926-529b0b507173.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b85d79fe-a90f-4658-a40f-694c2129b575.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=130deaf2-2b61-45d8-a8ef-f32fc5101725.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e5729d2a-7bba-4fa9-aee5-e54e02af782a.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9acadc1b-6a34-4f24-9a60-beae911c443f.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ce674fb0-b609-40ba-ba6d-a83a52ecb99f.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cadd3c07-476f-48d0-a4d2-4191b0526c6f.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7e129185-3494-413a-bf72-82dafec0466b.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=86bb35bf-feea-4dde-81b0-3d76fd7b8ac1.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=28198f4c-275e-41f7-86ae-7762089286b1.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8708013f-f5bf-43a2-b5ac-5697dcd7b1d5.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0e7c9402-6b1a-44fd-8f94-0c40d68a9f73.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=00d9271e-d28e-41af-8e44-c261de2e56a8.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20533893-3b74-46d2-a05b-f4056bc43fa7.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2603809a-76e9-4152-ac56-8272825a9ad7.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1c378d93-a1bd-4728-b6e1-5c876a6c8b4e.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=582a7a17-ead9-45cd-9eb2-2524f42b99e3.pdf"
+      },
+      {
+        "title": "PPT",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=83ea3cbd-781f-4e97-b0d5-f2065db99dec.pdf"
+      }
+    ]
+  },
+  "document_intel": {
+    "business_overview": "ITC Limited is a diversified Indian enterprise operating across FMCG (Cigarettes and FMCG-Others spanning Branded Packaged Foods, Personal Care Products, Education & Stationery Products, Agarbattis & Matches), Hotels, Agri Business, and Paperboards, Paper & Packaging [AR p.11, p.85, p.93]. Over the last two decades, ITC's non-cigarettes businesses have grown over 31-fold and constitute over two-thirds of Net Segment Revenue [AR p.161]. Anchored on the 'ITC Next' strategy of building a Future-Ready, Consumer-Centric, Climate Positive, and Inclusive organisation under the 'Responsible Competitiveness' paradigm, ITC leverages deep backward agri-linkages, a multi-channel distribution network reaching nearly 7 million retail outlets, an 'asset-right' hospitality model, and science-led R&D through its Life Sciences & Technology Centre (LSTC) in Bengaluru [AR p.85, p.105, p.161, p.162].",
+    "investment_thesis_and_catalysts": [
+      "Structural Non-Cigarettes Scale-Up & Margin Expansion: Non-cigarettes businesses grew over 31-fold in two decades to exceed two-thirds of Net Segment Revenue, with FMCG-Others revenue rising 19.6% YoY to Rs 19,122.50 crores and Segment EBITDA growing 34.9% to Rs 1,953.97 crores (10.2% margin, +120 bps YoY and +620 bps over five years) [AR p.85, p.92, p.93, p.161].",
+      "Expanding FMCG Reach & Digital Commerce Traction: Products are available in nearly 7 million retail outlets (over one-third serviced directly), with market and outlet coverage up 3.5x and 1.5x and stockists up 8.3x over five years; e-Commerce sales stand at ~5x FY19-20 levels (above 10% of Branded Packaged Foods and Personal Care sales) and ITC e-Store serves 24,000+ pin-codes [AR p.11, p.105, p.161].",
+      "Cigarettes Volume Recovery: The FMCG-Cigarettes segment achieved sustained claw back of volumes from illicit trade supported by enforcement agency deterrent actions and relative tax stability [AR p.85].",
+      "Hotels Stellar Recovery & 'Asset-Right' Pivot: Hotels segment revenue doubled over FY21-22 to 1.4x pre-pandemic levels with a 32.2% EBITDA margin (+930 bps over FY19-20), shifting toward capital-light management contracts with 12 new properties added in FY23 [AR p.85, p.108, p.162].",
+      "Paperboards & Packaging Margin Accretion & Plastic Substitution: Segment Revenue (+18.8% YoY) and Results (+34.9% YoY) expanded margins by ~300 bps via pulp import substitution, Value Added Paperboards (VAP) augmentation, ~2x revenue growth in sustainable products, and 100+ Industry 4.0 use cases [AR p.85, p.110, p.111].",
+      "AgriTech & Value-Added Agri Pivot: Agri Business Segment Results grew 28.8% on 12.2% revenue growth (driven by leaf tobacco exports and value-added agri), supported by sourcing across 22 states and the rollout of ITCMAARS, a crop-agnostic 'phygital' full stack AgriTech platform [AR p.11, p.85, p.162].",
+      "Accelerated Innovation & Digital Marketing Engine: Over 90 new FMCG products were launched in FY23 via LSTC Bengaluru, complemented by the AI-powered 'Sixth Sense' Marketing Command Centre (deploying 3,000+ content assets at lower cost) and strategic D2C investments [AR p.92, p.101]."
+    ],
+    "segment_and_geo_mix": [
+      "Enterprise Revenue Mix: Non-cigarettes businesses account for over two-thirds of Net Segment Revenue (having grown over 31-fold over the last two decades) [AR p.161].",
+      "FMCG-Others Segment: Generated Segment Revenue of Rs 19,122.50 crores in FY23 (+19.6% YoY vs. Rs 15,994 crores in FY22) and Segment EBITDA of Rs 1,953.97 crores (+34.9% YoY, 10.2% margin), spanning Foods, Personal Care, Education & Stationery, and Agarbattis & Matches [AR p.11, p.92, p.93].",
+      "FMCG Channel & Export Mix: FMCG businesses export to over 60 countries; domestically, e-Commerce contributes over 10% of Branded Packaged Foods and Personal Care sales (double-digit salience), market coverage is ~2x pre-pandemic levels, and rural stockists expanded 1.2x YoY [AR p.11, p.101, p.105].",
+      "Hotels Segment: Segment Revenue doubled over FY21-22 to 1.4x pre-pandemic levels with a 32.2% EBITDA margin, propelled by weddings, leisure, MICE, and business travel across Welcomhotel (24 hotels, 2,600+ keys), Fortune (43 properties, 3,300+ rooms), and WelcomHeritage (36 hotels, 950+ rooms) [AR p.85, p.108].",
+      "Agri Business Segment: Segment Revenue grew 12.2% and Results grew 28.8% in FY23; sources from 22 states across 20+ value chain clusters and operates as India's largest private-sector wheat procurer and a leading agri-commodity exporter [AR p.11, p.85].",
+      "Paperboards, Paper & Packaging Segment: Segment Revenue grew 18.8% and Results grew 34.9% in FY23 across Value Added Paperboard (VAP), Specialty Papers, and Packaging (four certified units including Tiruvottiyur, Haridwar, and Nadiad serving Western India) [AR p.85, p.110, p.114]."
+    ],
+    "product_and_brand_portfolio": [
+      "FMCG Brand Scale: Portfolio of over 25 mother brands representing ~Rs 29,000 crores in annual consumer spend and reaching over 230 million Indian households, with ITC e-Store offering 45+ categories and 900+ products [AR p.11, p.93].",
+      "Branded Packaged Foods: Aashirvaad (No. 1 in Branded Atta; extended to Dairy, Ready-to-Eat, Vermicelli, Salt, Spices), Bingo! (No. 1 in Bridges snacks; extended to Namkeens), Sunfeast (No. 1 in Cream Biscuits; extended to Dairy Beverages, Cakes), YiPPee! (No. 2 in Noodles), and ITC Master Chef (Frozen Snacks, Cooking pastes) [AR p.93].",
+      "Personal Care & Home Hygiene: Savlon (powder & liquid handwash, sanitisers, wipes, disinfectant sprays), Fiama and Vivel (soaps, shower gels, bodywash), Engage (fragrances), Nimyle (floor cleaner), Dermafique (skincare with AI smart skin advisor and D2C platform), plus D2C start-up investments in Mylo and Mother Sparsh [AR p.93, p.101, p.102].",
+      "Education, Stationery & Lifestyle FMCG: Classmate (No. 1 in Notebooks; Classmate Interaktiv Origami range with 40+ variants, Classmate Pulse spiral format, Classmate Hook pens), Paperkraft (Vintage Kraft, Debossed PU series), and Mangaldeep (No. 2 in Agarbattis, No. 1 in Dhoop) [AR p.93, p.102].",
+      "Hotels Portfolio: ITC Hotels (Luxury; 22 LEED Platinum and 12 LEED Zero Carbon certified hotels globally, including ITC Mughal and ITC Sonar with LEED Zero Water), Mementos (Luxury Lifestyle), Storii (Premium), Welcomhotel (24 hotels, 2,600+ keys), Fortune (43 properties, 3,300+ rooms), and WelcomHeritage (36 hotels, 950+ rooms) [AR p.108].",
+      "Paperboards & Sustainable Packaging: Value Added Paperboards (VAP), Specialty/Decor Papers, 'Filo' series (FiloBev, FiloServe, FiloPack), CIPET/CPCB-certified compostable 'Omega' series (OmegaBev, OmegaBev Vio), and sustainable packaging solutions Bioseal, Oxyblock, and Germ free coating [AR p.110, p.114].",
+      "Agri Business Commodities & Value-Added Products: Wheat, rice, leaf tobacco, potato, fruit pulp, milk, Spices, Coffee, Aqua, fresh & frozen fruits & vegetables, and Medicinal & Aromatic Plant Extracts (MAPE) [AR p.11, p.134, p.162]."
+    ],
+    "unit_economics_and_drivers": [
+      "FMCG-Others Profitability Drivers: Segment EBITDA margin improved 120 bps YoY to 10.2% in FY23 (+620 bps over five years) via portfolio premiumisation, judicious pricing, supply chain agility, cost management, PLI/fiscal incentives, and distributed ICMLs proximal to demand centres [AR p.85, p.92, p.161].",
+      "Distribution & Marketing Productivity: Multi-channel network covers ~7 million retail outlets (over one-third direct), market coverage ~2x pre-pandemic, rural stockists 1.2x YoY, and 'Sixth Sense' AI hub deployed 3,000+ content assets at significantly lower cost [AR p.92, p.105].",
+      "Hotels Operating Leverage: Segment EBITDA margin reached 32.2% (+930 bps over FY19-20) on 1.4x pre-pandemic revenue, backed by high-margin weddings, leisure, MICE, business travel, and sweating existing assets alongside management contracts [AR p.85, p.108, p.162].",
+      "Paperboards Margin & Backward Integration: Segment margins expanded ~300 bps driven by record capacity utilisation at the Bhadrachalam chemical pulp mill, local wood sourcing (6 million high-yielding clones distributed across Eucalyptus, Casuarina, Corymbia, and Subabul), green boiler renewable energy investment, and 100+ Industry 4.0 use cases [AR p.11, p.85, p.111, p.380].",
+      "Agri Business Margin Drivers: Segment Results grew 28.8% (outpacing 12.2% revenue growth) driven by higher-margin leaf tobacco exports, value-added agri products, and direct farmer sourcing across 22 states [AR p.11, p.85, p.134].",
+      "Packaging Efficiency & Sustainable Material Usage: Fiama/Vivel soaps transitioned to recyclable mono-material wrappers, Fiama shower gel/handwash bottles use 50% PCR material, Savlon wrappers use 70% recycled PET film, and Nadiad/Tiruvottiyur/Haridwar units hold Grade AA/A BRCGS certifications [AR p.101, p.114].",
+      "Intangible Asset Impairment Benchmarks: Indefinite-life acquired trademarks of Rs 1,889.78 crores (FMCG-Others) are valued using a 10% WACC discount rate and 5% to 6% terminal growth rates with zero impairment recognised [AR p.201, p.291]."
+    ],
+    "capex_and_expansion_pipeline": [
+      "Personal Care & Home Care Manufacturing Plant: Setting up a state-of-the-art manufacturing unit in Uluberia for Personal Care and Home Care products with unique formulations to reduce distance to market and boost supply chain agility [AR p.101].",
+      "Moulded Fibre Products (MFP) Expansion: Incorporated wholly owned subsidiary ITC Fibre Innovations Limited and constructing a state-of-the-art MFP manufacturing facility in Badiyakhedi, Madhya Pradesh, using renewable natural fibres (wood, bamboo) [AR p.110, p.111].",
+      "Greenfield Cartons Packaging Plant: Commissioned a state-of-the-art greenfield Cartons packaging plant in Nadiad, Gujarat (Grade AA BRCGS certified) to serve Western region customers, with capacity utilisation to scale up progressively [AR p.114].",
+      "Hotels 'Asset-Right' Pipeline: Added 12 properties in FY23 including ITC Narmada (291 rooms, Ahmedabad), Ekaaya Udaipur (117 suites), Storii Shanti Morada Goa (20 rooms), Storii Amoha Retreat Dharamshala (37 rooms), Welcomhotel Jim Corbett (64 keys), and Welcomhotel Ahmedabad (129 keys), alongside a strong management-contract pipeline [AR p.108].",
+      "FMCG ICMLs & D2C Acquisitions: Ongoing leverage and expansion of state-of-the-art ICMLs proximal to large demand centres, coupled with a minority stake acquisition in D2C startup 'Mylo' and follow-on investment in 'Mother Sparsh' [AR p.101, p.161].",
+      "Capital Work-in-Progress & Green Energy Capex: Expenditure recognised in PPE under construction stood at Rs 90.50 crores standalone (FY22: Rs 147.39 crores) and Rs 90.68 crores consolidated (FY22: Rs 148.81 crores), alongside investment in a green boiler for Paperboards [AR p.11, p.201, p.291]."
+    ],
+    "credit_rating_and_liquidity": [
+      "Credit Rating: Not Disclosed.",
+      "Debt Facilities & Cash Balances: Not Disclosed.",
+      "Dividend Distribution & Cash Outflow: Recommended FY23 Special Dividend of Rs 2.75/share and Final Dividend of Rs 6.75/share; including the Rs 6.00/share Interim Dividend (Rs 7,448.41 crores paid in March 2023), total FY23 dividend is Rs 15.50/share (FY22: Rs 11.50/share) with total cash outflow of Rs 19,255.02 crores [AR p.85].",
+      "Investment Property Fair Value: Fair value of investment property stood at Rs 903.04 crores as of 31st March 2023 compared to Rs 870.11 crores as of 31st March 2022 [AR p.201, p.291]."
+    ],
+    "bank_nbfc_metrics": {
+      "gnpa": "Not Disclosed",
+      "nnpa": "Not Disclosed",
+      "pcr": "Not Disclosed",
+      "nim": "Not Disclosed",
+      "credit_cost": "Not Disclosed",
+      "car": "Not Disclosed"
+    },
+    "key_risks_and_flags": [
+      "Severe Input Cost Inflation: Unprecedented H1 FY23 price spikes in edible oils, packaging materials, soap noodles, fuel, logistics, global pulp, and chemicals exerted substantial pressure on FMCG and Paperboards margins [AR p.92, p.110].",
+      "Agri Export Restrictions: Government-imposed restrictions on wheat and rice exports directly weighed on Agri Business Segment Revenue during FY23 [AR p.85].",
+      "Illicit Cigarette Trade & Tax Sensitivity: Cigarette volumes remain exposed to tax rate stability and the efficacy of enforcement agency actions against illicit trade [AR p.85].",
+      "Import Competition, Coal Supply & FX Headwinds: Specialty Papers faces pricing pressure from cheap Chinese imports (partially offset by anti-dumping duty on Decor paper), INR depreciation increased import costs, and coal supplies were disrupted by prioritisation for thermal power plants [AR p.110, p.111].",
+      "Agri-Commodity Trading Volatility: Agri-commodity trading carries price, liquidity, and counterparty risks, mitigated via NCDEX hedging, trading position/net cash loss limits, and VaR monitoring [AR p.134].",
+      "Legacy Land Title & EPR Compliance: Land at Munger (Gross Block Rs 1.16 crores) stood vested with the State of Bihar under the Bihar Land Reforms Act, 1950 with compensation undetermined; operations are subject to Extended Producer Responsibility (EPR) under Plastic Waste Management Rules, 2016 [AR p.201, p.291, p.382]."
+    ],
+    "citations": [
+      "[AR p.11]",
+      "[AR p.85]",
+      "[AR p.92]",
+      "[AR p.93]",
+      "[AR p.101]",
+      "[AR p.102]",
+      "[AR p.105]",
+      "[AR p.108]",
+      "[AR p.110]",
+      "[AR p.111]",
+      "[AR p.114]",
+      "[AR p.134]",
+      "[AR p.161]",
+      "[AR p.162]",
+      "[AR p.201]",
+      "[AR p.291]",
+      "[AR p.380]",
+      "[AR p.382]"
+    ]
+  },
+  "bse_announcements": [],
+  "forensics": {
+    "sector_router": "STANDARD",
+    "ind_as_116_warning": false,
+    "other_income_distortion": false,
+    "tax_anomaly_verify_sez": false,
+    "channel_stuffing_alert": false,
+    "institutional_handover": false,
+    "notes": []
+  },
+  "quant": {
+    "rating": "ACCUMULATE",
+    "target_price_base": 315.7,
+    "bear_target": 192.6,
+    "bull_target": 503.3,
+    "implied_upside_pct": 6.5,
+    "hist_5y_sales_cagr_pct": 9.9,
+    "reverse_dcf_implied_cagr_pct": 9.2,
+    "wacc_used_pct": 11.5,
+    "terminal_growth_pct": 5.5,
+    "mc_p10": 217.0,
+    "mc_p50": 320.1,
+    "mc_p90": 487.1,
+    "altman_z_score": 5.03,
+    "altman_zone": "Safe Zone (>2.99)",
+    "beneish_m_score": -3.67,
+    "beneish_verdict": "Clean Earnings (<-1.78)",
+    "dupont_5step": [
+      {
+        "year": "Mar 2021",
+        "tax_burden": 0.75,
+        "interest_burden": 1.16,
+        "ebit_margin_pct": 31.3,
+        "asset_turnover": 0.67,
+        "leverage": 1.22,
+        "roe_pct": 22.2
+      },
+      {
+        "year": "Mar 2022",
+        "tax_burden": 0.75,
+        "interest_burden": 1.1,
+        "ebit_margin_pct": 31.2,
+        "asset_turnover": 0.79,
+        "leverage": 1.24,
+        "roe_pct": 24.8
+      },
+      {
+        "year": "Mar 2023",
+        "tax_burden": 0.75,
+        "interest_burden": 1.08,
+        "ebit_margin_pct": 33.7,
+        "asset_turnover": 0.83,
+        "leverage": 1.24,
+        "roe_pct": 28.2
+      },
+      {
+        "year": "Mar 2024",
+        "tax_burden": 0.77,
+        "interest_burden": 1.14,
+        "ebit_margin_pct": 34.8,
+        "asset_turnover": 0.74,
+        "leverage": 1.23,
+        "roe_pct": 27.9
+      },
+      {
+        "year": "Mar 2025",
+        "tax_burden": 0.84,
+        "interest_burden": 1.73,
+        "ebit_margin_pct": 32.1,
+        "asset_turnover": 0.86,
+        "leverage": 1.26,
+        "roe_pct": 50.1
+      },
+      {
+        "year": "Mar 2026",
+        "tax_burden": 0.75,
+        "interest_burden": 1.1,
+        "ebit_margin_pct": 32.5,
+        "asset_turnover": 0.84,
+        "leverage": 1.29,
+        "roe_pct": 29.0
+      }
+    ],
+    "sensitivity_matrix": [
+      {
+        "wacc": "10.0%",
+        "TG 4.5%": 371.5,
+        "TG 5.0%": 397.1,
+        "TG 5.5%": 428.4,
+        "TG 6.0%": 467.6,
+        "TG 6.5%": 517.9
+      },
+      {
+        "wacc": "11.0%",
+        "TG 4.5%": 310.0,
+        "TG 5.0%": 326.7,
+        "TG 5.5%": 346.4,
+        "TG 6.0%": 370.0,
+        "TG 6.5%": 398.9
+      },
+      {
+        "wacc": "11.5%",
+        "TG 4.5%": 286.0,
+        "TG 5.0%": 299.7,
+        "TG 5.5%": 315.7,
+        "TG 6.0%": 334.6,
+        "TG 6.5%": 357.3
+      },
+      {
+        "wacc": "12.5%",
+        "TG 4.5%": 247.1,
+        "TG 5.0%": 256.7,
+        "TG 5.5%": 267.7,
+        "TG 6.0%": 280.3,
+        "TG 6.5%": 295.1
+      },
+      {
+        "wacc": "13.5%",
+        "TG 4.5%": 217.0,
+        "TG 5.0%": 224.0,
+        "TG 5.5%": 231.8,
+        "TG 6.0%": 240.6,
+        "TG 6.5%": 250.8
+      }
+    ],
+    "sim_distribution": [
+      345.7,
+      273.9,
+      416.0,
+      361.4,
+      189.2,
+      212.3,
+      291.3,
+      310.9,
+      276.8,
+      237.0,
+      512.4,
+      304.8,
+      352.6,
+      606.3,
+      439.2,
+      304.8,
+      344.6,
+      257.3,
+      423.9,
+      280.6,
+      283.7,
+      250.3,
+      404.0,
+      273.2,
+      442.5,
+      307.4,
+      591.0,
+      345.3,
+      352.2,
+      296.6,
+      447.9,
+      274.0,
+      302.1,
+      235.4,
+      410.5,
+      424.7,
+      260.5,
+      279.8,
+      223.4,
+      332.9,
+      464.0,
+      308.7,
+      236.5,
+      329.5,
+      376.5,
+      394.8,
+      440.2,
+      304.9,
+      456.1,
+      298.0,
+      437.1,
+      387.1,
+      211.5,
+      202.2,
+      366.0,
+      212.5,
+      286.1,
+      433.4,
+      246.5,
+      375.9,
+      208.2,
+      230.0,
+      358.7,
+      304.5,
+      431.1,
+      393.2,
+      354.0,
+      259.0,
+      310.9,
+      304.4,
+      233.5,
+      288.4,
+      258.0,
+      502.3,
+      391.1,
+      363.4,
+      229.1,
+      217.0,
+      416.4,
+      232.1,
+      340.8,
+      272.4,
+      266.7,
+      282.5,
+      226.4,
+      387.4,
+      367.8,
+      434.3,
+      319.9,
+      373.7,
+      421.7,
+      307.2,
+      247.9,
+      299.6,
+      227.1,
+      179.6,
+      176.7,
+      224.1,
+      297.6,
+      205.3,
+      238.4,
+      397.7,
+      260.1,
+      349.6,
+      303.4,
+      266.1,
+      319.2,
+      335.2,
+      316.3,
+      176.6,
+      277.7,
+      353.3,
+      336.8,
+      224.9,
+      316.0,
+      271.0,
+      278.2,
+      339.3,
+      450.3,
+      358.3,
+      224.2,
+      330.8,
+      386.1,
+      471.8,
+      406.9,
+      364.5,
+      344.7,
+      234.9,
+      278.6,
+      383.4,
+      337.3,
+      230.0,
+      426.0,
+      239.0,
+      220.6,
+      198.4,
+      339.0,
+      390.8,
+      541.9,
+      675.1,
+      267.2,
+      399.6,
+      266.1,
+      375.2,
+      254.3,
+      252.5,
+      248.4,
+      326.3,
+      350.3,
+      277.3,
+      293.3,
+      206.8,
+      194.8,
+      307.8,
+      276.8,
+      491.4,
+      326.6,
+      319.5,
+      476.9,
+      303.2,
+      306.5,
+      278.3,
+      579.5,
+      342.1,
+      479.3,
+      291.7,
+      274.2,
+      262.1,
+      326.7,
+      333.8,
+      331.0,
+      536.1,
+      285.9,
+      274.6,
+      228.9,
+      460.1,
+      556.9,
+      320.7,
+      287.3,
+      316.4,
+      586.7,
+      289.6,
+      329.1,
+      377.2,
+      354.0,
+      632.7,
+      351.1,
+      215.7,
+      200.1,
+      500.1,
+      381.6,
+      255.4,
+      298.8,
+      405.1,
+      178.0,
+      186.8,
+      479.8,
+      339.1,
+      248.7,
+      371.2
+    ]
+  }
+}
